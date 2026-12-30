@@ -1,0 +1,311 @@
+[
+  {
+    "id": "r0",
+    "claim": "Rutgers lists an exemption application for dependents of an H-1B parent or guardian with at least three years of NJ high school and NJ graduation or an accepted equivalent. Confirm the affidavit and documentation with admissions.",
+    "plainText": "Rutgers lists an exemption application for dependents of an H-1B parent or guardian with at least three years of NJ high school and NJ graduation or an accepted equivalent. Confirm the affidavit and documentation with admissions.",
+    "statuses": [
+      "H-4"
+    ],
+    "state": "NJ",
+    "schoolId": 0,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://admissions.rutgers.edu/costs-and-aid/financial-aid/nj-tuition-eligibility",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "r1",
+    "claim": "Rutgers lists L visas among temporary categories excluded from its high school exemption unless a listed exception applies. Ask whether any exception or separate route fits.",
+    "plainText": "Rutgers lists L visas among temporary categories excluded from its high school exemption unless a listed exception applies. Ask whether any exception or separate route fits.",
+    "statuses": [
+      "L-2"
+    ],
+    "state": "NJ",
+    "schoolId": 0,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://admissions.rutgers.edu/costs-and-aid/financial-aid/nj-tuition-eligibility",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "r2",
+    "claim": "NJIT lists an H-1B parent route. Check three or more NJ high school years, NJ graduation or equivalent, and qualifying enrollment from fall 2013 onward. Ask for the exemption review.",
+    "plainText": "NJIT lists an H-1B parent route. Check three or more NJ high school years, NJ graduation or equivalent, and qualifying enrollment from fall 2013 onward. Ask for the exemption review.",
+    "statuses": [
+      "H-4"
+    ],
+    "state": "NJ",
+    "schoolId": 1,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://www.njit.edu/registrar/how-residency-determined",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "r3",
+    "claim": "NJIT’s general policy classifies other nonimmigrants as nonresidents. Its H-1B parent provision does not establish an L-2 exemption. Ask about other provisions.",
+    "plainText": "NJIT’s general policy classifies other nonimmigrants as nonresidents. Its H-1B parent provision does not establish an L-2 exemption. Ask about other provisions.",
+    "statuses": [
+      "L-2"
+    ],
+    "state": "NJ",
+    "schoolId": 1,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://www.njit.edu/registrar/how-residency-determined",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "r4",
+    "claim": "NJIT directs noncitizens to complete the nonresident section and document status for tuition review. Confirm the admissions category separately.",
+    "plainText": "NJIT directs noncitizens to complete the nonresident section and document status for tuition review. Confirm the admissions category separately.",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "state": "NJ",
+    "schoolId": 1,
+    "topic": "apply",
+    "result": "depends",
+    "sourceUrl": "https://www.njit.edu/registrar/how-residency-determined",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which application category should I use? Does my U.S. schooling affect English testing, transcript requirements or proof of funds? How should I handle a required SSN field if I have none?"
+  },
+  {
+    "id": "r5",
+    "claim": "Montclair publishes separate resident and nonresident budgets. The cost table alone cannot tell you which rate applies. Request a residency review before budgeting.",
+    "plainText": "Montclair publishes separate resident and nonresident budgets. The cost table alone cannot tell you which rate applies. Request a residency review before budgeting.",
+    "statuses": [
+      "L-2"
+    ],
+    "state": "NJ",
+    "schoolId": 2,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://www.montclair.edu/admissions-aid/tuition-and-fees/undergraduate-student-costs",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "r6",
+    "claim": "Montclair’s international page distinguishes transfer applicants at 16 attempted college credits after high school. Ask first whether this page applies to your status.",
+    "plainText": "Montclair’s international page distinguishes transfer applicants at 16 attempted college credits after high school. Ask first whether this page applies to your status.",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "state": "NJ",
+    "schoolId": 2,
+    "topic": "apply",
+    "result": "depends",
+    "sourceUrl": "https://www.montclair.edu/admissions-aid/how-apply-montclair-state-university/international-applicants",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which application category should I use? Does my U.S. schooling affect English testing, transcript requirements or proof of funds? How should I handle a required SSN field if I have none?"
+  },
+  {
+    "id": "r7",
+    "claim": "Stockton’s baseline considers 12 months of NJ domicile before enrollment, including a supporting parent or guardian for dependents. Ask which immigration and exemption provisions apply.",
+    "plainText": "Stockton’s baseline considers 12 months of NJ domicile before enrollment, including a supporting parent or guardian for dependents. Ask which immigration and exemption provisions apply.",
+    "statuses": [
+      "L-2"
+    ],
+    "state": "NJ",
+    "schoolId": 3,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://stockton.edu/policy-procedure/documents/policies/II-6.4.pdf",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "r8",
+    "claim": "TCNJ publishes a residency analysis form. Ask for the current version and any newer dependent exemptions before relying on this older document.",
+    "plainText": "TCNJ publishes a residency analysis form. Ask for the current version and any newer dependent exemptions before relying on this older document.",
+    "statuses": [
+      "L-2"
+    ],
+    "state": "NJ",
+    "schoolId": 4,
+    "topic": "tuition",
+    "result": "not_found",
+    "sourceUrl": "https://policies.tcnj.edu/wp-content/uploads/sites/247/2018/02/Residency-for-Tuition-Purposes.pdf",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "r9",
+    "claim": "Do not count on TAG unless HESAA confirms your eligibility in writing.",
+    "plainText": "Do not count on TAG unless HESAA confirms your eligibility in writing.",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "state": "NJ",
+    "schoolId": null,
+    "topic": "aid",
+    "result": "depends",
+    "sourceUrl": "https://www.hesaa.org/Pages/TAG.aspx",
+    "sourceType": "NJ agency",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which grants or merit scholarships can I apply for? If I cannot use FAFSA, is there another form such as CSS Profile or a school application? What are the priority dates and renewal rules?"
+  },
+  {
+    "id": "r11",
+    "claim": "L-2 child status alone does not authorize work. The automatic work authorization described for L-2 spouses does not extend to children. Verify your specific role before starting.",
+    "plainText": "L-2 child status alone does not authorize work. The automatic work authorization described for L-2 spouses does not extend to children. Verify your specific role before starting.",
+    "statuses": [
+      "L-2"
+    ],
+    "state": null,
+    "schoolId": null,
+    "topic": "work",
+    "result": "confirmed",
+    "sourceUrl": "https://www.uscis.gov/policy-manual/volume-2-part-l-chapter-2",
+    "sourceType": "USCIS",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-01-30",
+    "reviewer": null,
+    "draftQuestion": "Could you review this role before I start? What authorization, if any, would I need for these duties, including any remote work, research or benefits?"
+  },
+  {
+    "id": "r13",
+    "claim": "Kean lists qualifying children of H-1B, O-1 and O-2 holders for consideration. Confirm the parent category and ask the registrar for the high school attendance, graduation and enrollment requirements.",
+    "plainText": "Kean lists qualifying children of H-1B, O-1 and O-2 holders for consideration. Confirm the parent category and ask the registrar for the high school attendance, graduation and enrollment requirements.",
+    "statuses": [
+      "H-4"
+    ],
+    "state": "NJ",
+    "schoolId": 5,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://www.kean.edu/offices/registrars-office/registrars-forms-and-policies/new-jersey-resident-classification",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "r14",
+    "claim": "Kean generally classifies temporary visa holders as out of state. L-2 is absent from its listed exceptions. Ask the registrar about any other applicable route.",
+    "plainText": "Kean generally classifies temporary visa holders as out of state. L-2 is absent from its listed exceptions. Ask the registrar about any other applicable route.",
+    "statuses": [
+      "L-2"
+    ],
+    "state": "NJ",
+    "schoolId": 5,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://www.kean.edu/offices/registrars-office/registrars-forms-and-policies/new-jersey-resident-classification",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "r15",
+    "claim": "Ramapo considers 12 months of New Jersey domicile and requires an eligible immigration classification. Ask whether your status qualifies before relying on a parent’s residency.",
+    "plainText": "Ramapo considers 12 months of New Jersey domicile and requires an eligible immigration classification. Ask whether your status qualifies before relying on a parent’s residency.",
+    "statuses": [
+      "L-2"
+    ],
+    "state": "NJ",
+    "schoolId": 6,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://www.ramapo.edu/registrar/residency-requirements/?hide=false",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "r16",
+    "claim": "William Paterson requests a recent NJ tax return showing dependency for its residency review. The form alone does not establish L-2 eligibility. Ask the registrar before sending documents.",
+    "plainText": "William Paterson requests a recent NJ tax return showing dependency for its residency review. The form alone does not establish L-2 eligibility. Ask the registrar before sending documents.",
+    "statuses": [
+      "L-2"
+    ],
+    "state": "NJ",
+    "schoolId": 7,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://www.wpunj.edu/registrar/residency/Proof%20of%20Residency%20Form.pdf",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "r12",
+    "claim": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",
+    "plainText": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",
+    "statuses": [
+      "H-4"
+    ],
+    "state": "NJ",
+    "schoolId": null,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://pub.njleg.state.nj.us/Bills/2020/AL21/341_.HTM",
+    "sourceType": "NJ statute",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "r10",
+    "claim": "H-4 child status alone does not authorize work. The H-4 employment provision for certain spouses does not cover children. Have a qualified adviser review even unpaid roles before starting.",
+    "plainText": "H-4 child status alone does not authorize work. The H-4 employment provision for certain spouses does not cover children. Have a qualified adviser review even unpaid roles before starting.",
+    "statuses": [
+      "H-4"
+    ],
+    "state": null,
+    "schoolId": null,
+    "topic": "work",
+    "result": "confirmed",
+    "sourceUrl": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/faqs-for-individuals-in-h-1b-nonimmigrant-status",
+    "sourceType": "USCIS",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-01-30",
+    "reviewer": null,
+    "draftQuestion": "Could you review this role before I start? What authorization, if any, would I need for these duties, including any remote work, research or benefits?"
+  }
+]

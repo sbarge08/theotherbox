@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Am I an international applicant?",
+    "office": "Admissions office",
+    "ask": "Which application category should I use? Does my U.S. schooling affect English testing, transcript requirements or proof of funds? How should I handle a required SSN field if I have none?"
+  },
+  {
+    "title": "Could I pay in-state tuition?",
+    "office": "Residency officer or registrar",
+    "ask": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "title": "How can I pay for college?",
+    "office": "Financial aid office",
+    "ask": "Which grants or merit scholarships can I apply for? If I cannot use FAFSA, is there another form such as CSS Profile or a school application? What are the priority dates and renewal rules?"
+  },
+  {
+    "title": "Can I take this internship or campus job?",
+    "office": "Immigration counsel",
+    "ask": "Could you review this role before I start? What authorization, if any, would I need for these duties, including any remote work, research or benefits?"
+  },
+  {
+    "title": "What changes when I turn 21?",
+    "office": "Immigration counsel",
+    "ask": "Can we review my current status end date, my parent’s status and any family petition together? What options, timing and backup plans should we discuss before the earliest relevant date?"
+  },
+  {
+    "title": "Should I explore F-1 student status?",
+    "office": "International student office",
+    "ask": "What are your I-20 document requirements and processing times? What if a decision is pending when classes begin? How would course load, online classes, tuition and future practical training (CPT or OPT) be affected?"
+  },
+  {
+    "title": "My parent’s job or status changed",
+    "office": "Immigration counsel",
+    "ask": "How does this change affect my dependent status and my school plans? Which dates need immediate attention and what should we verify before travel or enrollment?"
+  },
+  {
+    "title": "Which date matters for travel or staying?",
+    "office": "Immigration counsel",
+    "ask": "Can you help reconcile my visa, passport, latest I-94 and approval dates? Could leaving affect a pending application, reentry or my return to class?"
+  },
+  {
+    "title": "What happens after graduation?",
+    "office": "Career or academic adviser",
+    "ask": "Does my program require paid work, clinical hours, licensure or a placement? Where can I check eligibility and alternatives? Who can help me discuss work authorization questions with recruiters?"
+  },
+  {
+    "title": "I grew up here. Why do I feel left out?",
+    "office": "School counselor",
+    "ask": "Could we talk privately about college planning and feeling isolated? Before I share details, what stays confidential? Are there student groups or counselors familiar with dependent students?"
+  },
+  {
+    "title": "What if a form requires an SSN?",
+    "office": "Bank, school or motor vehicle office",
+    "ask": "Which alternative identity documents do you accept if I have no Social Security number? Where can I find the written checklist and request a manual review?"
+  }
+]
