@@ -18,8 +18,8 @@ function save() {
     ? "Storage unavailable. Changes last only this visit."
     : "Saved on this browser only. Clear your data on shared devices.";
 }
-const [directory, rules, guides, opportunities] = await Promise.all(
-  ["schools", "rules", "guides", "opportunities"].map((x) =>
+const [directory, rules, guides, opportunities, tuition] = await Promise.all(
+  ["schools", "rules", "guides", "opportunities", "tuition"].map((x) =>
     fetch(x + ".json").then((r) => r.json()),
   ),
 ).catch(() => {
@@ -121,7 +121,9 @@ function wirePicker(multi = false) {
             : searchIndex[k].includes(" " + q + " ")
               ? 2
               : 3;
-    keys.sort((a,b)=>rank(a)-rank(b)||schools[a].localeCompare(schools[b]));
+    keys.sort(
+      (a, b) => rank(a) - rank(b) || schools[a].localeCompare(schools[b]),
+    );
     const shown = expand ? keys : keys.slice(0, 100);
     $("#showAll").hidden = expand || keys.length <= 100;
     if (id != null && directory[id] && !shown.includes(String(id)))
@@ -142,7 +144,10 @@ function wirePicker(multi = false) {
           " matches. Type to narrow."
         : keys.length + " matches";
   }
-  $("#showAll").onclick = () => { refresh($("#campus").value || undefined,true); $("#campus").focus(); };
+  $("#showAll").onclick = () => {
+    refresh($("#campus").value || undefined, true);
+    $("#campus").focus();
+  };
   $("#lookup").oninput = () => refresh();
   $("#location").onchange = () => refresh();
   $("#homeState").onchange = () => {
@@ -172,6 +177,97 @@ function wirePicker(multi = false) {
   };
   refresh(current);
 }
+function tuitionLink(id) {
+  const [, , state, control] = directory[id];
+  return control <= 1 && tuition[state]
+    ? `<a href="#tuition/${state}/${id}">${regions[state]} tuition guide →</a>`
+    : "";
+}
+function tuitionGuide(code, id) {
+  const state = Object.hasOwn(tuition, code) ? code : "";
+  const campus =
+    /^\d+$/.test(id) && directory[id]?.[2] === state && directory[id][3] <= 1
+      ? id
+      : null;
+  const record = tuition[state];
+  const overdue = today > "2027-03-30";
+  page(
+    "In-state <mark>tuition</mark>",
+    `
+ <p>Choose where you plan to study. Public colleges can use different rules for tuition, admission and financial aid. Private college? Ask for the cost after institutional grants.</p>
+ <div class=locations><label>College location<select id=tuState><option value="">Select a state or DC</option>${Object.entries(
+   regions,
+ )
+   .filter(([k]) => tuition[k])
+   .map(
+     ([k, n]) =>
+       `<option value="${k}" ${state === k ? "selected" : ""}>${n}</option>`,
+   )
+   .join("")}</select></label>
+ <label>Dependent child<select id=tuVisa>${["Both statuses", "H-4", "L-2"].map((v) => `<option ${profile.status === v ? "selected" : ""}>${v}</option>`).join("")}</select></label></div>
+ ${
+   !record
+     ? `<p>All 50 states and DC · Choose a location to see a source, what it covers and a message to send.</p>${tuition[profile.home] ? `<a href="#tuition/${profile.home}">Explore ${regions[profile.home]} →</a>` : ""}`
+     : `
+ <section><small>${record.scope} / ${regions[state]}</small><h2>${record.name}</h2>
+ <p>${record.scope === "Campus example" ? "This example covers the named school only." : record.scope === "University system" ? "Check that your campus belongs to this system." : "Confirm which public colleges and terms this source covers."} A visa category alone cannot determine your rate.</p>
+ <div id=tuFacts aria-live=polite></div>
+ ${link(record.url, "Read the source")}<p><small>Collected Dec 30, 2026 · Review by Mar 30, 2027 · No legal review</small></p>
+ <details><summary>What does domicile mean?</summary><p>Your permanent home. Ask whose home counts, how long it must be established and which documents show intent to stay. A waiver can reduce a bill without changing residency.</p></details></section>
+ <section><h2>Ask before you commit</h2>
+ <p>Send this to ${campus ? schools[campus] + "’s" : "your college’s"} residency office or registrar. Leave out document numbers and scans.</p>
+ <label>Your draft<textarea id=tuDraft rows=9 readonly></textarea></label>
+ <button id=tuCopy>Copy question</button> <span id=tuNotice role=status></span>
+ <p>Before budgeting, request a written rate for your entry term. Ask whether turning 21 or changing status triggers another review.</p>
+ <div class=actions>${campus ? `<a href="#check/${campus}">Back to campus →</a>` : ""}<a href="#compare">Compare costs →</a><a href="#report">Report a change →</a></div></section>`
+ }`,
+  );
+  $("#tuState").onchange = (e) => {
+    location.hash =
+      "tuition/" +
+      e.target.value +
+      "/" +
+      ($("#tuVisa").selectedIndex === 0 ? "" : $("#tuVisa").value);
+  };
+  const visa = $("#tuVisa");
+  if (statuses.slice(0, 2).includes(id)) visa.value = id;
+  if (!record) return;
+  function refresh() {
+    const all = visa.selectedIndex === 0;
+    const choices = all ? statuses.slice(0, 2) : [visa.value];
+    $("#tuFacts").innerHTML = overdue
+      ? "<p class=late>Review overdue. Check the current policy with your school.</p>"
+      : choices
+          .map(
+            (v) =>
+              `<p><b>${v} child · </b>${record[v] || "Unconfirmed here. Ask whether this child status and the parent’s category qualify for consideration."}</p>`,
+          )
+          .join("");
+    $("#tuDraft").value =
+      "Hello, I’m considering " +
+      (campus ? directory[campus][0] : "your college") +
+      (regions[profile.home] ? " and live in " + regions[profile.home] : "") +
+      ". " +
+      (all
+        ? "How do you assess H-4 and L-2 dependent children separately?"
+        : "I’m an " + visa.value + " dependent child.") +
+      "\n\n" +
+      record.ask +
+      "\n\nCould you send the policy for my entry term, any tuition waiver options, the required documents and the deadlines for initial review and appeal? Thank you.";
+    $("#tuNotice").textContent = "";
+  }
+  visa.onchange = refresh;
+  refresh();
+  $("#tuCopy").onclick = async () => {
+    try {
+      await navigator.clipboard.writeText($("#tuDraft").value);
+      $("#tuNotice").textContent = "Copied.";
+    } catch {
+      $("#tuDraft").select();
+      $("#tuNotice").textContent = "Select Copy on your device.";
+    }
+  };
+}
 function campusLinks(id) {
   const [name, city, state, control, , unit, website, admissions, aid, price] =
     directory[id];
@@ -189,7 +285,7 @@ function campusLinks(id) {
     .map(([url, label]) => link(url, label))
     .join(
       "",
-    )}${link("https://www.nasfaa.org/state_financial_aid_programs", "State aid directory")}</div><small>${unit ? "IPEDS 2024 · Campus links can change." : "Custom entry · No verified campus record."}</small></div>`;
+    )}${tuitionLink(id)}${link("https://www.nasfaa.org/state_financial_aid_programs", "State aid directory")}</div><small>${unit ? "IPEDS 2024 · Campus links can change." : "Custom entry · No verified campus record."}</small></div>`;
 }
 function promptFor(id, i) {
   if (!directory[id]) return guides[i].ask;
@@ -295,7 +391,7 @@ function home() {
 <form><fieldset><legend>My status as a dependent child</legend><div class=choices>${statuses.map((s) => `<label><input required type=radio name=status value="${s}" ${profile.status === s ? "checked" : ""}>${s}</label>`).join("")}</div></fieldset>
 ${picker()}<label>Where I am now<select name=stage>${options(stages, profile.stage ?? 1)}</select></label>
 <button class=primary>Check my situation <span>→</span></button><small>Saved in this browser · No account</small></form></div>
-<div class="quick"><a href="#compare">Compare colleges →</a><a href="#funding">Find scholarships →</a><a href="#stories">Student stories →</a></div><div class=line><h2>Turning 21 soon?</h2><a href="#timeline">Plan backwards from your birthday →</a></div>
+<div class="quick"><a href="#compare">Compare colleges →</a><a href="#funding">Find scholarships →</a><a href="#stories">Student stories →</a></div><div class=line><h2>Could you pay in-state tuition?</h2><a href="#tuition">Check all 50 states & DC →</a></div><div class=line><h2>Turning 21 soon?</h2><a href="#timeline">Plan backwards from your birthday →</a></div>
 <section><small>SAMPLE CHECK / H-4 CHILD</small><h2>Rutgers University</h2><p>New Jersey example · General information · No legal review</p>${topics.map((_, i) => answer({ school: 0, status: "H-4" }, i, true)).join("")}</section>`;
   wirePicker();
   $("form").onsubmit = (e) => {
@@ -470,7 +566,7 @@ function compare() {
     $("#matrix").innerHTML =
       `<p>${status === "Unsure" ? "Choose H-4 or L-2 to see guidance for that status. " : ""}Open a label for details and sources. “Not found” means we lack an answer. <a href="#method">How we check</a></p>
  <div class="sheet" tabindex=0 role=region aria-label="School comparison, scroll sideways for more schools"><table><thead><tr><th scope=col>College</th>${list.map((i) => `<th scope=col><a href="#check/${i}">${shortNames[i]} ↗</a></th>`).join("")}</tr></thead>
- <tbody>${row("Campus", (id) => safe(directory[id][1]) + ", " + directory[id][2] + " · " + ["Custom", "Public", "Private", "Private"][directory[id][3]])}${row(
+ <tbody>${row("Public tuition", (id) => tuitionLink(id) || "Check with campus")}${row("Campus", (id) => safe(directory[id][1]) + ", " + directory[id][2] + " · " + ["Custom", "Public", "Private", "Private"][directory[id][3]])}${row(
    "Resources",
    (id) =>
      [
@@ -736,6 +832,9 @@ function render() {
       a.setAttribute("aria-current", "page");
   });
   switch (route) {
+    case "tuition":
+      tuitionGuide(arg, target);
+      break;
     case "compare":
       compare();
       break;
@@ -788,7 +887,7 @@ function render() {
     case "method":
       page(
         "How we check facts",
-        '<p>Confirmed means a source expressly supports the narrow statement. Depends means conditions need checking. Not found means we lack a specific answer, not that you are ineligible. Needs recheck means our review date passed.</p><p>School guidance applies only to that school. Campus directory from <a href="https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip">NCES IPEDS 2024 (ZIP)</a>. Listing an institution does not verify its current policies or links. Selected policies cover the original NJ campuses plus Princeton, MIT, Harvard, Yale, UC Berkeley and Michigan–Ann Arbor. Other schools receive planning questions and directory links. State grant information covers NJ TAG only. Federal work guidance concerns dependent children. No individual eligibility decisions or legal review.</p><h2>Change log</h2><p>December 30, 2026 · Added national campus search alongside eight NJ schools and six opportunities, six funding leads, separate work sources and a local question log.</p><a href="#report">Prepare a correction →</a>',
+        '<p>Confirmed means a source expressly supports the narrow statement. Depends means conditions need checking. Not found means we lack a specific answer, not that you are ineligible. Needs recheck means our review date passed.</p><p>School guidance applies only to that school. Campus directory from <a href="https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip">NCES IPEDS 2024 (ZIP)</a>. Listing an institution does not verify its current policies or links. Selected policies cover the original NJ campuses plus Princeton, MIT, Harvard, Yale, UC Berkeley and Michigan–Ann Arbor. Other schools receive planning questions and directory links. The tuition guide includes one starting source per state and DC. Only some explicitly address dependent children. Campus examples do not establish statewide rules. State grant information covers NJ TAG only. Federal work guidance concerns dependent children. No individual eligibility decisions or legal review.</p><h2>Change log</h2><p>December 30, 2026 · Added national campus search alongside eight NJ schools and six opportunities, six funding leads, separate work sources and a local question log.</p><a href="#report">Prepare a correction →</a>',
       );
       break;
     case "privacy":

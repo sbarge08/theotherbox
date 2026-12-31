@@ -1,0 +1,331 @@
+{
+  "AL": {
+    "name": "University of Alabama",
+    "scope": "Campus example",
+    "url": "https://registrar.ua.edu/academics-policies/residency-for-tuition-purposes/",
+    "ask": "Which qualifying visa category applies to me, and how do I document my parent's Alabama domicile?"
+  },
+  "AK": {
+    "name": "University of Alaska Southeast",
+    "scope": "Campus example",
+    "url": "https://catalog.uas.alaska.edu/fees-expenses/resident-non-resident-tuition/",
+    "ask": "Can I use the dependent-child route if my parent is an Alaska resident, and whose physical presence counts?"
+  },
+  "AZ": {
+    "name": "Arizona Board of Regents",
+    "scope": "State guidance or law",
+    "url": "https://www.azregents.edu/sites/default/files/2026-09/proposition-308-faq-9-10-2026-r2.pdf#page=2",
+    "ask": "How does the Proposition 308 nonimmigrant exclusion affect me, and is there a separate parental domicile route?"
+  },
+  "AR": {
+    "name": "University of Arkansas System",
+    "scope": "University system",
+    "url": "https://www.uasys.edu/wp-content/uploads/sites/16/2022/06/0520-8-Student-Residency-Status-for-Tuition-and-Fee-Purposes.pdf#page=1",
+    "ask": "Under Board Policy 520.8, how do you determine my residence if my parent moved here for work?"
+  },
+  "CA": {
+    "name": "University of California",
+    "scope": "Campus example",
+    "url": "https://ucop.edu/residency/files/ucrpg.pdf#page=23",
+    "ask": "Which UC residence determination date applies, and who must show physical presence, intent and eligible status?",
+    "H-4": "UC lists H-4 children of H-1B holders as eligible for consideration. It excludes children of H-2A, H-2B and H-3 holders on this route. See pages 23-24.",
+    "L-2": "UC lists L-2 children of L-1A and L-1B holders as eligible for consideration. See page 24. Other residence requirements apply."
+  },
+  "CO": {
+    "name": "Colorado Department of Higher Education",
+    "scope": "State guidance or law",
+    "url": "https://highered.colorado.gov/immigrant-or-resident-alien",
+    "ask": "What proves that my family lived here for a year for reasons other than school?",
+    "H-4": "Colorado excludes H-4 children of H-3 holders. For other parent categories, request a separate review."
+  },
+  "CT": {
+    "name": "University of Connecticut",
+    "scope": "Campus example",
+    "url": "https://admissions.uconn.edu/cost-aid/residency/",
+    "ask": "Which parent status and Connecticut domicile records should I submit for dependent review?",
+    "H-4": "UConn names H-4 as a dependent category it can consider.",
+    "L-2": "UConn names L-2 as a dependent category it can consider."
+  },
+  "DE": {
+    "name": "University of Delaware",
+    "scope": "Campus example",
+    "url": "https://www.udel.edu/academics/registrar/students/student-records/residency/",
+    "ask": "Can undergraduate admissions review my initial classification before I accept my offer?"
+  },
+  "DC": {
+    "name": "University of the District of Columbia",
+    "scope": "Campus example",
+    "url": "https://www.udc.edu/admissions/enroll/establishing-dc-and-metro-residency",
+    "ask": "Are any tuition discounts available outside District or Metro residency?",
+    "H-4": "UDC excludes nonimmigrant visa holders from both District and Metro residency rates.",
+    "L-2": "UDC excludes nonimmigrant visa holders from both District and Metro residency rates."
+  },
+  "FL": {
+    "name": "FloridaShines",
+    "scope": "State guidance or law",
+    "url": "https://www.floridashines.org/residency-for-in-state-tuition",
+    "ask": "Can my parent be the residency claimant, and which records must cover the 12 consecutive months before enrollment?"
+  },
+  "GA": {
+    "name": "University System of Georgia",
+    "scope": "University system",
+    "url": "https://www.usg.edu/student-affairs/tuition-classification-glossary/",
+    "ask": "How do your eligible noncitizen and dependent student definitions interact with the 12-month domicile test?"
+  },
+  "HI": {
+    "name": "Leeward Community College",
+    "scope": "Campus example",
+    "url": "https://www.leeward.hawaii.edu/residency/",
+    "ask": "Which actions by my parent count as evidence of making Hawaii a permanent home?"
+  },
+  "ID": {
+    "name": "Idaho State Board of Education",
+    "scope": "State guidance or law",
+    "url": "https://boardofed.idaho.gov/wp-content/uploads/2026/07/Residency-Pathways-06.02.2022.pdf#page=1",
+    "ask": "Which four-year college residency pathway fits a financially dependent student, and when does the qualifying period begin?"
+  },
+  "IL": {
+    "name": "University of Illinois System",
+    "scope": "University system",
+    "url": "https://www.uaps.uillinois.edu/student_programs/residency_information/faq_about_in-state_and_out-of-state_residency",
+    "ask": "Which entry on the Visa Information Sheet covers my status and my parent's category?",
+    "H-4": "The university says H-4 dependents of H-1B or H-1C holders may qualify. Confirm the domicile requirements."
+  },
+  "IN": {
+    "name": "Indiana University",
+    "scope": "Campus example",
+    "url": "https://registrar.indiana.edu/doc/residence-classification.pdf#page=2",
+    "ask": "If I disagree with my classification, when must I sign and submit my appeal and my parent's evidence?"
+  },
+  "IA": {
+    "name": "University of Iowa",
+    "scope": "Campus example",
+    "url": "https://registrar.uiowa.edu/classification-residents-tuition-purposes",
+    "ask": "If my parent moves out of Iowa, does continuous enrollment protect my classification?"
+  },
+  "KS": {
+    "name": "Kansas Board of Regents",
+    "scope": "State guidance or law",
+    "url": "https://kansasregents.gov/students/residency_faq",
+    "ask": "Does the restriction on temporary visas apply to my dependent category, and are there exceptions?"
+  },
+  "KY": {
+    "name": "Kentucky Council on Postsecondary Education",
+    "scope": "State guidance or law",
+    "url": "https://cpe.ky.gov/legislation/residency.html",
+    "ask": "Which parts of Kentucky's residency regulation apply to a dependent child, and how do I request reconsideration?"
+  },
+  "LA": {
+    "name": "Louisiana State University",
+    "scope": "Campus example",
+    "url": "https://www.cfr.lsu.edu/admissions/cost-aid/residency.php",
+    "ask": "Which family records belong with my residency application, and can I submit them before admission?"
+  },
+  "ME": {
+    "name": "University of Maine System",
+    "scope": "University system",
+    "url": "https://www.maine.edu/apls/apl-iv-g/",
+    "ask": "Does the nonimmigrant restriction apply to my status, and is any separate tuition exception available?"
+  },
+  "MD": {
+    "name": "University of Maryland, College Park",
+    "scope": "Campus example",
+    "url": "https://registrar.umd.edu/residency-reclassification/procedures",
+    "ask": "Should I correct my admissions record or file a reclassification petition, and which term deadline applies?"
+  },
+  "MA": {
+    "name": "Greenfield Community College",
+    "scope": "Campus example",
+    "url": "https://www.gcc.mass.edu/student-financial-services/tuition/residency/",
+    "ask": "Does my rate depend on course time or delivery format as well as residency?"
+  },
+  "MI": {
+    "name": "University of Michigan",
+    "scope": "Campus example",
+    "url": "https://ro.umich.edu/tuition-residency/residency",
+    "ask": "Can I qualify through Michigan school attendance even if my family's temporary status limits the residence route?"
+  },
+  "MN": {
+    "name": "Minnesota State",
+    "scope": "University system",
+    "url": "https://www.minnstate.edu/board/policy/202.html",
+    "ask": "Does this campus offer a discretionary resident rate for my visa category even without resident classification?"
+  },
+  "MS": {
+    "name": "University of Mississippi",
+    "scope": "Campus example",
+    "url": "https://registrar.olemiss.edu/wp-content/uploads/sites/47/2024/09/NEW-Residency-Re-Classification-Petition.pdf#page=2",
+    "ask": "What parent evidence is required for the reclassification petition, and when would a change take effect?"
+  },
+  "MO": {
+    "name": "University of Missouri",
+    "scope": "Campus example",
+    "url": "https://registrar.missouri.edu/residency/",
+    "ask": "Is there a dependent petition route separate from establishing financial independence in Missouri?"
+  },
+  "MT": {
+    "name": "Montana University System",
+    "scope": "University system",
+    "url": "https://mus.edu/Prepare/College/Student_Guide_to_Residency_Pol_2026.pdf#page=6",
+    "ask": "What is this campus's filing deadline and which parent's documents establish residency?"
+  },
+  "NE": {
+    "name": "University of Nebraska–Lincoln",
+    "scope": "Campus example",
+    "url": "https://admissions.unl.edu/cost/residency-policy/",
+    "ask": "Which lawful status documents do you need for me and my parent, and how do I submit them securely?"
+  },
+  "NV": {
+    "name": "Nevada System of Higher Education",
+    "scope": "University system",
+    "url": "https://nshe.nevada.edu/wp-content/uploads/file/BoardOfRegents/Handbook/title4/T4-CH15%20Regulations%20for%20Determining%20Residency%20and%20Tuition%20Charges.pdf#page=10",
+    "ask": "Under Title 4, Chapter 15, can my parent's move for employment affect my classification or a fee exemption?"
+  },
+  "NH": {
+    "name": "University System of New Hampshire",
+    "scope": "University system",
+    "url": "https://www.usnh.edu/policy/bot/iv-financial-policies/e-classification-students-tuition-purposes-residency-rules",
+    "ask": "Whose domicile controls my rate if my parents live in different states?"
+  },
+  "NJ": {
+    "name": "New Jersey Legislature",
+    "scope": "State guidance or law",
+    "url": "https://pub.njleg.state.nj.us/Bills/2020/AL21/341_.HTM",
+    "ask": "Which records prove my parent's status, high school attendance, graduation and enrollment dates?",
+    "H-4": "The public college exemption includes H-4 dependents of H-1B holders with at least three years of NJ high school, NJ graduation or equivalent and enrollment beginning in fall 2013 or later. Ask the college to verify every condition.",
+    "L-2": "This exemption names certain H-1B and O-1/O-2 dependents. It does not list L-2. Ask about other residency routes."
+  },
+  "NM": {
+    "name": "New Mexico Higher Education Department",
+    "scope": "State guidance or law",
+    "url": "https://hed.nm.gov/financial-aid/residency-requirements",
+    "ask": "If I am under 23, how does my parent's tax return affect dependency and evidence of New Mexico residence?"
+  },
+  "NY": {
+    "name": "SUNY state-operated campuses",
+    "scope": "University system",
+    "url": "https://www.suny.edu/SUNYPP/pdf.cfm?doc_id=402#page=1",
+    "ask": "What establishes the required period of New York domicile, and do you need my parent's approval notice?",
+    "H-4": "SUNY distinguishes children of H-1B or H-1C holders from families of H-2 or H-3 holders. Confirm the principal category."
+  },
+  "NC": {
+    "name": "North Carolina Residency Determination Service",
+    "scope": "State guidance or law",
+    "url": "https://www.ncresidency.org/media/3safqses/rds_guidebook.pdf#page=19",
+    "ask": "Which records should I provide to RDS, and what happens if my status changes during the term?",
+    "H-4": "The RDS guide lists H-4 as eligible for consideration while valid. Domicile still matters.",
+    "L-2": "The RDS guide lists L-2 as eligible for consideration while valid. Domicile still matters."
+  },
+  "ND": {
+    "name": "North Dakota University System",
+    "scope": "University system",
+    "url": "https://und.edu/one-stop/_files/docs/ndus-procedure-residency-tuition-2019.pdf#page=1",
+    "ask": "Has the 2019 procedure changed, and which dependent or reduced-rate category should I request?"
+  },
+  "OH": {
+    "name": "Ohio State University",
+    "scope": "Campus example",
+    "url": "https://registrar.osu.edu/student-hub/ohio-residency-for-tuition/immigration-status-and-ohio-residency-for-tuition/",
+    "ask": "Which residency rule fits my parent's employment and address history, and what current documents do you need?",
+    "H-4": "Ohio State lists H-4 on the eligible side of its immigration chart. The residency test is separate.",
+    "L-2": "Ohio State lists L-2 on the eligible side of its immigration chart. The residency test is separate."
+  },
+  "OK": {
+    "name": "Oklahoma State Regents for Higher Education",
+    "scope": "State guidance or law",
+    "url": "https://okhighered.org/current-college-students/residency/?highlight=residency",
+    "ask": "Who must document 12 months of domicile, and is there an exception for a parent's job transfer?"
+  },
+  "OR": {
+    "name": "University of Oregon",
+    "scope": "Campus example",
+    "url": "https://policies.uoregon.edu/sites/default/files/III.08.01%20Residence%20Classification%20-%20REVISION.pdf#page=10",
+    "ask": "How do you evaluate my parent's reason for moving to Oregon if I enroll immediately?"
+  },
+  "PA": {
+    "name": "Pennsylvania State System of Higher Education",
+    "scope": "University system",
+    "url": "https://passhe.edu/offices/legal/student-residency.html",
+    "ask": "How do I show Pennsylvania domicile through my parent, and who hears a classification appeal?"
+  },
+  "RI": {
+    "name": "University of Rhode Island",
+    "scope": "Campus example",
+    "url": "https://web.uri.edu/admission/residency-policies/",
+    "ask": "Which parent's residence determines my initial rate if I attended high school elsewhere?"
+  },
+  "SC": {
+    "name": "South Carolina Commission on Higher Education",
+    "scope": "State guidance or law",
+    "url": "https://www.che.sc.gov/sc-residency-information",
+    "ask": "How do the approved visa list and the share of support my parent provided over the last year affect my case?"
+  },
+  "SD": {
+    "name": "University of South Dakota",
+    "scope": "Campus example",
+    "url": "https://www.usd.edu/-/media/Project/USD/DotEdu/About/Departments-Offices-and-Resources/Dean-of-Students/USDStudentHandbook.pdf#page=50",
+    "ask": "How do I request a registrar review, and is a regional tuition rate available if I am a nonresident?"
+  },
+  "TN": {
+    "name": "University of Tennessee, Knoxville",
+    "scope": "Campus example",
+    "url": "https://onestop.utk.edu/registration-records/residency-classification/",
+    "ask": "If my parent relocates for work during my degree, when can I request reclassification?"
+  },
+  "TX": {
+    "name": "University of Texas at Austin",
+    "scope": "Campus example",
+    "url": "https://registrar.utexas.edu/residency/immigration",
+    "ask": "Can I use my parent's Texas domicile, and what proof of employment and dependency is required?",
+    "H-4": "UT Austin lists H-4 children of H-1B holders only for this domicile route.",
+    "L-2": "UT Austin lists L-2 children of L-1 holders for this domicile route."
+  },
+  "UT": {
+    "name": "University of Utah",
+    "scope": "Campus example",
+    "url": "https://admissions.utah.edu/information-resources/residency/mandatory-reading-for-all-residency-for-tuition-purpose-applicants/residency-student-status-citizenship-and-immigration-requirements/",
+    "ask": "Can I request the separate high school waiver if I attended three years and graduated in Utah?",
+    "H-4": "The university excludes unlisted visas from reclassification. Its list does not include H-4.",
+    "L-2": "The university excludes unlisted visas from reclassification. Its list does not include L-2."
+  },
+  "VT": {
+    "name": "University of Vermont",
+    "scope": "Campus example",
+    "url": "https://www.uvm.edu/registrar/residency-policy",
+    "ask": "What evidence of my family's permanent home carries weight beyond a Vermont mailing address?"
+  },
+  "VA": {
+    "name": "State Council of Higher Education for Virginia",
+    "scope": "State guidance or law",
+    "url": "https://www.schev.edu/financial-aid/in-state-residency/",
+    "ask": "How do I establish which parent supplies my presumed domicile if I live apart from them?"
+  },
+  "WA": {
+    "name": "Washington Student Achievement Council",
+    "scope": "State guidance or law",
+    "url": "https://wsac.wa.gov/student-residency",
+    "ask": "Which domicile route applies to my family, and does my parent's immigration category qualify separately?",
+    "H-4": "Washington lists H-4 among statuses it can consider. The parent's category can affect the dependent route.",
+    "L-2": "Washington lists L-2 among statuses it can consider. The parent's category can affect the dependent route."
+  },
+  "WV": {
+    "name": "West Virginia Higher Education Policy Commission",
+    "scope": "State guidance or law",
+    "url": "https://www.wvhepc.edu/wp-content/uploads/2015/05/HEPC-Series-25-SOS-Final-File-2015-04-21.pdf#page=1",
+    "ask": "Under the current version of Series 25, when must I apply relative to the tuition payment deadline?"
+  },
+  "WI": {
+    "name": "Universities of Wisconsin",
+    "scope": "University system",
+    "url": "https://www.wisconsin.edu/tuition-and-fees/residency-for-tuition-purposes/",
+    "ask": "How do I document bona fide residence for the required period, usually 12 months, as a dependent?",
+    "H-4": "H-4 is listed as eligible to establish bona fide residence. Other conditions still apply.",
+    "L-2": "L-2 is listed as eligible to establish bona fide residence. Other conditions still apply."
+  },
+  "WY": {
+    "name": "University of Wyoming",
+    "scope": "Campus example",
+    "url": "https://www.uwyo.edu/regs-policies/_files/docs/regulations-2021/uw_reg_2-200_approved_10-13-21.pdf#page=1",
+    "ask": "Under the current version of Regulation 2-200, how is my parent's Wyoming employment evaluated?"
+  }
+}
