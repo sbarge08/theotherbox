@@ -255,7 +255,7 @@ function tuitionGuide(code, id, selection) {
     const ids = [
       ...new Set(matching.flatMap((r) => r.schoolIds || [r.schoolId])),
     ]
-      .filter((n) => !campus || n === Number(campus))
+      .filter((n) => directory[n][3] === 1 && (!campus || n === Number(campus)))
       .sort((a, b) => schools[a].localeCompare(schools[b]));
     $("#tuCampus").innerHTML = ids.length
       ? "<section><h2>" +
@@ -481,16 +481,125 @@ function resolveRule(p, i) {
   };
   return { r, result, body, badge };
 }
+// Only approved public summaries belong here. Never add originals or private notes.
+const publishedReplies = [];
+function officeAnswers(p, i) {
+  return publishedReplies
+    .filter(
+      (a) =>
+        a.schoolId === p.school &&
+        a.topic === topics[i] &&
+        a.statuses.includes(p.status) &&
+        a.permission === "granted" &&
+        a.officeVerified === true &&
+        a.office &&
+        a.date &&
+        a.term &&
+        a.summary,
+    )
+    .map((a) => {
+      const image =
+        a.imagePermission === "granted" &&
+        a.redacted === true &&
+        /^replies\/[a-z0-9_-]+\.(png|webp|jpg)$/.test(a.image)
+          ? `<a href="${a.image}" target="_blank" rel="noopener"><img style="max-width:100%;height:auto" loading="lazy" alt="Redacted reply from ${safe(a.office)}. Summary above." src="${a.image}">Open redacted reply ↗</a>`
+          : "";
+      return `<details class=officeReply><summary>Office reply · ${safe(a.date)}</summary><b>${safe(a.office)} · ${safe(a.term)} · ${safe(p.status)}</b><p>${safe(a.summary)}</p>${image}<small>Shared with permission. This answer concerns the circumstances and term shown. Confirm it for your own case.</small></details>`;
+    })
+    .join("");
+}
+function evidenceLabel(r) {
+  if (!r) return "No published answer on file";
+  if (r.schoolIds || r.sourceType === "UC system") return "Shared policy";
+  if (r.schoolId === null) return "State source";
+  return r.sourceType === "Published budget"
+    ? "Published budget"
+    : "Campus source";
+}
+function policyIndex() {
+  page(
+    "College <mark>sources</mark>",
+    `<p>Browse colleges with published guidance on admissions, tuition or institutional aid. A source may cover only one requirement. Office replies appear separately when shared with permission.</p>
+ <label>Search by college or city<input id=sourceQuery type=search></label>
+ <div class=locations><label>State<select id=sourceLoc>${stateOptions("", "All locations")}</select></label>
+ <label>Show<select id=sourceFilter><option value="">Any topic</option><option value="all">All three topics</option><option value="apply">Admissions</option><option value="tuition">Tuition</option><option value="college">College aid</option></select></label></div>
+ <p id=sourceTotal role=status></p><div id=sourceList></div>`,
+  );
+  const categories = ["apply", "tuition", "college"];
+  const groups = new Map();
+  for (const r of rules) {
+    if (!categories.includes(r.topic)) continue;
+    for (const id of r.schoolIds ?? (r.schoolId == null ? [] : [r.schoolId])) {
+      if (!groups.has(id)) groups.set(id, []);
+      groups.get(id).push(r);
+    }
+  }
+  const list = [...groups.keys()].sort((a, b) =>
+    schools[a].localeCompare(schools[b]),
+  );
+  function show() {
+    const term = norm($("#sourceQuery").value),
+      loc = $("#sourceLoc").value,
+      f = $("#sourceFilter").value;
+    const matches = list.filter((id) => {
+      const [name, city, state, , alias] = directory[id],
+        items = groups.get(id);
+      return (
+        (!loc || loc === state) &&
+        norm([name, city, alias].join(" ")).includes(term) &&
+        (!f ||
+          (f === "all"
+            ? categories.every((t) => items.some((r) => r.topic === t))
+            : items.some((r) => r.topic === f)))
+      );
+    });
+    $("#sourceTotal").textContent =
+      matches.length +
+      " of " +
+      list.length +
+      " campuses with campus or shared sources";
+    $("#sourceList").innerHTML =
+      matches
+        .map((id) => {
+          const entries = groups.get(id);
+          return `<details class=custom><summary>${schools[id]} · ${directory[id][2]}</summary>${categories
+            .map((t) => {
+              const rs = entries.filter((r) => r.topic === t);
+              return (
+                `<h3>${names[topics.indexOf(t)]}</h3>` +
+                (rs.length
+                  ? rs
+                      .map(
+                        (r) =>
+                          `<p><b>${r.statuses.join(" / ")} · ${evidenceLabel(r)}</b><br>${today > r.recheckBy ? "Review overdue. Check the current source." : safe(r.plainText)}<br>${link(r.sourceUrl, "Read source")} · Checked ${r.checkedOn}</p>`,
+                      )
+                      .join("")
+                  : "<p>No campus source on file yet.</p>")
+              );
+            })
+            .join(
+              "",
+            )}<a href="#check/${id}">Use this school in my plan →</a></details>`;
+        })
+        .join("") ||
+      '<p>No published match here. <a href="#home">Search the full directory</a> for college links and questions.</p>';
+  }
+  $("#sourceQuery").oninput =
+    $("#sourceLoc").onchange =
+    $("#sourceFilter").onchange =
+      show;
+  show();
+}
 function answer(p, i, sample = false) {
   const { r, result, body, badge } = resolveRule(p, i);
-  return `<div class=row><h3>${names[i]}</h3><strong class="${result}">${badge[result]}</strong><p>${body}</p><details><summary>${r ? "Source & question" : "Get a question"}</summary>${r ? link(r.sourceUrl, r.sourceType + " guidance") + "<br><small>Checked " + r.checkedOn + " · Review by " + r.recheckBy + " · " + (r.reviewer || "Not legally reviewed") + "</small>" : ""}<p>${r?.draftQuestion || safe(promptFor(p.school, i))}</p>${sample ? "" : '<a href="#ask/' + questionIndex(i) + '">Draft a message →</a> · '}<a href="#report/'+(r?.id||'gap')+'">Report a problem</a></details></div>`;
+  return `<div class=row><h3>${names[i]}</h3><strong class="${result}">${badge[result]}</strong><p>${body}</p>${sample ? "" : officeAnswers(p, i)}<details><summary>${r ? "Source & question" : "Get a question"}</summary>${r ? link(r.sourceUrl, r.sourceType + " guidance") + "<br><small>Checked " + r.checkedOn + " · Review by " + r.recheckBy + " · " + (r.reviewer || "Not legally reviewed") + "</small>" : ""}<p>${r?.draftQuestion || safe(promptFor(p.school, i))}</p>${sample ? "" : '<a href="#ask/' + questionIndex(i) + '">Draft a message →</a> · '}<a href="#report/'+(r?.id||'gap')+'">Report a problem</a></details></div>`;
 }
 function home() {
   main.innerHTML = `<div class=hero><div><small>01 / COLLEGE ON A DEPENDENT VISA</small><h1>Grew up here.<br><mark>Which box</mark><br>are you?</h1><p>Search ${count} US colleges and training schools. Compare costs, find campus offices and prepare questions about your status.</p></div>
 <form><fieldset><legend>My status as a dependent child</legend><div class=choices>${statuses.map((s) => `<label><input required type=radio name=status value="${s}" ${profile.status === s ? "checked" : ""}>${s}</label>`).join("")}</div></fieldset>
 ${picker()}<label>Where I am now<select name=stage>${options(stages, profile.stage ?? 1)}</select></label>
 <button class=primary>Check my situation <span>→</span></button><small>Saved in this browser · No account</small></form></div>
-<div class="quick"><a href="#compare">Compare colleges →</a><a href="#funding">Find scholarships →</a><a href="#stories">Student stories →</a></div><div class=line><h2>Could you pay in-state tuition?</h2><a href="#tuition">Check all 50 states & DC →</a></div><div class=line><h2>Turning 21 soon?</h2><a href="#timeline">Plan backwards from your birthday →</a></div>
+<div class="quick"><a href="#compare">Compare colleges →</a><a href="#funding">Find scholarships →</a><a href="#stories">Student stories →</a></div><div class=line><h2>What has your college published?</h2><a href="#sources">Browse college sources →</a></div><div class=line><h2>Could you pay in-state tuition?</h2><a href="#tuition">Check all 50 states & DC →</a></div><div class=line><h2>Turning 21 soon?</h2><a href="#timeline">Plan backwards from your birthday →</a></div>
 <section><small>SAMPLE CHECK / H-4 CHILD</small><h2>Rutgers University</h2><p>New Jersey example · General information · No legal review</p>${topics.map((_, i) => answer({ school: 0, status: "H-4" }, i, true)).join("")}</section>`;
   wirePicker();
   $("form").onsubmit = (e) => {
@@ -681,7 +790,7 @@ function compare() {
    .map((_, t) =>
      row(names[t], (school) => {
        const { result, body, r, badge } = resolveRule({ school, status }, t);
-       return `<details><summary><b class="${result}">${badge[result]}</b></summary>${body}<br>${r ? link(r.sourceUrl, r.sourceType) + "<br><small>Checked " + r.checkedOn + " · Review by " + r.recheckBy + "</small>" : ""}<br><a href="#ask/${questionIndex(t)}/${school}">Ask about this</a></details>`;
+       return `<details><summary><b class="${result}">${badge[result]}</b></summary>${body}${officeAnswers({ school, status }, t)}<br>${r ? link(r.sourceUrl, r.sourceType) + "<br><small>Checked " + r.checkedOn + " · Review by " + r.recheckBy + "</small>" : ""}<br><a href="#ask/${questionIndex(t)}/${school}">Ask about this</a></details>`;
      }),
    )
    .join("")}
@@ -1086,6 +1195,9 @@ function render() {
     case "stories":
       stories();
       break;
+    case "sources":
+      policyIndex();
+      break;
     case "state-aid":
       stateAid(arg);
       break;
@@ -1135,7 +1247,7 @@ function render() {
     case "method":
       page(
         "How we check facts",
-        '<p>Confirmed means a source expressly supports the narrow statement. Depends means conditions need checking. Not found means we lack a specific answer, not that you are ineligible. Needs recheck means our review date passed.</p><p>School guidance applies only to that school. Campus directory from <a href="https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip">NCES IPEDS 2024 (ZIP)</a>. Listing an institution does not verify its current policies or links. Tuition results distinguish individual college policies from system and state guidance mapped to selected campuses. A source about applying for residency cannot establish your personal rate. Other schools receive planning questions and directory links. The tuition guide includes one starting source per state and DC. Only some explicitly address dependent children. Campus examples do not establish statewide rules. The aid planner lists a program or resource in every state and DC. Some are campus examples. Sources can confirm a specific program requirement while leaving H-4 or L-2 eligibility unresolved. College sources describe the named institution’s guidance. School results use selected program examples. Confirm that your campus participates. College aid entries address specific programs or application steps. The federal note covers 2026–27 and does not determine eligibility for a particular award. Federal work guidance concerns dependent children. No individual eligibility decisions or legal review.</p><h2>Change log</h2><p>December 31, 2026 · Reviewed the remaining ten aid sources and added program questions for LA, MD, ND, OH, PA, SD, TN, UT, VA and WV.</p><p>December 31, 2026 · Added home and college state funding questions and program sources.</p><p>December 30, 2026 · Separated federal, state and college aid. Added admissions guidance and scholarship filters.</p><p>December 30, 2026 · Added tuition guidance for 52 more campuses and linked campus residency instructions where available.</p><p>December 30, 2026 · Added national campus search alongside eight NJ schools and six opportunities, six funding leads, separate work sources and a local question log.</p><a href="#report">Prepare a correction →</a>',
+        '<p>Confirmed means a source expressly supports the narrow statement. Depends means conditions need checking. Not found means we lack a specific answer, not that you are ineligible. Needs recheck means our review date passed.</p><p>School guidance applies only to that school. Campus directory from <a href="https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip">NCES IPEDS 2024 (ZIP)</a>. Listing an institution does not verify its current policies or links. Tuition results distinguish individual college policies from system and state guidance mapped to selected campuses. A source about applying for residency cannot establish your personal rate. Other schools receive planning questions and directory links. The tuition guide includes one starting source per state and DC. Only some explicitly address dependent children. Campus examples do not establish statewide rules. The aid planner lists a program or resource in every state and DC. Some are campus examples. Sources can confirm a specific program requirement while leaving H-4 or L-2 eligibility unresolved. College sources describe the named institution’s guidance. School results use selected program examples. Confirm that your campus participates. College aid entries address specific programs or application steps. The federal note covers 2026–27 and does not determine eligibility for a particular award. Federal work guidance concerns dependent children. No individual eligibility decisions or legal review.</p><h2>College correspondence</h2><p>Published sources and direct responses are separate. When a college permits sharing, its dated response is labeled by campus, office, topic, entry term and dependent status. A redacted image is included only with permission. A response does not guarantee an individual outcome.</p><a href="#sources">Browse college sources →</a><h2>Change log</h2><p>December 31, 2026 · Expanded admissions, tuition and institutional aid records. Added a searchable source index.</p><p>December 31, 2026 · Reviewed the remaining ten aid sources and added program questions for LA, MD, ND, OH, PA, SD, TN, UT, VA and WV.</p><p>December 31, 2026 · Added home and college state funding questions and program sources.</p><p>December 30, 2026 · Separated federal, state and college aid. Added admissions guidance and scholarship filters.</p><p>December 30, 2026 · Added tuition guidance for 52 more campuses and linked campus residency instructions where available.</p><p>December 30, 2026 · Added national campus search alongside eight NJ schools and six opportunities, six funding leads, separate work sources and a local question log.</p><a href="#report">Prepare a correction →</a>',
       );
       break;
     case "privacy":

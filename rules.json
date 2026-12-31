@@ -12,10 +12,10 @@
     "result": "depends",
     "sourceUrl": "https://admissions.rutgers.edu/costs-and-aid/financial-aid/nj-tuition-eligibility",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
-    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+    "draftQuestion": "Does the H-1B dependent exemption use the parent’s status at application or enrollment, and what proof is required?"
   },
   {
     "id": "r1",
@@ -30,10 +30,10 @@
     "result": "depends",
     "sourceUrl": "https://admissions.rutgers.edu/costs-and-aid/financial-aid/nj-tuition-eligibility",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
-    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+    "draftQuestion": "Is there a separate domicile route for L-2 children excluded from the high school exemption?"
   },
   {
     "id": "r2",
@@ -48,10 +48,10 @@
     "result": "depends",
     "sourceUrl": "https://www.njit.edu/registrar/how-residency-determined",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
-    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+    "draftQuestion": "How does an H-4 child document the H-1B parent provision, and when is the exemption reviewed?"
   },
   {
     "id": "r3",
@@ -66,15 +66,15 @@
     "result": "depends",
     "sourceUrl": "https://www.njit.edu/registrar/how-residency-determined",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
-    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+    "draftQuestion": "Can a dependent of an L-1 parent request a domicile review outside the H-1B provision?"
   },
   {
     "id": "r4",
-    "claim": "NJIT directs noncitizens to complete the nonresident section and document status for tuition review. Confirm the admissions category separately.",
-    "plainText": "NJIT directs noncitizens to complete the nonresident section and document status for tuition review. Confirm the admissions category separately.",
+    "claim": "NJIT welcomes applicants regardless of status and includes H and L categories in its noncitizen guidance. This page does not assign an admissions category.",
+    "plainText": "NJIT welcomes applicants regardless of status and includes H and L categories in its noncitizen guidance. This page does not assign an admissions category.",
     "statuses": [
       "H-4",
       "L-2"
@@ -83,12 +83,12 @@
     "schoolId": 1,
     "topic": "apply",
     "result": "depends",
-    "sourceUrl": "https://www.njit.edu/registrar/how-residency-determined",
+    "sourceUrl": "https://www.njit.edu/global/noncitizen-students-without-f-or-j-status",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
-    "draftQuestion": "Which application category should I use? Does my U.S. schooling affect English testing, transcript requirements or proof of funds? How should I handle a required SSN field if I have none?"
+    "draftQuestion": "Which application category and financial documents should US high school graduates use if they do not need an I-20?"
   },
   {
     "id": "r5",
@@ -103,10 +103,10 @@
     "result": "depends",
     "sourceUrl": "https://www.montclair.edu/admissions-aid/tuition-and-fees/undergraduate-student-costs",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
-    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+    "draftQuestion": "Which published tuition budget applies to an L-2 dependent whose parent works and pays taxes in New Jersey?"
   },
   {
     "id": "r6",
@@ -122,10 +122,10 @@
     "result": "depends",
     "sourceUrl": "https://www.montclair.edu/admissions-aid/how-apply-montclair-state-university/international-applicants",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
-    "draftQuestion": "Which application category should I use? Does my U.S. schooling affect English testing, transcript requirements or proof of funds? How should I handle a required SSN field if I have none?"
+    "draftQuestion": "Are US high school graduates on dependent visas considered international, and do dual-enrollment credits count toward the 16-credit transfer threshold?"
   },
   {
     "id": "r7",
@@ -140,28 +140,28 @@
     "result": "depends",
     "sourceUrl": "https://stockton.edu/policy-procedure/documents/policies/II-6.4.pdf",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
-    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+    "draftQuestion": "Does a supporting parent’s 12 months of domicile count for an L-2 dependent? Which proof and filing dates apply?"
   },
   {
     "id": "r8",
-    "claim": "TCNJ publishes a residency analysis form. Ask for the current version and any newer dependent exemptions before relying on this older document.",
-    "plainText": "TCNJ publishes a residency analysis form. Ask for the current version and any newer dependent exemptions before relying on this older document.",
+    "claim": "TCNJ directs admitted students challenging residency to submit a residency analysis form to Records and Registration after admission. Its FAQ does not decide L-2 eligibility.",
+    "plainText": "TCNJ directs admitted students challenging residency to submit a residency analysis form to Records and Registration after admission. Its FAQ does not decide L-2 eligibility.",
     "statuses": [
       "L-2"
     ],
     "state": "NJ",
     "schoolId": 4,
     "topic": "tuition",
-    "result": "not_found",
-    "sourceUrl": "https://policies.tcnj.edu/wp-content/uploads/sites/247/2018/02/Residency-for-Tuition-Purposes.pdf",
+    "result": "depends",
+    "sourceUrl": "https://admissions.tcnj.edu/applications/international-applicants/faq/",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
-    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+    "draftQuestion": "Can an L-2 student request a residency review after admission but before paying a deposit?"
   },
   {
     "id": "r9",
@@ -213,10 +213,10 @@
     "result": "depends",
     "sourceUrl": "https://www.kean.edu/offices/registrars-office/registrars-forms-and-policies/new-jersey-resident-classification",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
-    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+    "draftQuestion": "What documents and submission deadline apply to the exemption for a child of an H-1B holder?"
   },
   {
     "id": "r14",
@@ -231,10 +231,10 @@
     "result": "depends",
     "sourceUrl": "https://www.kean.edu/offices/registrars-office/registrars-forms-and-policies/new-jersey-resident-classification",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
-    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+    "draftQuestion": "Is L-2 eligible for any exception to your temporary visa rule or a separate residency review?"
   },
   {
     "id": "r15",
@@ -249,10 +249,10 @@
     "result": "depends",
     "sourceUrl": "https://www.ramapo.edu/registrar/residency-requirements/?hide=false",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
-    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+    "draftQuestion": "Which dependent classifications qualify for the parental domicile route after 12 months in New Jersey?"
   },
   {
     "id": "r16",
@@ -267,10 +267,10 @@
     "result": "depends",
     "sourceUrl": "https://www.wpunj.edu/registrar/residency/Proof%20of%20Residency%20Form.pdf",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
-    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+    "draftQuestion": "Besides a tax return showing dependency, which immigration documents and residence dates are required?"
   },
   {
     "id": "campus-186131",
@@ -286,8 +286,8 @@
     "result": "depends",
     "sourceUrl": "https://admission.princeton.edu/faqs",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
     "draftQuestion": "Which application category should I use? Does my U.S. schooling affect English testing, transcript requirements or proof of funds? How should I handle a required SSN field if I have none?"
   },
@@ -305,8 +305,8 @@
     "result": "depends",
     "sourceUrl": "https://mitadmissions.org/apply/firstyear/international/",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
     "draftQuestion": "Which application category should I use? Does my U.S. schooling affect English testing, transcript requirements or proof of funds? How should I handle a required SSN field if I have none?"
   },
@@ -324,8 +324,8 @@
     "result": "depends",
     "sourceUrl": "https://college.harvard.edu/admissions/apply/international-applicants",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
     "draftQuestion": "Which application category should I use? Does my U.S. schooling affect English testing, transcript requirements or proof of funds? How should I handle a required SSN field if I have none?"
   },
@@ -343,8 +343,8 @@
     "result": "depends",
     "sourceUrl": "https://admissions.yale.edu/international",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
     "draftQuestion": "Which application category should I use? Does my U.S. schooling affect English testing, transcript requirements or proof of funds? How should I handle a required SSN field if I have none?"
   },
@@ -361,8 +361,8 @@
     "result": "depends",
     "sourceUrl": "https://www.registrar.berkeley.edu/residency/immigration/",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
     "draftQuestion": "Which documents establish my 366 days of qualifying status and my parent's domicile? How will a change of status affect my classification?"
   },
@@ -379,8 +379,8 @@
     "result": "depends",
     "sourceUrl": "https://www.registrar.berkeley.edu/residency/immigration/",
     "sourceType": "School",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
     "draftQuestion": "Which documents establish my 366 days of qualifying status and my parent's domicile? How will a change of status affect my classification?"
   },
@@ -424,8 +424,8 @@
     "plainText": "UC lists H-4 children of H-1B holders as eligible for consideration. It excludes children of H-2A, H-2B and H-3 holders on this route. See pages 23-24. Ask which Statement of Legal Residence to complete for your entry term.",
     "sourceUrl": "https://ucop.edu/residency/files/ucrpg.pdf#page=23",
     "sourceType": "University of California",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
     "draftQuestion": "Which UC residence determination date applies, and who must show physical presence, intent and eligible status?"
   },
@@ -450,8 +450,8 @@
     "plainText": "UC lists L-2 children of L-1A and L-1B holders as eligible for consideration. See page 24. Other residence requirements apply. Ask which Statement of Legal Residence to complete for your entry term.",
     "sourceUrl": "https://ucop.edu/residency/files/ucrpg.pdf#page=23",
     "sourceType": "University of California",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
     "draftQuestion": "Which UC residence determination date applies, and who must show physical presence, intent and eligible status?"
   },
@@ -565,8 +565,8 @@
     "plainText": "Ohio State lists H-4 on the eligible side of its immigration chart. The residency test is separate.",
     "sourceUrl": "https://registrar.osu.edu/student-hub/ohio-residency-for-tuition/immigration-status-and-ohio-residency-for-tuition/",
     "sourceType": "Ohio State University",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
     "draftQuestion": "Which residency rule fits my parent's employment and address history, and what current documents do you need?"
   },
@@ -582,8 +582,8 @@
     "plainText": "Ohio State lists L-2 on the eligible side of its immigration chart. The residency test is separate.",
     "sourceUrl": "https://registrar.osu.edu/student-hub/ohio-residency-for-tuition/immigration-status-and-ohio-residency-for-tuition/",
     "sourceType": "Ohio State University",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
     "draftQuestion": "Which residency rule fits my parent's employment and address history, and what current documents do you need?"
   },
@@ -599,8 +599,8 @@
     "plainText": "UT Austin lists H-4 children of H-1B holders only for this domicile route. The university still needs to verify Texas domicile and dependency.",
     "sourceUrl": "https://registrar.utexas.edu/residency/immigration",
     "sourceType": "University of Texas at Austin",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
     "draftQuestion": "Can I use my parent's Texas domicile, and what proof of employment and dependency is required?"
   },
@@ -616,8 +616,8 @@
     "plainText": "UT Austin lists L-2 children of L-1 holders for this domicile route. The university still needs to verify Texas domicile and dependency.",
     "sourceUrl": "https://registrar.utexas.edu/residency/immigration",
     "sourceType": "University of Texas at Austin",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
     "draftQuestion": "Can I use my parent's Texas domicile, and what proof of employment and dependency is required?"
   },
@@ -795,8 +795,8 @@
     "plainText": "Georgia Tech excludes visa holders from resident classification. Ask about the separate Economic Advantage waiver if a family member works full time in Georgia on an employment visa and is pursuing permanent residence.",
     "sourceUrl": "https://admission.gatech.edu/tuition-classification/faq",
     "sourceType": "Georgia Tech admissions",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null,
     "draftQuestion": "Can a dependent child receive the Economic Advantage waiver in my case? What evidence of employment and permanent residence processing do you accept, and when must I apply?"
   },
@@ -916,7 +916,6 @@
       110644,
       110653,
       110662,
-      110671,
       110680,
       110705,
       110714,
@@ -932,8 +931,8 @@
     "draftQuestion": "Will my transcript satisfy the English requirement? Which application category should I use?",
     "sourceUrl": "https://admission.universityofcalifornia.edu/admission-requirements/first-year-requirements/english-language-proficiency.html",
     "sourceType": "UC first-year admissions",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null
   },
   {
@@ -950,8 +949,8 @@
     "draftQuestion": "Does my graduation location and first-year or transfer status put me in the domestic application process?",
     "sourceUrl": "https://admissions.utexas.edu/apply/frequently-asked-questions/",
     "sourceType": "UT Austin",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null
   },
   {
@@ -968,8 +967,8 @@
     "draftQuestion": "Which transcript and enrollment documents do you require from a US high school graduate remaining in dependent status?",
     "sourceUrl": "https://admission.gatech.edu/international/first-year",
     "sourceType": "Georgia Tech",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null
   },
   {
@@ -986,8 +985,8 @@
     "draftQuestion": "How will you classify my aid request if I attended a US high school?",
     "sourceUrl": "https://admission.stanford.edu/apply/international/index.html",
     "sourceType": "Stanford",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null
   },
   {
@@ -1004,8 +1003,8 @@
     "draftQuestion": "How do I indicate financial need now, and what happens if I first need help after enrolling?",
     "sourceUrl": "https://admission.stanford.edu/apply/international/index.html",
     "sourceType": "Stanford",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null
   },
   {
@@ -1040,8 +1039,8 @@
     "draftQuestion": "Which parent income records do you need, and how do I submit them securely?",
     "sourceUrl": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
     "sourceType": "MIT",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null
   },
   {
@@ -1058,8 +1057,8 @@
     "draftQuestion": "Which parent income records and deadlines apply to my Princeton Financial Aid Application?",
     "sourceUrl": "https://admission.princeton.edu/cost-aid",
     "sourceType": "Princeton",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null
   },
   {
@@ -1076,8 +1075,8 @@
     "draftQuestion": "What should I submit through IDOC, and is an alternative available if I cannot pay the CSS Profile fee?",
     "sourceUrl": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
     "sourceType": "Harvard College",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null
   },
   {
@@ -1094,8 +1093,8 @@
     "draftQuestion": "Which forms do I need for Yale aid if I am not eligible for federal aid?",
     "sourceUrl": "https://admissions.yale.edu/international",
     "sourceType": "Yale",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null
   },
   {
@@ -1112,8 +1111,8 @@
     "draftQuestion": "Which departmental awards or tuition waivers can I request while remaining in dependent status?",
     "sourceUrl": "https://admission.gatech.edu/international/visa-process",
     "sourceType": "Georgia Tech",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null
   },
   {
@@ -1130,8 +1129,8 @@
     "draftQuestion": "Does your international exclusion apply to my status, and are there departmental scholarships with different rules?",
     "sourceUrl": "https://undergrad.osu.edu/cost-and-aid/merit-based-scholarships",
     "sourceType": "Ohio State",
-    "checkedOn": "2026-12-30",
-    "recheckBy": "2027-03-30",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
     "reviewer": null
   },
   {
@@ -1637,6 +1636,937 @@
     "checkedOn": "2026-12-31",
     "recheckBy": "2027-03-31",
     "reviewer": null
+  },
+  {
+    "id": "check-0-apply",
+    "schoolId": 0,
+    "topic": "apply",
+    "plainText": "Rutgers lists high school abroad and certain college enrollment histories in its international criteria. English-medium schooling can support a case-by-case English test waiver. Ask how a US high school senior in dependent status should apply.",
+    "draftQuestion": "For a New Jersey high school senior without a US passport or postsecondary enrollment, which first-year application category and English waiver steps apply?",
+    "sourceUrl": "https://admissions.rutgers.edu/apply/international-applicants",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-3-apply",
+    "schoolId": 3,
+    "topic": "apply",
+    "plainText": "Stockton lists an English proficiency waiver after at least three academic years in an American high school. Confirm your application category separately.",
+    "draftQuestion": "What documents prove three years at a US high school for the English waiver, and should a dependent apply through international admissions?",
+    "sourceUrl": "https://www2.stockton.edu/admissions/international-admission-application.html",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-4-apply",
+    "schoolId": 4,
+    "topic": "apply",
+    "plainText": "TCNJ’s international first-year instructions require TOEFL or IELTS if English is not your first language or not the language of instruction. Ask whether this checklist applies to you.",
+    "draftQuestion": "Can a US high school graduate whose first language is not English get a testing waiver, and which application checklist applies?",
+    "sourceUrl": "https://admissions.tcnj.edu/applications/international-applicants/guidelines-for-international-freshmen-applicants/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-5-apply",
+    "schoolId": 5,
+    "topic": "apply",
+    "plainText": "Kean says domestic and international applicants use the same application system. Its description of studying outside your home country may leave long-term US residents unsure which category fits.",
+    "draftQuestion": "How does Kean define home country for a dependent educated in New Jersey? Are English tests or proof of funding required without an F-1 request?",
+    "sourceUrl": "https://www.kean.edu/offices/admissions/international-admissions-frequently-asked-questions",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-6-apply",
+    "schoolId": 6,
+    "topic": "apply",
+    "plainText": "Ramapo describes its international first-year route for students seeking F-1 status. Confirm which route applies if you intend to stay in dependent status.",
+    "draftQuestion": "Should someone staying in dependent status use the F-1 applicant checklist or a different application route?",
+    "sourceUrl": "https://www.ramapo.edu/undergraduate/international/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-7-apply",
+    "schoolId": 7,
+    "topic": "apply",
+    "plainText": "William Paterson lists graduation or expected graduation from a US high school among its English test waiver routes. Confirm the admission category separately.",
+    "draftQuestion": "How do US high school seniors request the English test waiver, and which immigration documents are needed if no I-20 is requested?",
+    "sourceUrl": "https://www.wpunj.edu/admissions/international/freshman/index.html",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-0-college",
+    "schoolId": 0,
+    "topic": "college",
+    "plainText": "Rutgers–New Brunswick automatically considers admitted international first-year students on valid nonimmigrant visas for international scholarships. Mason Gross has a separate talent process. Confirm your classification.",
+    "draftQuestion": "Would a dependent with an NJ tuition exemption be reviewed for international scholarships, regular merit awards or both? What happens to renewal after a status change?",
+    "sourceUrl": "https://admissions.rutgers.edu/new-brunswick-scholarships",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-1-college",
+    "schoolId": 1,
+    "topic": "college",
+    "plainText": "Albert Dorman Honors College describes automatic consideration for additional scholarships for newly admitted first-year students. Check individual award restrictions and whether this applies outside Honors.",
+    "draftQuestion": "Which Honors and non-Honors awards consider dependents automatically without a federal aid application?",
+    "sourceUrl": "https://honors.njit.edu/content/scholarships",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-2-college",
+    "schoolId": 2,
+    "topic": "college",
+    "plainText": "Montclair lists merit and talent awards for international students and says it does not offer need-based aid to students on international visas. Confirm how it treats dependent children.",
+    "draftQuestion": "Does the international need-based aid restriction apply to a dependent with an NJ tuition exemption? Which merit and talent awards remain open?",
+    "sourceUrl": "https://www.montclair.edu/admissions-aid/financial-aid/international-scholarships-and-aid",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-3-college",
+    "schoolId": 3,
+    "topic": "college",
+    "plainText": "From fall 2027 Stockton’s first-year International Student Scholarship requires international admission, a GPA of at least 2.75 and campus housing. Confirm dependent eligibility before budgeting.",
+    "draftQuestion": "Can dependent students qualify for the International Student Scholarship while receiving an NJ tuition exemption? Is there a commuter alternative?",
+    "sourceUrl": "https://www2.stockton.edu/admissions/scholarships.html",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-4-college",
+    "schoolId": 4,
+    "topic": "college",
+    "plainText": "TCNJ lists limited international merit scholarships and recommends completing the application early. The FAQ does not settle which award pool covers dependents.",
+    "draftQuestion": "Does the international merit review include dependent students educated in New Jersey, and does residency reclassification change an award?",
+    "sourceUrl": "https://admissions.tcnj.edu/applications/international-applicants/faq/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-5-college",
+    "schoolId": 5,
+    "topic": "college",
+    "plainText": "Kean says incoming undergraduate applicants, including international applicants, receive automatic merit consideration. Award-specific conditions still apply.",
+    "draftQuestion": "Which automatic undergraduate scholarships allow dependent status and can be combined with a resident tuition rate?",
+    "sourceUrl": "https://www.kean.edu/offices/admissions/graduate/international-financial-aid-resources",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-6-college",
+    "schoolId": 6,
+    "topic": "college",
+    "plainText": "Ramapo automatically considers all first-year applicants for fall 2027 merit scholarships using admissions materials. Ask about award-specific conditions.",
+    "draftQuestion": "Can dependents receive fall 2027 merit awards without FAFSA, and does changing to F-1 affect renewal?",
+    "sourceUrl": "https://www.ramapo.edu/scholarships/scholarships-for-incoming-students/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-7-college",
+    "schoolId": 7,
+    "topic": "college",
+    "plainText": "William Paterson usually considers admitted students automatically for scholarships. Confirm whether each award requires an aid form or citizenship status.",
+    "draftQuestion": "Which automatic merit awards can dependent students receive without FAFSA or the NJ alternative application?",
+    "sourceUrl": "https://www.wpunj.edu/admissions/undergraduate/funding-your-education/index.html",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-204796-apply",
+    "schoolId": 204796,
+    "topic": "apply",
+    "plainText": "Ohio State’s international first-year route covers secondary graduates without US citizenship, permanent residence, refugee status or asylum who have not enrolled in college after high school. High school college classes do not count.",
+    "draftQuestion": "Does a dependent who graduates from an Ohio high school use the international first-year checklist even when eligible for Ohio tuition?",
+    "sourceUrl": "https://undergrad.osu.edu/apply/international-freshmen",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "OH"
+  },
+  {
+    "id": "check-228778-college",
+    "schoolId": 228778,
+    "topic": "college",
+    "plainText": "UT Austin uses a Scholarship Interest Form in MyStatus for university and some partner awards. Ask which awards accept dependents and what other forms are required.",
+    "draftQuestion": "Does submitting the MyStatus Scholarship Interest Form cover dependents who use the domestic freshman route? Which awards also require TASFA or another form?",
+    "sourceUrl": "https://admissions.utexas.edu/cost-aid/financial-aid/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "TX"
+  },
+  {
+    "id": "check-110635-college",
+    "schoolId": 110635,
+    "topic": "college",
+    "plainText": "Berkeley lists institutional scholarships for international undergraduates. Confirm the classification used for each scholarship separately from tuition residency.",
+    "draftQuestion": "Which international undergraduate scholarships accept dependent status, and does California tuition residence change that answer?",
+    "sourceUrl": "https://financialaid.berkeley.edu/types-of-aid-at-berkeley/scholarships/regents-and-chancellors-scholarship/international-student-scholarships/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "CA"
+  },
+  {
+    "id": "check-110644-college",
+    "schoolId": 110644,
+    "topic": "college",
+    "plainText": "UC Davis describes automatic scholarship consideration for entering students based on their admissions application. Its out-of-state page distinguishes this from need-based funding.",
+    "draftQuestion": "Which automatic awards accept dependent students, and how is eligibility reassessed if resident status changes?",
+    "sourceUrl": "https://financialaid.ucdavis.edu/undergraduate/apply/out-of-state",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "CA"
+  },
+  {
+    "id": "check-110653-college",
+    "schoolId": 110653,
+    "topic": "college",
+    "plainText": "UC system guidance says few scholarships are available to international students. We have no Irvine-specific determination for dependents.",
+    "draftQuestion": "Which UC Irvine scholarships accept dependents without a federal aid record, and do you require a campus application?",
+    "sourceUrl": "https://admission.universityofcalifornia.edu/tuition-financial-aid/who-can-get-financial-aid/",
+    "sourceType": "UC system",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "CA"
+  },
+  {
+    "id": "check-110662-college",
+    "schoolId": 110662,
+    "topic": "college",
+    "plainText": "UCLA’s international admissions page says it does not award undergraduate aid or scholarships to students without US citizenship or permanent residence. Confirm how the campus treats your status and any exceptions.",
+    "draftQuestion": "Does UCLA apply the international undergraduate funding restriction to a California high school graduate in dependent status who qualifies for resident tuition?",
+    "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "CA"
+  },
+  {
+    "id": "check-110671-college",
+    "schoolId": 110671,
+    "topic": "college",
+    "plainText": "UC Riverside describes automatic Achievement Scholarship consideration for international first-year and transfer students under its nonresident program. Confirm whether your tuition rate affects it.",
+    "draftQuestion": "Can a dependent receive the Achievement Scholarship for Nonresidents, and what happens to it if tuition residency changes?",
+    "sourceUrl": "https://discover.ucr.edu/international",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "CA"
+  },
+  {
+    "id": "check-110680-college",
+    "schoolId": 110680,
+    "topic": "college",
+    "plainText": "UC San Diego directs international undergraduates to campus resources for other funding options. Its application page does not confirm a specific award for dependents.",
+    "draftQuestion": "If neither FAFSA nor the California Dream Act Application fits, how can a dependent request a campus aid estimate and scholarship review?",
+    "sourceUrl": "https://fas.ucsd.edu/applying/undergraduates/index.html",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "CA"
+  },
+  {
+    "id": "check-110705-college",
+    "schoolId": 110705,
+    "topic": "college",
+    "plainText": "UC Santa Barbara describes international aid and scholarships as very limited. Ask about specific campus funds before including them in a budget.",
+    "draftQuestion": "Which UCSB undergraduate funds accept dependents, and what financial verification applies when no I-20 is needed?",
+    "sourceUrl": "https://admissions.sa.ucsb.edu/international",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "CA"
+  },
+  {
+    "id": "check-110714-college",
+    "schoolId": 110714,
+    "topic": "college",
+    "plainText": "UC Santa Cruz lists the Undergraduate Dean’s Award for international student consideration. Verify your classification and any nonresident tuition conditions.",
+    "draftQuestion": "Are dependent first-year applicants considered for the Undergraduate Dean’s Award, and can a change in tuition residency reduce it?",
+    "sourceUrl": "https://admissions.ucsc.edu/posts/international-student-timeline",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "CA"
+  },
+  {
+    "id": "check-445188-college",
+    "schoolId": 445188,
+    "topic": "college",
+    "plainText": "UC Merced lists F-1 international students or non-California domestic students for its Global Access Program Scholarship. H-4 and L-2 are not F-1. Confirm whether the domestic category applies.",
+    "draftQuestion": "Can a dependent living outside California qualify through the domestic route for Global Access? What happens if the student changes status?",
+    "sourceUrl": "https://admissions.ucmerced.edu/apply/international-requirements/undergraduate-admissions-international-students-scholarship",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "CA"
+  },
+  {
+    "id": "check-110671-apply",
+    "schoolId": 110671,
+    "topic": "apply",
+    "plainText": "UC Riverside considers applicants without US citizenship or permanent residence international. Confirm English and transcript requirements based on schooling separately.",
+    "draftQuestion": "Does a US high school graduate remaining in dependent status need to supply financial certification or extra transcripts?",
+    "sourceUrl": "https://discover.ucr.edu/international",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "CA"
+  },
+  {
+    "id": "check-186131-tuition",
+    "schoolId": 186131,
+    "topic": "tuition",
+    "plainText": "The 2027–28 undergraduate budget lists $71,200 for tuition alone, before aid. This figure excludes other costs and does not establish dependent-specific fees.",
+    "draftQuestion": "Does the published 2027–28 tuition figure of $71,200 apply to dependents? Which additional fees or insurance costs apply, and can family coverage qualify for a waiver?",
+    "sourceUrl": "https://admission.princeton.edu/cost-aid/fees-payment-options",
+    "sourceType": "Published budget",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NJ"
+  },
+  {
+    "id": "check-166683-tuition",
+    "schoolId": 166683,
+    "topic": "tuition",
+    "plainText": "The 2026–27 undergraduate budget lists $66,720 for tuition alone, before aid. This figure excludes other costs and does not establish dependent-specific fees.",
+    "draftQuestion": "Does the published 2026–27 tuition figure of $66,720 apply to dependents? Which additional fees or insurance costs apply, and can family coverage qualify for a waiver?",
+    "sourceUrl": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
+    "sourceType": "Published budget",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "MA"
+  },
+  {
+    "id": "check-166027-tuition",
+    "schoolId": 166027,
+    "topic": "tuition",
+    "plainText": "The 2026–27 undergraduate budget lists $62,226 for tuition alone, before aid. This figure excludes other costs and does not establish dependent-specific fees.",
+    "draftQuestion": "Does the published 2026–27 tuition figure of $62,226 apply to dependents? Which additional fees or insurance costs apply, and can family coverage qualify for a waiver?",
+    "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works",
+    "sourceType": "Published budget",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "MA"
+  },
+  {
+    "id": "check-130794-tuition",
+    "schoolId": 130794,
+    "topic": "tuition",
+    "plainText": "The 2026–27 undergraduate budget lists $72,500 for tuition alone, before aid. This figure excludes other costs and does not establish dependent-specific fees.",
+    "draftQuestion": "Does the published 2026–27 tuition figure of $72,500 apply to dependents? Which additional fees or insurance costs apply, and can family coverage qualify for a waiver?",
+    "sourceUrl": "https://finaid.yale.edu/coa",
+    "sourceType": "Published budget",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "CT"
+  },
+  {
+    "id": "check-243744-tuition",
+    "schoolId": 243744,
+    "topic": "tuition",
+    "plainText": "The 2026–27 undergraduate budget lists $67,731 for tuition alone, before aid. This figure excludes other costs and does not establish dependent-specific fees.",
+    "draftQuestion": "Does the published 2026–27 tuition figure of $67,731 apply to dependents? Which additional fees or insurance costs apply, and can family coverage qualify for a waiver?",
+    "sourceUrl": "https://financialaid.stanford.edu/undergrad/budget/index.html",
+    "sourceType": "Published budget",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "CA"
+  },
+  {
+    "id": "campus-171128-apply-H-4",
+    "schoolId": 171128,
+    "topic": "apply",
+    "plainText": "Michigan Tech says incoming students keeping H-4 or L-2 status do not need financial documents for this step. Upload a copy of the passport photo page through the application portal.",
+    "draftQuestion": "How far before enrollment must a student report a planned change to F-1, and when does proof of funds become necessary?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://www.mtu.edu/admissions/apply/international/first-year/",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "MI"
+  },
+  {
+    "id": "campus-171128-tuition-H-4",
+    "schoolId": 171128,
+    "topic": "tuition",
+    "plainText": "Michigan Tech lists 2026–27 undergraduate tuition of $20,396 for Michigan residents and $46,294 for nonresidents before fees. The table does not establish your rate.",
+    "draftQuestion": "Can a dependent use a parent’s Michigan domicile to establish resident tuition? Which proof and review dates apply?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://www.mtu.edu/admissions/financial/tuition/",
+    "sourceType": "Published budget",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "MI"
+  },
+  {
+    "id": "campus-171128-college-H-4",
+    "schoolId": 171128,
+    "topic": "college",
+    "plainText": "Michigan Tech’s International Ambassador Scholarship targets citizens and residents of other countries. Eligible admitted undergraduates receive automatic consideration. Check how residence is defined for a US high school graduate.",
+    "draftQuestion": "Does living in the US on a dependent visa affect the foreign residence requirement for the International Ambassador Scholarship?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://www.mtu.edu/finaid/students/international/international/",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "MI"
+  },
+  {
+    "id": "campus-138600-apply-H-4",
+    "schoolId": 138600,
+    "topic": "apply",
+    "plainText": "Agnes Scott explicitly requires proof of financial support from applicants in the US on H-4 or L-2, even if an I-20 is not needed.",
+    "draftQuestion": "Which financial documents and amounts do you require when the student will stay in dependent status?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://www.agnesscott.edu/admission/undergraduate-admission/international-students/application-requirements.html",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "GA"
+  },
+  {
+    "id": "campus-138600-tuition-H-4",
+    "schoolId": 138600,
+    "topic": "tuition",
+    "plainText": "Agnes Scott lists $54,321 in undergraduate tuition for 2027–28 before fees. Its international table has a different year heading. Ask which budget applies.",
+    "draftQuestion": "Which tuition, insurance and other charges should a US high school graduate on dependent status use for fall 2027?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://www.agnesscott.edu/admission/undergraduate-admission/cost-of-attendance.html",
+    "sourceType": "Published budget",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "GA"
+  },
+  {
+    "id": "campus-138600-college-H-4",
+    "schoolId": 138600,
+    "topic": "college",
+    "plainText": "Agnes Scott includes international students in its fall 2027 $100K+ Promise. The college describes at least $25,000 per year in renewable merit aid for admitted students. Confirm individual terms.",
+    "draftQuestion": "Does the $100K+ Promise cover both dependent categories and what are the renewal conditions after a status change?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://www.agnesscott.edu/admission/undergraduate-admission/scholarships-financial-aid/100k-promise.html",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "GA"
+  },
+  {
+    "id": "campus-224323-apply-H-4",
+    "schoolId": 224323,
+    "topic": "apply",
+    "plainText": "University of Dallas lists H-4 and L-2 among exemptions from the bank-certified Confirmation of Financial Resources form after admission. This exemption concerns that form only.",
+    "draftQuestion": "What proof of dependent status replaces the Confirmation of Financial Resources, and when would you request it?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://udallas.edu/admissions-aid/undergraduate/international-students/",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "TX"
+  },
+  {
+    "id": "campus-224323-tuition-H-4",
+    "schoolId": 224323,
+    "topic": "tuition",
+    "plainText": "The University of Dallas lists 2027–28 undergraduate tuition of $56,680 for all three housing arrangements before other charges. Confirm status-specific costs separately.",
+    "draftQuestion": "Are insurance charges or international fees assessed for dependents who do not require an I-20?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://udallas.edu/admissions-aid/financial-aid/undergraduate-financial-aid/undergrad-cost-attend/",
+    "sourceType": "Published budget",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "TX"
+  },
+  {
+    "id": "campus-224323-college-H-4",
+    "schoolId": 224323,
+    "topic": "college",
+    "plainText": "Dallas lists automatic merit awards for qualifying fall 2027 freshmen based on admissions materials. A separate merit application is not required. Ask which awards cover your status.",
+    "draftQuestion": "Are dependents considered in the same merit pool, and can an award be renewed after a visa change?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://udallas.edu/admissions-aid/financial-aid/types-of-aid-scholarships//",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "TX"
+  },
+  {
+    "id": "campus-174066-apply-H-4",
+    "schoolId": 174066,
+    "topic": "apply",
+    "plainText": "Minnesota Twin Cities directs temporary visa holders without US citizenship, permanent residence or refugee status to its international first-year admissions overview.",
+    "draftQuestion": "Which international application documents can US high school graduates skip when no I-20 is requested?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://admissions.tc.umn.edu/admissions/international-freshman-admissions-overview",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "MN"
+  },
+  {
+    "id": "campus-174066-tuition-H-4",
+    "schoolId": 174066,
+    "topic": "tuition",
+    "plainText": "Minnesota tells H-4 students graduating from Minnesota high schools to contact Resident Classification for a review. The page does not promise a resident rate.",
+    "draftQuestion": "What is the resident classification process for H-4 children graduating from Minnesota high schools?",
+    "statuses": [
+      "H-4"
+    ],
+    "sourceUrl": "https://admissions.tc.umn.edu/cost-aid/cost-aid-scholarships/costs-scholarships-and-visas-international-students",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "MN"
+  },
+  {
+    "id": "campus-174066-tuition-L-2",
+    "schoolId": 174066,
+    "topic": "tuition",
+    "plainText": "Minnesota lists L visas among categories that may be considered for residence. Check the L-2 child rules and the parent’s domicile separately.",
+    "draftQuestion": "Does the L category include L-2 children, and whose domicile and proof of residence control?",
+    "statuses": [
+      "L-2"
+    ],
+    "sourceUrl": "https://admissions.tc.umn.edu/cost-aid/cost-aid-scholarships/costs-scholarships-and-visas-international-students",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "MN"
+  },
+  {
+    "id": "campus-174066-college-H-4",
+    "schoolId": 174066,
+    "topic": "college",
+    "plainText": "Minnesota Twin Cities explicitly considers H-4 and L-2 applicants for the Global Excellence Scholarship. Meet the relevant admission deadline and submit the finances certification. Transfer applicants have a priority deadline. Review is not an award.",
+    "draftQuestion": "Can a dependent who qualifies for Minnesota tuition receive Global Excellence? Which certification is needed without an I-20?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://admissions.tc.umn.edu/global-excellence-scholarships",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "MN"
+  },
+  {
+    "id": "campus-199148-apply-H-4",
+    "schoolId": 199148,
+    "topic": "apply",
+    "plainText": "UNC Greensboro asks transfer applicants from US colleges for a copy of their valid visa and names H-4 and L-2 as examples. Confirm first-year requirements separately.",
+    "draftQuestion": "Do first-year US high school graduates need the visa copy mentioned in your transfer instructions, and which application category applies?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://admissions.uncg.edu/admissions/international-admissions/international-requirements/",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NC"
+  },
+  {
+    "id": "campus-199148-college-H-4",
+    "schoolId": 199148,
+    "topic": "college",
+    "plainText": "UNCG offers limited international merit scholarships without a separate application. The awards are for one year with possible renewal for one more year based on merit.",
+    "draftQuestion": "Are H-4 and L-2 students considered for the international scholarship, and does an in-state rate affect renewal?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://admissions.uncg.edu/admissions/international-admissions/",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NC"
+  },
+  {
+    "id": "campus-131399-apply-H-4",
+    "schoolId": 131399,
+    "topic": "apply",
+    "plainText": "UDC names H-4 and L-2 on its undergraduate international checklist. The same checklist also mentions pending permanent residence. Ask how the office applies those conditions to your case.",
+    "draftQuestion": "Is a pending permanent residence application required to use the international checklist, or is dependent status alone sufficient?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://www.udc.edu/apply/",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "DC"
+  },
+  {
+    "id": "campus-131399-college-H-4",
+    "schoolId": 131399,
+    "topic": "college",
+    "plainText": "UDC’s financial aid office directs students to Scholarship Universe for award information. Its page does not confirm which scholarships accept dependents.",
+    "draftQuestion": "Which Scholarship Universe awards can a dependent apply for without FAFSA, and when can incoming students access the portal?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://www.udc.edu/financial-aid/types-of-financial-aid/",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "DC"
+  },
+  {
+    "id": "campus-130989-apply-H-4",
+    "schoolId": 130989,
+    "topic": "apply",
+    "plainText": "Goldey-Beacom provides a separate international undergraduate checklist for students attending in H-4, L-2 or other non-F-1 statuses. Check transcript and translation instructions there.",
+    "draftQuestion": "Which financial and transcript records do you require from a US high school graduate using the different visa statuses checklist?",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "sourceUrl": "https://www.gbc.edu/admissions-aid/international-admissions/?ecopen=different-visa-statuses-i-e-h4-l2-tn-etc",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "DE"
+  },
+  {
+    "id": "campus-149222-tuition-H-4",
+    "schoolId": 149222,
+    "topic": "tuition",
+    "plainText": "Southern Illinois University Carbondale includes H-4 in domestic undergraduate tuition classification after documentation. This statement concerns tuition only.",
+    "draftQuestion": "Which documents establish the H-4 domestic undergraduate rate? Does L-2 have a separate classification route?",
+    "statuses": [
+      "H-4"
+    ],
+    "sourceUrl": "https://tuition.siuc.edu/domesticUG.html",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "IL"
+  },
+  {
+    "id": "campus-139940-apply-H-4",
+    "schoolId": 139940,
+    "topic": "apply",
+    "plainText": "Georgia State says H-4 holders may study without changing to F-1. Ask admissions which application type and documents apply.",
+    "draftQuestion": "Can a dependent register without an I-20, and what proof of ongoing status does the university need?",
+    "statuses": [
+      "H-4"
+    ],
+    "sourceUrl": "https://isss.gsu.edu/incoming-students/step-1-admissions/faq-international-admissions/",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "GA"
+  },
+  {
+    "id": "campus-196097-apply-H-4",
+    "schoolId": 196097,
+    "topic": "apply",
+    "plainText": "Stony Brook says most dependents such as H-4 students can study while accompanying their family. Confirm enrollment documentation and application category with the campus.",
+    "draftQuestion": "Which admission and enrollment steps apply if the student does not request F-1 sponsorship?",
+    "statuses": [
+      "H-4"
+    ],
+    "sourceUrl": "https://www.stonybrook.edu/undergraduate-admissions/international/visas.html",
+    "sourceType": "School",
+    "result": "depends",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null,
+    "state": "NY"
   },
   {
     "id": "r12",

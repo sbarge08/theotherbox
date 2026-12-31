@@ -496,7 +496,8 @@ td output {
     display: none;
   }
   body {
-    font-size: 11pt;
+    font-size: 10.5pt;
+    line-height: 1.25;
     width: 100%;
   }
   h1,
@@ -508,7 +509,7 @@ td output {
   }
   .row {
     display: block;
-    padding: 8px 0;
+    padding: 5px 0;
   }
   .row p {
     margin: 3px;

@@ -311,5 +311,50 @@
     "type": "Funding",
     "checked": "2026-12-30",
     "review": "2027-01-30"
+  },
+  {
+    "id": "campus-award-174066",
+    "school": 174066,
+    "title": "Minnesota Twin Cities · Global Excellence",
+    "level": "Both",
+    "field": "Merit",
+    "info": "Minnesota Twin Cities explicitly considers H-4 and L-2 applicants for the Global Excellence Scholarship. Meet the relevant admission deadline and submit the finances certification. Transfer applicants have a priority deadline. Review is not an award.",
+    "check": "Can a dependent who qualifies for Minnesota tuition receive Global Excellence? Which certification is needed without an I-20?",
+    "type": "Funding",
+    "url": "https://admissions.tc.umn.edu/global-excellence-scholarships",
+    "timing": "Check first-year or transfer deadlines",
+    "end": null,
+    "checked": "2026-12-31",
+    "review": "2027-01-31"
+  },
+  {
+    "id": "campus-award-138600",
+    "school": 138600,
+    "title": "Agnes Scott · $100K+ Promise",
+    "level": "Both",
+    "field": "Merit",
+    "info": "Agnes Scott includes international students in its fall 2027 $100K+ Promise. The college describes at least $25,000 per year in renewable merit aid for admitted students. Confirm individual terms.",
+    "check": "Does the $100K+ Promise cover both dependent categories and what are the renewal conditions after a status change?",
+    "type": "Funding",
+    "url": "https://www.agnesscott.edu/admission/undergraduate-admission/scholarships-financial-aid/100k-promise.html",
+    "timing": "Fall 2027 entry",
+    "end": null,
+    "checked": "2026-12-31",
+    "review": "2027-01-31"
+  },
+  {
+    "id": "campus-award-224323",
+    "school": 224323,
+    "title": "University of Dallas · First-year merit",
+    "level": "High school",
+    "field": "Merit",
+    "info": "Dallas lists automatic merit awards for qualifying fall 2027 freshmen based on admissions materials. A separate merit application is not required. Ask which awards cover your status.",
+    "check": "Are dependents considered in the same merit pool, and can an award be renewed after a visa change?",
+    "type": "Funding",
+    "url": "https://udallas.edu/admissions-aid/financial-aid/types-of-aid-scholarships//",
+    "timing": "Fall 2027 entry",
+    "end": null,
+    "checked": "2026-12-31",
+    "review": "2027-01-31"
   }
 ]
