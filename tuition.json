@@ -29,7 +29,17 @@
     "url": "https://ucop.edu/residency/files/ucrpg.pdf#page=23",
     "ask": "Which UC residence determination date applies, and who must show physical presence, intent and eligible status?",
     "H-4": "UC lists H-4 children of H-1B holders as eligible for consideration. It excludes children of H-2A, H-2B and H-3 holders on this route. See pages 23-24.",
-    "L-2": "UC lists L-2 children of L-1A and L-1B holders as eligible for consideration. See page 24. Other residence requirements apply."
+    "L-2": "UC lists L-2 children of L-1A and L-1B holders as eligible for consideration. See page 24. Other residence requirements apply.",
+    "campusLinks": {
+      "110644": "https://registrar.ucdavis.edu/tuition/residence/processes/slr-basics",
+      "110653": "https://www.reg.uci.edu/residency/classification.html",
+      "110662": "https://registrar.ucla.edu/fees-residence/residence-requirements/statement-legal-residence",
+      "110671": "https://registrar.ucr.edu/tuition-fees/residency-for-tuition",
+      "110680": "https://students.ucsd.edu/finances/fees/residence/info-for-prospective-students.html",
+      "110705": "https://catalog.ucsb.edu/academicsandpolicies/studentlife/feesandfinaid/residencyfortuition",
+      "110714": "https://catalog.ucsc.edu/en/current/general-catalog/resources-residency-and-policies/california-residence-and-nonresident-supplemental-tuition",
+      "445188": "https://registrar.ucmerced.edu/CAResidency"
+    }
   },
   "CO": {
     "name": "Colorado Department of Higher Education",
@@ -89,7 +99,11 @@
     "scope": "University system",
     "url": "https://www.uaps.uillinois.edu/student_programs/residency_information/faq_about_in-state_and_out-of-state_residency",
     "ask": "Which entry on the Visa Information Sheet covers my status and my parent's category?",
-    "H-4": "The university says H-4 dependents of H-1B or H-1C holders may qualify. Confirm the domicile requirements."
+    "H-4": "The university says H-4 dependents of H-1B or H-1C holders may qualify. Confirm the domicile requirements.",
+    "campusLinks": {
+      "145600": "https://registrar.uic.edu/current-students/residency/",
+      "145637": "https://www.registrar.illinois.edu/residency-for-tuition-purposes-2/"
+    }
   },
   "IN": {
     "name": "Indiana University",
@@ -214,7 +228,12 @@
     "url": "https://www.ncresidency.org/media/3safqses/rds_guidebook.pdf#page=19",
     "ask": "Which records should I provide to RDS, and what happens if my status changes during the term?",
     "H-4": "The RDS guide lists H-4 as eligible for consideration while valid. Domicile still matters.",
-    "L-2": "The RDS guide lists L-2 as eligible for consideration while valid. Domicile still matters."
+    "L-2": "The RDS guide lists L-2 as eligible for consideration while valid. Domicile still matters.",
+    "campusLinks": {
+      "199139": "https://ncresidency.charlotte.edu/apply/",
+      "199148": "https://spartancentral.uncg.edu/tuition-billing-payments/nc-residency-for-tuition-purposes/",
+      "199218": "https://www.uncw.edu/admissions/undergraduate/apply/residency"
+    }
   },
   "ND": {
     "name": "North Dakota University System",
@@ -306,7 +325,11 @@
     "url": "https://wsac.wa.gov/student-residency",
     "ask": "Which domicile route applies to my family, and does my parent's immigration category qualify separately?",
     "H-4": "Washington lists H-4 among statuses it can consider. The parent's category can affect the dependent route.",
-    "L-2": "Washington lists L-2 among statuses it can consider. The parent's category can affect the dependent route."
+    "L-2": "Washington lists L-2 among statuses it can consider. The parent's category can affect the dependent route.",
+    "campusLinks": {
+      "236939": "https://residency.wsu.edu/faqs/tuition/",
+      "236948": "https://registrar.washington.edu/residency/"
+    }
   },
   "WV": {
     "name": "West Virginia Higher Education Policy Commission",
@@ -320,7 +343,10 @@
     "url": "https://www.wisconsin.edu/tuition-and-fees/residency-for-tuition-purposes/",
     "ask": "How do I document bona fide residence for the required period, usually 12 months, as a dependent?",
     "H-4": "H-4 is listed as eligible to establish bona fide residence. Other conditions still apply.",
-    "L-2": "L-2 is listed as eligible to establish bona fide residence. Other conditions still apply."
+    "L-2": "L-2 is listed as eligible to establish bona fide residence. Other conditions still apply.",
+    "campusLinks": {
+      "240444": "https://registrar.wisc.edu/residence/"
+    }
   },
   "WY": {
     "name": "University of Wyoming",

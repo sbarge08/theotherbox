@@ -350,10 +350,27 @@
   },
   {
     "id": "campus-110635",
-    "claim": "Berkeley lists L-2 and H-4 children of H-1 principals as potentially qualifying. The usual route requires 366 continuous days in qualifying status before the term and other residency tests. Dependent undergraduates under 24 should check parent requirements too.",
-    "plainText": "Berkeley lists L-2 and H-4 children of H-1 principals as potentially qualifying. The usual route requires 366 continuous days in qualifying status before the term and other residency tests. Dependent undergraduates under 24 should check parent requirements too.",
+    "claim": "Berkeley lists H-4 children of H-1 principals for consideration. Confirm the exact parent category. The usual route requires 366 continuous days in qualifying status before the first day of instruction. Other residence and parent requirements apply.",
+    "plainText": "Berkeley lists H-4 children of H-1 principals for consideration. Confirm the exact parent category. The usual route requires 366 continuous days in qualifying status before the first day of instruction. Other residence and parent requirements apply.",
     "statuses": [
-      "H-4",
+      "H-4"
+    ],
+    "state": "CA",
+    "schoolId": 110635,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://www.registrar.berkeley.edu/residency/immigration/",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which documents establish my 366 days of qualifying status and my parent's domicile? How will a change of status affect my classification?"
+  },
+  {
+    "id": "campus-110635-L2",
+    "claim": "Berkeley lists L-2 as a qualifying category. Ask how to document your relationship to the L-1A or L-1B parent. The usual route requires 366 continuous days in qualifying status before the first day of instruction. Other residence and parent requirements apply.",
+    "plainText": "Berkeley lists L-2 as a qualifying category. Ask how to document your relationship to the L-1A or L-1B parent. The usual route requires 366 continuous days in qualifying status before the first day of instruction. Other residence and parent requirements apply.",
+    "statuses": [
       "L-2"
     ],
     "state": "CA",
@@ -365,7 +382,7 @@
     "checkedOn": "2026-12-30",
     "recheckBy": "2027-03-30",
     "reviewer": null,
-    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+    "draftQuestion": "Which documents establish my 366 days of qualifying status and my parent's domicile? How will a change of status affect my classification?"
   },
   {
     "id": "campus-170976",
@@ -385,6 +402,457 @@
     "recheckBy": "2027-03-30",
     "reviewer": null,
     "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "rate-CA-H-4",
+    "schoolIds": [
+      110644,
+      110653,
+      110662,
+      110671,
+      110680,
+      110705,
+      110714,
+      445188
+    ],
+    "state": "CA",
+    "statuses": [
+      "H-4"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "UC lists H-4 children of H-1B holders as eligible for consideration. It excludes children of H-2A, H-2B and H-3 holders on this route. See pages 23-24. Ask which Statement of Legal Residence to complete for your entry term.",
+    "sourceUrl": "https://ucop.edu/residency/files/ucrpg.pdf#page=23",
+    "sourceType": "University of California",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which UC residence determination date applies, and who must show physical presence, intent and eligible status?"
+  },
+  {
+    "id": "rate-CA-L-2",
+    "schoolIds": [
+      110644,
+      110653,
+      110662,
+      110671,
+      110680,
+      110705,
+      110714,
+      445188
+    ],
+    "state": "CA",
+    "statuses": [
+      "L-2"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "UC lists L-2 children of L-1A and L-1B holders as eligible for consideration. See page 24. Other residence requirements apply. Ask which Statement of Legal Residence to complete for your entry term.",
+    "sourceUrl": "https://ucop.edu/residency/files/ucrpg.pdf#page=23",
+    "sourceType": "University of California",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which UC residence determination date applies, and who must show physical presence, intent and eligible status?"
+  },
+  {
+    "id": "rate-CT-H-4",
+    "schoolIds": [
+      129020,
+      436818,
+      436827,
+      436836,
+      463056
+    ],
+    "state": "CT",
+    "statuses": [
+      "H-4"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "UConn names H-4 as a dependent category it can consider. Ask One Stop to review your family’s Connecticut residency.",
+    "sourceUrl": "https://admissions.uconn.edu/cost-aid/residency/",
+    "sourceType": "University of Connecticut",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which parent status and Connecticut domicile records should I submit for dependent review?"
+  },
+  {
+    "id": "rate-CT-L-2",
+    "schoolIds": [
+      129020,
+      436818,
+      436827,
+      436836,
+      463056
+    ],
+    "state": "CT",
+    "statuses": [
+      "L-2"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "UConn names L-2 as a dependent category it can consider. Ask One Stop to review your family’s Connecticut residency.",
+    "sourceUrl": "https://admissions.uconn.edu/cost-aid/residency/",
+    "sourceType": "University of Connecticut",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which parent status and Connecticut domicile records should I submit for dependent review?"
+  },
+  {
+    "id": "rate-NC-H-4",
+    "schoolIds": [
+      199111,
+      199120,
+      199139,
+      199148,
+      199184,
+      199193,
+      199218,
+      199281
+    ],
+    "state": "NC",
+    "statuses": [
+      "H-4"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "The RDS guide lists H-4 as eligible for consideration while valid. Domicile still matters.",
+    "sourceUrl": "https://www.ncresidency.org/media/3safqses/rds_guidebook.pdf#page=19",
+    "sourceType": "North Carolina Residency Determination Service",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which records should I provide to RDS, and what happens if my status changes during the term?"
+  },
+  {
+    "id": "rate-NC-L-2",
+    "schoolIds": [
+      199111,
+      199120,
+      199139,
+      199148,
+      199184,
+      199193,
+      199218,
+      199281
+    ],
+    "state": "NC",
+    "statuses": [
+      "L-2"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "The RDS guide lists L-2 as eligible for consideration while valid. Domicile still matters.",
+    "sourceUrl": "https://www.ncresidency.org/media/3safqses/rds_guidebook.pdf#page=19",
+    "sourceType": "North Carolina Residency Determination Service",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which records should I provide to RDS, and what happens if my status changes during the term?"
+  },
+  {
+    "id": "rate-OH-H-4",
+    "schoolId": 204796,
+    "state": "OH",
+    "statuses": [
+      "H-4"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "Ohio State lists H-4 on the eligible side of its immigration chart. The residency test is separate.",
+    "sourceUrl": "https://registrar.osu.edu/student-hub/ohio-residency-for-tuition/immigration-status-and-ohio-residency-for-tuition/",
+    "sourceType": "Ohio State University",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which residency rule fits my parent's employment and address history, and what current documents do you need?"
+  },
+  {
+    "id": "rate-OH-L-2",
+    "schoolId": 204796,
+    "state": "OH",
+    "statuses": [
+      "L-2"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "Ohio State lists L-2 on the eligible side of its immigration chart. The residency test is separate.",
+    "sourceUrl": "https://registrar.osu.edu/student-hub/ohio-residency-for-tuition/immigration-status-and-ohio-residency-for-tuition/",
+    "sourceType": "Ohio State University",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which residency rule fits my parent's employment and address history, and what current documents do you need?"
+  },
+  {
+    "id": "rate-TX-H-4",
+    "schoolId": 228778,
+    "state": "TX",
+    "statuses": [
+      "H-4"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "UT Austin lists H-4 children of H-1B holders only for this domicile route. The university still needs to verify Texas domicile and dependency.",
+    "sourceUrl": "https://registrar.utexas.edu/residency/immigration",
+    "sourceType": "University of Texas at Austin",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Can I use my parent's Texas domicile, and what proof of employment and dependency is required?"
+  },
+  {
+    "id": "rate-TX-L-2",
+    "schoolId": 228778,
+    "state": "TX",
+    "statuses": [
+      "L-2"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "UT Austin lists L-2 children of L-1 holders for this domicile route. The university still needs to verify Texas domicile and dependency.",
+    "sourceUrl": "https://registrar.utexas.edu/residency/immigration",
+    "sourceType": "University of Texas at Austin",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Can I use my parent's Texas domicile, and what proof of employment and dependency is required?"
+  },
+  {
+    "id": "rate-UT-H-4",
+    "schoolId": 230764,
+    "state": "UT",
+    "statuses": [
+      "H-4"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "The university excludes unlisted visas from reclassification. Its list does not include H-4. Ask separately about the waiver for three years of Utah high school attendance and graduation in Utah.",
+    "sourceUrl": "https://admissions.utah.edu/information-resources/residency/mandatory-reading-for-all-residency-for-tuition-purpose-applicants/residency-student-status-citizenship-and-immigration-requirements/",
+    "sourceType": "University of Utah",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Can I request the separate high school waiver if I attended three years and graduated in Utah?"
+  },
+  {
+    "id": "rate-UT-L-2",
+    "schoolId": 230764,
+    "state": "UT",
+    "statuses": [
+      "L-2"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "The university excludes unlisted visas from reclassification. Its list does not include L-2. Ask separately about the waiver for three years of Utah high school attendance and graduation in Utah.",
+    "sourceUrl": "https://admissions.utah.edu/information-resources/residency/mandatory-reading-for-all-residency-for-tuition-purpose-applicants/residency-student-status-citizenship-and-immigration-requirements/",
+    "sourceType": "University of Utah",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Can I request the separate high school waiver if I attended three years and graduated in Utah?"
+  },
+  {
+    "id": "rate-WI-H-4",
+    "schoolIds": [
+      240189,
+      240268,
+      240277,
+      240329,
+      240365,
+      240374,
+      240417,
+      240426,
+      240444,
+      240453,
+      240462,
+      240471,
+      240480
+    ],
+    "state": "WI",
+    "statuses": [
+      "H-4"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "H-4 is listed as eligible to establish bona fide residence. Other conditions still apply. Generally, you or a parent or guardian must have made Wisconsin a permanent home for 12 months before enrollment. Time spent there mainly for school is insufficient.",
+    "sourceUrl": "https://www.wisconsin.edu/tuition-and-fees/residency-for-tuition-purposes/",
+    "sourceType": "Universities of Wisconsin",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "How do I document bona fide residence for the required period, usually 12 months, as a dependent?"
+  },
+  {
+    "id": "rate-WI-L-2",
+    "schoolIds": [
+      240189,
+      240268,
+      240277,
+      240329,
+      240365,
+      240374,
+      240417,
+      240426,
+      240444,
+      240453,
+      240462,
+      240471,
+      240480
+    ],
+    "state": "WI",
+    "statuses": [
+      "L-2"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "L-2 is listed as eligible to establish bona fide residence. Other conditions still apply. Generally, you or a parent or guardian must have made Wisconsin a permanent home for 12 months before enrollment. Time spent there mainly for school is insufficient.",
+    "sourceUrl": "https://www.wisconsin.edu/tuition-and-fees/residency-for-tuition-purposes/",
+    "sourceType": "Universities of Wisconsin",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "How do I document bona fide residence for the required period, usually 12 months, as a dependent?"
+  },
+  {
+    "id": "rate-IL-H-4",
+    "schoolIds": [
+      145600,
+      145637,
+      148654
+    ],
+    "state": "IL",
+    "statuses": [
+      "H-4"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "The university says H-4 dependents of H-1B or H-1C holders may qualify. Confirm the domicile requirements.",
+    "sourceUrl": "https://www.uaps.uillinois.edu/student_programs/residency_information/faq_about_in-state_and_out-of-state_residency",
+    "sourceType": "University of Illinois System",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which entry on the Visa Information Sheet covers my status and my parent's category?"
+  },
+  {
+    "id": "rate-DC",
+    "schoolId": 131399,
+    "state": "DC",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "UDC excludes nonimmigrant visa holders from both District and Metro residency rates.",
+    "sourceUrl": "https://www.udc.edu/admissions/enroll/establishing-dc-and-metro-residency",
+    "sourceType": "University of the District of Columbia",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Are any tuition discounts available outside District or Metro residency?"
+  },
+  {
+    "id": "rate-WA",
+    "schoolIds": [
+      234827,
+      235097,
+      236939,
+      236948,
+      237011,
+      377555,
+      377564
+    ],
+    "state": "WA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "Washington lists H-4 and L-2. Under its financially dependent route, at least one parent or legal guardian must have established Washington domicile for the full year immediately before the term. Check the parent’s visa separately.",
+    "sourceUrl": "https://wsac.wa.gov/student-residency",
+    "sourceType": "Washington Student Achievement Council",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which domicile route applies to my family, and does my parent's immigration category qualify separately?"
+  },
+  {
+    "id": "rate-GA",
+    "schoolId": 139755,
+    "state": "GA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "Georgia Tech excludes visa holders from resident classification. Ask about the separate Economic Advantage waiver if a family member works full time in Georgia on an employment visa and is pursuing permanent residence.",
+    "sourceUrl": "https://admission.gatech.edu/tuition-classification/faq",
+    "sourceType": "Georgia Tech admissions",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Can a dependent child receive the Economic Advantage waiver in my case? What evidence of employment and permanent residence processing do you accept, and when must I apply?"
+  },
+  {
+    "id": "rate-FL",
+    "schoolId": 133702,
+    "state": "FL",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "Florida State College at Jacksonville lists valid H-4 and L-2 statuses as examples that permit a residency application. Complete its Residency Declaration. The college still determines your tuition rate.",
+    "sourceUrl": "https://www.fscj.edu/admissions/student-records/florida-residency",
+    "sourceType": "FSCJ",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which records should my parent and I provide with the Residency Declaration, and by what date?"
+  },
+  {
+    "id": "rate-VA",
+    "schoolId": 234076,
+    "state": "VA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "topic": "tuition",
+    "result": "depends",
+    "plainText": "UVA describes a Tuition Equity route for students unable to show Virginia domicile. Check at least two years of Virginia high school, Virginia graduation after 2008 and two years of Virginia resident income tax payments by a qualifying person. Verify all conditions before budgeting.",
+    "sourceUrl": "https://vastatus.virginia.edu/virginia-domicile-requirements",
+    "sourceType": "UVA Office of Virginia Status",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Can I use Tuition Equity if my family cannot establish domicile? Whose tax payments count and which two years must we document?"
+  },
+  {
+    "id": "rate-MD",
+    "schoolId": 163286,
+    "state": "MD",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "topic": "tuition",
+    "result": "not_found",
+    "plainText": "Maryland directs students living in the US on a nonimmigrant visa to Residency Reclassification Services for a visa-specific review. Its FAQ leaves your category unresolved.",
+    "sourceUrl": "https://registrar.umd.edu/residency-reclassification/faqs",
+    "sourceType": "UMD registrar",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Can Residency Reclassification Services review my status and my parent’s status before enrollment? Which petition and deadline apply to my term?"
   },
   {
     "id": "r12",

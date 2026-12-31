@@ -183,7 +183,7 @@ function tuitionLink(id) {
     ? `<a href="#tuition/${state}/${id}">${regions[state]} tuition guide →</a>`
     : "";
 }
-function tuitionGuide(code, id) {
+function tuitionGuide(code, id, selection) {
   const state = Object.hasOwn(tuition, code) ? code : "";
   const campus =
     /^\d+$/.test(id) && directory[id]?.[2] === state && directory[id][3] <= 1
@@ -214,7 +214,7 @@ function tuitionGuide(code, id) {
  <div id=tuFacts aria-live=polite></div>
  ${link(record.url, "Read the source")}<p><small>Collected Dec 30, 2026 · Review by Mar 30, 2027 · No legal review</small></p>
  <details><summary>What does domicile mean?</summary><p>Your permanent home. Ask whose home counts, how long it must be established and which documents show intent to stay. A waiver can reduce a bill without changing residency.</p></details></section>
- <section><h2>Ask before you commit</h2>
+ <div id=tuCampus></div><section><h2>Ask before you commit</h2>
  <p>Send this to ${campus ? schools[campus] + "’s" : "your college’s"} residency office or registrar. Leave out document numbers and scans.</p>
  <label>Your draft<textarea id=tuDraft rows=9 readonly></textarea></label>
  <button id=tuCopy>Copy question</button> <span id=tuNotice role=status></span>
@@ -231,6 +231,8 @@ function tuitionGuide(code, id) {
   };
   const visa = $("#tuVisa");
   if (statuses.slice(0, 2).includes(id)) visa.value = id;
+  if (selection === "both") visa.selectedIndex = 0;
+  else if (statuses.slice(0, 2).includes(selection)) visa.value = selection;
   if (!record) return;
   function refresh() {
     const all = visa.selectedIndex === 0;
@@ -243,6 +245,64 @@ function tuitionGuide(code, id) {
               `<p><b>${v} child · </b>${record[v] || "Unconfirmed here. Ask whether this child status and the parent’s category qualify for consideration."}</p>`,
           )
           .join("");
+    const matching = rules.filter(
+      (r) =>
+        r.topic === "tuition" &&
+        r.state === state &&
+        choices.some((v) => r.statuses.includes(v)) &&
+        r.schoolId !== null,
+    );
+    const ids = [
+      ...new Set(matching.flatMap((r) => r.schoolIds || [r.schoolId])),
+    ]
+      .filter((n) => !campus || n === Number(campus))
+      .sort((a, b) => schools[a].localeCompare(schools[b]));
+    $("#tuCampus").innerHTML = ids.length
+      ? "<section><h2>" +
+        (campus ? "Your college" : "Find your campus") +
+        "</h2><p>Selected schools with a campus or system source. Other colleges may have different policies.</p>" +
+        ids
+          .map((n) => {
+            const records = matching.filter(
+              (r) => r.schoolId === n || r.schoolIds?.includes(n),
+            );
+            const url = record.campusLinks?.[n];
+            return (
+              "<details " +
+              (campus ? "open" : "") +
+              "><summary>" +
+              schools[n] +
+              "</summary>" +
+              records
+                .map(
+                  (r) =>
+                    "<p><b>" +
+                    r.statuses.join(" / ") +
+                    "</b> " +
+                    (today > r.recheckBy
+                      ? "Review overdue. Check with the school."
+                      : r.plainText) +
+                    "</p>" +
+                    link(r.sourceUrl, r.sourceType),
+                )
+                .join("") +
+              "<div class=actions>" +
+              (url ? link(url, "Campus residency") : "") +
+              (campus
+                ? ""
+                : '<a href="#tuition/' +
+                  state +
+                  "/" +
+                  n +
+                  "/" +
+                  (all ? "both" : visa.value) +
+                  '">Draft a question for this school</a>') +
+              "</div></details>"
+            );
+          })
+          .join("") +
+        "</section>"
+      : "";
     $("#tuDraft").value =
       "Hello, I’m considering " +
       (campus ? directory[campus][0] : "your college") +
@@ -252,7 +312,11 @@ function tuitionGuide(code, id) {
         ? "How do you assess H-4 and L-2 dependent children separately?"
         : "I’m an " + visa.value + " dependent child.") +
       "\n\n" +
-      record.ask +
+      (campus
+        ? all
+          ? "Which residency or waiver routes apply at your campus, and what evidence of parental domicile do you require?"
+          : currentTuitionQuestion(campus, visa.value)
+        : record.ask) +
       "\n\nCould you send the policy for my entry term, any tuition waiver options, the required documents and the deadlines for initial review and appeal? Thank you.";
     $("#tuNotice").textContent = "";
   }
@@ -273,6 +337,7 @@ function campusLinks(id) {
     directory[id];
   return `<div class=campus><b>${[safe(city), regions[state], ["Student added", "Public", "Private nonprofit", "Private for-profit"][control]].filter(Boolean).join(" · ")}</b><div class=actions>${[
     [website, "Website"],
+    [tuition[state]?.campusLinks?.[id], "Campus residency"],
     [admissions, "Admissions"],
     [aid, "Financial aid"],
     [price, "Net price"],
@@ -350,13 +415,21 @@ const counsel = link(
   "https://www.uscis.gov/avoid-scams/find-legal-services",
   "Find qualified legal help",
 );
+function currentTuitionQuestion(school, status) {
+  const { r, result } = resolveRule({ school: Number(school), status }, 1);
+  return r && result !== "late" ? r.draftQuestion : promptFor(school, 1);
+}
 function resolveRule(p, i) {
   const [, , state, control] = directory[p.school];
   const matching = rules.filter(
     (x) => x.topic === topics[i] && x.statuses.includes(p.status),
   );
   const r =
-    matching.find((x) => x.schoolId === p.school && x.state === state) ??
+    matching.find(
+      (x) =>
+        (x.schoolId === p.school || x.schoolIds?.includes(p.school)) &&
+        x.state === state,
+    ) ??
     matching.find(
       (x) =>
         x.schoolId === null &&
@@ -454,7 +527,9 @@ function ask(i) {
     (schools[profile.school]
       ? "My question concerns " + directory[profile.school][0] + ". "
       : "") +
-    promptFor(profile.school, i) +
+    (i === 1 && directory[profile.school]
+      ? currentTuitionQuestion(profile.school, profile.status)
+      : promptFor(profile.school, i)) +
     "\n\nCould you share the current written guidance? Thank you!";
   $("#copy").onclick = async () => {
     try {
@@ -833,7 +908,7 @@ function render() {
   });
   switch (route) {
     case "tuition":
-      tuitionGuide(arg, target);
+      tuitionGuide(arg, target, location.hash.split("/")[3]);
       break;
     case "compare":
       compare();
@@ -887,7 +962,7 @@ function render() {
     case "method":
       page(
         "How we check facts",
-        '<p>Confirmed means a source expressly supports the narrow statement. Depends means conditions need checking. Not found means we lack a specific answer, not that you are ineligible. Needs recheck means our review date passed.</p><p>School guidance applies only to that school. Campus directory from <a href="https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip">NCES IPEDS 2024 (ZIP)</a>. Listing an institution does not verify its current policies or links. Selected policies cover the original NJ campuses plus Princeton, MIT, Harvard, Yale, UC Berkeley and Michigan–Ann Arbor. Other schools receive planning questions and directory links. The tuition guide includes one starting source per state and DC. Only some explicitly address dependent children. Campus examples do not establish statewide rules. State grant information covers NJ TAG only. Federal work guidance concerns dependent children. No individual eligibility decisions or legal review.</p><h2>Change log</h2><p>December 30, 2026 · Added national campus search alongside eight NJ schools and six opportunities, six funding leads, separate work sources and a local question log.</p><a href="#report">Prepare a correction →</a>',
+        '<p>Confirmed means a source expressly supports the narrow statement. Depends means conditions need checking. Not found means we lack a specific answer, not that you are ineligible. Needs recheck means our review date passed.</p><p>School guidance applies only to that school. Campus directory from <a href="https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip">NCES IPEDS 2024 (ZIP)</a>. Listing an institution does not verify its current policies or links. Tuition results distinguish individual college policies from system and state guidance mapped to selected campuses. A source about applying for residency cannot establish your personal rate. Other schools receive planning questions and directory links. The tuition guide includes one starting source per state and DC. Only some explicitly address dependent children. Campus examples do not establish statewide rules. State grant information covers NJ TAG only. Federal work guidance concerns dependent children. No individual eligibility decisions or legal review.</p><h2>Change log</h2><p>December 30, 2026 · Added tuition guidance for 52 more campuses and linked campus residency instructions where available.</p><p>December 30, 2026 · Added national campus search alongside eight NJ schools and six opportunities, six funding leads, separate work sources and a local question log.</p><a href="#report">Prepare a correction →</a>',
       );
       break;
     case "privacy":
