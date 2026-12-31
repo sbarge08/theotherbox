@@ -353,6 +353,10 @@ function campusLinks(id) {
     )}${tuitionLink(id)}${link("https://www.nasfaa.org/state_financial_aid_programs", "State aid directory")}</div><small>${unit ? "IPEDS 2024 · Campus links can change." : "Custom entry · No verified campus record."}</small></div>`;
 }
 function promptFor(id, i) {
+  if (topics[i] === "federal")
+    return "How can I verify federal aid eligibility, and which other funding applications should I submit?";
+  if (topics[i] === "college")
+    return "Which institutional grants or merit awards consider my status? What forms and renewal requirements apply?";
   if (!directory[id]) return guides[i].ask;
   const dest = regions[directory[id][2]],
     home = regions[profile.home],
@@ -394,8 +398,15 @@ const statuses = ["H-4", "L-2", "Unsure"],
     "In college",
     "Graduating college",
   ];
-const topics = ["apply", "tuition", "aid", "work"],
-  names = ["Admissions", "Tuition", "State aid", "Work"];
+const topics = ["apply", "tuition", "aid", "work", "college", "federal"],
+  names = [
+    "Admissions",
+    "Tuition",
+    "State aid",
+    "Work",
+    "College aid",
+    "Federal aid",
+  ];
 const options = (items, v) =>
   items
     .map(
@@ -418,6 +429,21 @@ const counsel = link(
 function currentTuitionQuestion(school, status) {
   const { r, result } = resolveRule({ school: Number(school), status }, 1);
   return r && result !== "late" ? r.draftQuestion : promptFor(school, 1);
+}
+function messageQuestion(i) {
+  if (i > 2 || !directory[profile.school]) return guides[i].ask;
+  if (i === 1) return currentTuitionQuestion(profile.school, profile.status);
+  const specific = (t) => {
+    const { r, result } = resolveRule(profile, t);
+    return r && result !== "late" ? r.draftQuestion : "";
+  };
+  if (i === 0) return specific(0) || promptFor(profile.school, 0);
+  return [specific(4), specific(2) || promptFor(profile.school, 2)]
+    .filter(Boolean)
+    .join("\n\n");
+}
+function questionIndex(t) {
+  return t === 4 || t === 5 ? 2 : t;
 }
 function resolveRule(p, i) {
   const [, , state, control] = directory[p.school];
@@ -457,7 +483,7 @@ function resolveRule(p, i) {
 }
 function answer(p, i, sample = false) {
   const { r, result, body, badge } = resolveRule(p, i);
-  return `<div class=row><h3>${names[i]}</h3><strong class="${result}">${badge[result]}</strong><p>${body}</p><details><summary>${r ? "Source & question" : "Get a question"}</summary>${r ? link(r.sourceUrl, r.sourceType + " guidance") + "<br><small>Checked " + r.checkedOn + " · Review by " + r.recheckBy + " · " + (r.reviewer || "Not legally reviewed") + "</small>" : ""}<p>${r?.draftQuestion || safe(promptFor(p.school, i))}</p>${sample ? "" : '<a href="#ask/' + i + '">Draft a message →</a> · '}<a href="#report/'+(r?.id||'gap')+'">Report a problem</a></details></div>`;
+  return `<div class=row><h3>${names[i]}</h3><strong class="${result}">${badge[result]}</strong><p>${body}</p><details><summary>${r ? "Source & question" : "Get a question"}</summary>${r ? link(r.sourceUrl, r.sourceType + " guidance") + "<br><small>Checked " + r.checkedOn + " · Review by " + r.recheckBy + " · " + (r.reviewer || "Not legally reviewed") + "</small>" : ""}<p>${r?.draftQuestion || safe(promptFor(p.school, i))}</p>${sample ? "" : '<a href="#ask/' + questionIndex(i) + '">Draft a message →</a> · '}<a href="#report/'+(r?.id||'gap')+'">Report a problem</a></details></div>`;
 }
 function home() {
   main.innerHTML = `<div class=hero><div><small>01 / COLLEGE ON A DEPENDENT VISA</small><h1>Grew up here.<br><mark>Which box</mark><br>are you?</h1><p>Search ${count} US colleges and training schools. Compare costs, find campus offices and prepare questions about your status.</p></div>
@@ -489,7 +515,7 @@ function check() {
 <small>${regions[directory[p.school][2]]} / ${p.status} / ${stages[p.stage]}</small><h1>${schools[p.school]}</h1>
 ${campusLinks(p.school)}<p>${profile.home ? "Home · " + regions[profile.home] + " / School · " + regions[directory[p.school][2]] + ". " : ""}General information. Confirm work and status decisions with qualified counsel. No legal review.</p>
 ${topics.map((_, i) => answer(p, i)).join("")}
-<section><h2>Do this next</h2><p>${p.status === "Unsure" ? "Confirm your current status with family and counsel using your latest admission and approval records." : ["Ask a counselor which programs require work placements.", "Ask admissions to confirm your category before you submit.", "Get a written role description before accepting a placement.", "Review professional licensing and employment timing with your adviser."][p.stage]}</p><p>${safe(promptFor(p.school, idx))}</p><a href="#ask/${idx}">Open message →</a></section>
+<div class=actions><a href="#funding">Explore scholarships →</a><a href="#ask/2">Ask financial aid →</a></div><section><h2>Do this next</h2><p>${p.status === "Unsure" ? "Confirm your current status with family and counsel using your latest admission and approval records." : ["Ask a counselor which programs require work placements.", "Ask admissions to confirm your category before you submit.", "Get a written role description before accepting a placement.", "Review professional licensing and employment timing with your adviser."][p.stage]}</p><p>${safe(messageQuestion(idx))}</p><a href="#ask/${idx}">Open message →</a></section>
 <details><summary>Compare annual tuition costs</summary><label>Annual net cost · estimate A ($)<input type=number min=0 id=low></label><label>Annual net cost · estimate B ($)<input type=number min=0 id=high></label><output>Use the same year and include only confirmed grants.</output></details>`;
   $("#low").value = profile["cost" + p.school + "-0"] ?? "";
   $("#high").value = profile["cost" + p.school + "-1"] ?? "";
@@ -527,9 +553,7 @@ function ask(i) {
     (schools[profile.school]
       ? "My question concerns " + directory[profile.school][0] + ". "
       : "") +
-    (i === 1 && directory[profile.school]
-      ? currentTuitionQuestion(profile.school, profile.status)
-      : promptFor(profile.school, i)) +
+    messageQuestion(i) +
     "\n\nCould you share the current written guidance? Thank you!";
   $("#copy").onclick = async () => {
     try {
@@ -657,7 +681,7 @@ function compare() {
    .map((_, t) =>
      row(names[t], (school) => {
        const { result, body, r, badge } = resolveRule({ school, status }, t);
-       return `<details><summary><b class="${result}">${badge[result]}</b></summary>${body}<br>${r ? link(r.sourceUrl, r.sourceType) + "<br><small>Checked " + r.checkedOn + " · Review by " + r.recheckBy + "</small>" : ""}<br><a href="#ask/${t}/${school}">Ask about this</a></details>`;
+       return `<details><summary><b class="${result}">${badge[result]}</b></summary>${body}<br>${r ? link(r.sourceUrl, r.sourceType) + "<br><small>Checked " + r.checkedOn + " · Review by " + r.recheckBy + "</small>" : ""}<br><a href="#ask/${questionIndex(t)}/${school}">Ask about this</a></details>`;
      }),
    )
    .join("")}
@@ -816,21 +840,66 @@ function dashboard() {
 function savedPrograms() {
   return opportunities.filter((o) => profile.bookmarks?.includes(o.id));
 }
+function aidOffices(shortlist) {
+  const schoolsToAsk = [...shortlist].filter((id) => directory[id]);
+  if (!schoolsToAsk.length)
+    return '<p><a href="#compare">Choose colleges</a> to get financial aid office links and a question for each school.</p>';
+  return (
+    '<details class="custom"><summary>Contact your schools about funding (' +
+    schoolsToAsk.length +
+    ")</summary><p>Ask for a written estimate before counting a grant. Check whether changing status affects renewal.</p>" +
+    schoolsToAsk
+      .map((id) => {
+        const [, , , , , , site, , aid, cost] = directory[id];
+        const links = [
+          aid
+            ? link(aid, "Financial aid office")
+            : site
+              ? link(site, "School website")
+              : "",
+          cost ? link(cost, "Net price calculator") : "",
+          '<a href="#ask/2/' + id + '">Draft a question</a>',
+        ].join("");
+        return (
+          '<div class="task"><b>' +
+          schools[id] +
+          '</b><div class="actions">' +
+          links +
+          "</div></div>"
+        );
+      })
+      .join("") +
+    "</details>"
+  );
+}
 function finder(funding = false) {
+  const shortlist = new Set(
+    [...selected(), profile.school].filter(Number.isInteger),
+  );
   const directory = opportunities
     .filter((o) => (o.type === "Funding") === funding)
     .sort(
       (a, b) =>
-        Number(selected().includes(b.school)) -
-        Number(selected().includes(a.school)),
+        Number(shortlist.has(b.school)) - Number(shortlist.has(a.school)) ||
+        Number(Boolean(a.end && a.end < today)) -
+          Number(Boolean(b.end && b.end < today)),
     );
   main.innerHTML = `<div class=line><div><small>STUDENT DIRECTORY / 01</small><h1>${funding ? "Scholarships & <mark>prizes</mark>" : "Find an <mark>opportunity</mark>"}</h1></div><a href="#plan">My plan →</a></div>
-<p>${funding ? "School awards for your shortlist appear first. This starter list includes national opportunities and NJ campus awards. Check eligibility, timing and renewal terms before budgeting." : "Explore programs by school stage and interest."} The filters describe the audience. Confirm your eligibility with the organizer and check work or payment questions with qualified counsel.</p>
-<div class="filters">${[
+<p>${funding ? "Find national programs or awards at your selected schools. A listing is a lead, not an eligibility decision. Confirm visa requirements and renewal terms before budgeting." : "Explore programs by school stage and interest."} The filters describe the audience. Confirm your eligibility with the organizer and check work or payment questions with qualified counsel.</p>
+${funding ? aidOffices(shortlist) : ""}<div class="filters ${funding ? "fundingFilters" : ""}">${[
     ["level", "School stage", "High school", "College"],
     ["field", "Interest", ...new Set(directory.map((o) => o.field))],
     ...(funding
-      ? [["cycle", "Timing", "Exclude closed", "Closed only"]]
+      ? [
+          [
+            "scope",
+            "Where to apply",
+            "National programs",
+            "My schools",
+            "All campus awards",
+          ],
+          ["cycle", "Timing", "Exclude closed", "Closed only"],
+        ]
       : [["type", "Activity", ...new Set(directory.map((o) => o.type))]]),
   ]
     .map(
@@ -844,6 +913,15 @@ function finder(funding = false) {
   function show() {
     const matches = directory.filter((o) => {
       const closed = Boolean(o.end && o.end < today);
+      if (funding) {
+        const scope = $("#scope").value;
+        if (
+          (scope === "National programs" && o.school != null) ||
+          (scope === "My schools" && !shortlist.has(o.school)) ||
+          (scope === "All campus awards" && o.school == null)
+        )
+          return false;
+      }
       if (
         funding &&
         $("#cycle").value &&
@@ -861,10 +939,12 @@ function finder(funding = false) {
       matches
         .map(
           (o) =>
-            `<section id="${o.id}" class=program><div><small>${o.field} / ${o.type}</small><h2>${o.title}</h2>${timing(o)}<p>${o.level === "Both" ? "High school & college" : o.level}</p><button data-save="${o.id}" aria-pressed="${!!profile.bookmarks?.includes(o.id)}">${profile.bookmarks?.includes(o.id) ? "✓ Saved · Remove" : "+ Save to my plan"}</button></div><div><p>${o.info}</p><p><b>What to check</b> · ${today > o.review ? "Review overdue. Confirm current criteria and dates with the organizer." : o.check}</p>${link(o.url, "Official details")} ${o.extra ? link(o.extra, "Age groups") : ""}<br><small>Checked ${o.checked} · Review by ${o.review}</small><details><summary>What to ask</summary><p>I’m interested in ${o.title}. ${statuses.slice(0, 2).includes(profile.status) ? "I have " + profile.status + " dependent child status. " : ""}Can I participate? Are there separate eligibility or documentation requirements for awards, stipends or travel? Could you share your current written policy?</p></details></div></section>`,
+            `<section id="${o.id}" class=program><div><small>${o.field} / ${o.type}</small><h2>${o.title}</h2>${timing(o)}<p>${o.level === "Both" ? "High school & college" : o.level}</p><button data-save="${o.id}" aria-pressed="${!!profile.bookmarks?.includes(o.id)}">${profile.bookmarks?.includes(o.id) ? "✓ Saved · Remove" : "+ Save to my plan"}</button></div><div><p>${o.info}</p><p><b>What to check</b> · ${today > o.review ? "Review overdue. Confirm current criteria and dates with the organizer." : o.check}</p>${link(o.url, "Official details")} ${o.extra ? link(o.extra, "Age groups") : ""}<br><small>Checked ${o.checked} · Review by ${o.review}</small><details><summary>What to ask</summary><p>I’m interested in ${o.title}. ${statuses.slice(0, 2).includes(profile.status) ? "I have " + profile.status + " dependent child status. " : ""}${funding ? "Can a dependent child apply for this award? Do you need proof of residency, a separate aid form or a renewal application?" : "Can I participate? Are there separate eligibility or documentation requirements for awards, stipends or travel?"} Could you share your current written policy?</p></details></div></section>`,
         )
         .join("") ||
-      "<p>No matches in this pilot. Try resetting the filters.</p>";
+      (funding && $("#scope").value === "My schools"
+        ? '<p>No matching awards listed for your schools. Try national programs or <a href="#compare">add colleges to your list</a>. Ask each aid office about unlisted awards.</p>'
+        : "<p>No matches. Try resetting the filters.</p>");
   }
   $(".filters").onchange = show;
   $("#resetFilters").onclick = () => {
@@ -962,7 +1042,7 @@ function render() {
     case "method":
       page(
         "How we check facts",
-        '<p>Confirmed means a source expressly supports the narrow statement. Depends means conditions need checking. Not found means we lack a specific answer, not that you are ineligible. Needs recheck means our review date passed.</p><p>School guidance applies only to that school. Campus directory from <a href="https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip">NCES IPEDS 2024 (ZIP)</a>. Listing an institution does not verify its current policies or links. Tuition results distinguish individual college policies from system and state guidance mapped to selected campuses. A source about applying for residency cannot establish your personal rate. Other schools receive planning questions and directory links. The tuition guide includes one starting source per state and DC. Only some explicitly address dependent children. Campus examples do not establish statewide rules. State grant information covers NJ TAG only. Federal work guidance concerns dependent children. No individual eligibility decisions or legal review.</p><h2>Change log</h2><p>December 30, 2026 · Added tuition guidance for 52 more campuses and linked campus residency instructions where available.</p><p>December 30, 2026 · Added national campus search alongside eight NJ schools and six opportunities, six funding leads, separate work sources and a local question log.</p><a href="#report">Prepare a correction →</a>',
+        '<p>Confirmed means a source expressly supports the narrow statement. Depends means conditions need checking. Not found means we lack a specific answer, not that you are ineligible. Needs recheck means our review date passed.</p><p>School guidance applies only to that school. Campus directory from <a href="https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip">NCES IPEDS 2024 (ZIP)</a>. Listing an institution does not verify its current policies or links. Tuition results distinguish individual college policies from system and state guidance mapped to selected campuses. A source about applying for residency cannot establish your personal rate. Other schools receive planning questions and directory links. The tuition guide includes one starting source per state and DC. Only some explicitly address dependent children. Campus examples do not establish statewide rules. State aid notes cover NJ TAG and application routes in Texas and Washington for public schools. College aid entries address specific programs or application steps. The federal note covers 2026–27 and does not determine eligibility for a particular award. Federal work guidance concerns dependent children. No individual eligibility decisions or legal review.</p><h2>Change log</h2><p>December 30, 2026 · Separated federal, state and college aid. Added admissions guidance and scholarship filters.</p><p>December 30, 2026 · Added tuition guidance for 52 more campuses and linked campus residency instructions where available.</p><p>December 30, 2026 · Added national campus search alongside eight NJ schools and six opportunities, six funding leads, separate work sources and a local question log.</p><a href="#report">Prepare a correction →</a>',
       );
       break;
     case "privacy":

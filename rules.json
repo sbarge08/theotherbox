@@ -855,6 +855,358 @@
     "draftQuestion": "Can Residency Reclassification Services review my status and my parent’s status before enrollment? Which petition and deadline apply to my term?"
   },
   {
+    "id": "federal-us",
+    "topic": "federal",
+    "schoolId": null,
+    "state": null,
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "confirmed",
+    "plainText": "H-4 or L-2 status alone does not qualify a student for federal student aid. If you also have a different qualifying status, ask the aid office to review it. State grants and college scholarships have separate rules.",
+    "draftQuestion": "If I cannot receive federal aid, which college or state forms should I submit instead?",
+    "sourceUrl": "https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol1/ch2-us-citizenship-eligible-noncitizens",
+    "sourceType": "Federal Student Aid",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "aid-wa",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "WA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Washington offers WASFA for state aid only. If you already submitted FAFSA, do not submit WASFA unless your school asks. Check residency and program requirements separately.",
+    "draftQuestion": "Can I apply for state aid through WASFA with my family’s residence history? What is your priority date?",
+    "sourceUrl": "https://wsac.wa.gov/wasfa",
+    "sourceType": "Washington Student Achievement Council",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "aid-tx",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "TX",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Texas residents who do not file FAFSA can use TASFA for state aid consideration. Do not submit both. Confirm your Texas residency and program eligibility first.",
+    "draftQuestion": "Can you verify my Texas residency for aid and tell me how to submit TASFA for this year?",
+    "sourceUrl": "https://www.highered.texas.gov/students-families/tasfa/",
+    "sourceType": "Texas Higher Education Coordinating Board",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "apply-ca",
+    "topic": "apply",
+    "schoolIds": [
+      110635,
+      110644,
+      110653,
+      110662,
+      110671,
+      110680,
+      110705,
+      110714,
+      445188
+    ],
+    "state": "CA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "UC considers you English proficient if all secondary instruction was in English. If part was in a non-English school and country and you have under three years of English instruction, check the proof requirement. This addresses language only.",
+    "draftQuestion": "Will my transcript satisfy the English requirement? Which application category should I use?",
+    "sourceUrl": "https://admission.universityofcalifornia.edu/admission-requirements/first-year-requirements/english-language-proficiency.html",
+    "sourceType": "UC first-year admissions",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "apply-228778",
+    "topic": "apply",
+    "schoolId": 228778,
+    "state": "TX",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Texas high school graduates use the domestic freshman process. If you are neither a citizen nor a permanent resident, the international process applies to other freshman applicants and to transfers. Tuition is a separate decision.",
+    "draftQuestion": "Does my graduation location and first-year or transfer status put me in the domestic application process?",
+    "sourceUrl": "https://admissions.utexas.edu/apply/frequently-asked-questions/",
+    "sourceType": "UT Austin",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "apply-139755",
+    "topic": "apply",
+    "schoolId": 139755,
+    "state": "GA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Georgia Tech uses the same first-year application process regardless of residency. For enrollment, it treats students without US citizenship or permanent residence as international. Transcript requirements may vary.",
+    "draftQuestion": "Which transcript and enrollment documents do you require from a US high school graduate remaining in dependent status?",
+    "sourceUrl": "https://admission.gatech.edu/international/first-year",
+    "sourceType": "Georgia Tech",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "apply-243744",
+    "topic": "apply",
+    "schoolId": 243744,
+    "state": "CA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Stanford reviews you in the context of where you attended high school. Application requirements are the same across citizenship categories, but international aid requests can affect admission.",
+    "draftQuestion": "How will you classify my aid request if I attended a US high school?",
+    "sourceUrl": "https://admission.stanford.edu/apply/international/index.html",
+    "sourceType": "Stanford",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "college-243744",
+    "topic": "college",
+    "schoolId": 243744,
+    "state": "CA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "International applicants who need aid should request it when applying. The request factors into admission. Stanford says it meets demonstrated need for admitted applicants who requested aid.",
+    "draftQuestion": "How do I indicate financial need now, and what happens if I first need help after enrolling?",
+    "sourceUrl": "https://admission.stanford.edu/apply/international/index.html",
+    "sourceType": "Stanford",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "college-147767",
+    "topic": "college",
+    "schoolId": 147767,
+    "state": "IL",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "For international applicants, asking for aid and the amount requested may affect admission. Northwestern says it meets admitted first-year students’ demonstrated need for four years.",
+    "draftQuestion": "Which aid category applies to me and what documents must I submit with my application?",
+    "sourceUrl": "https://admissions.northwestern.edu/apply/identities/international.html",
+    "sourceType": "Northwestern",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "college-166683",
+    "topic": "college",
+    "schoolId": 166683,
+    "state": "MA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "MIT uses its international aid process for students ineligible for federal aid. Submit the CSS Profile and parental tax or income documentation for need-based consideration.",
+    "draftQuestion": "Which parent income records do you need, and how do I submit them securely?",
+    "sourceUrl": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+    "sourceType": "MIT",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "college-186131",
+    "topic": "college",
+    "schoolId": 186131,
+    "state": "NJ",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "The Princeton Financial Aid Application is free for US and international applicants. Use the checklist for your application year.",
+    "draftQuestion": "Which parent income records and deadlines apply to my Princeton Financial Aid Application?",
+    "sourceUrl": "https://admission.princeton.edu/cost-aid",
+    "sourceType": "Princeton",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "college-166027",
+    "topic": "college",
+    "schoolId": 166027,
+    "state": "MA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Harvard asks prospective aid applicants for the CSS Profile and an IDOC packet regardless of citizenship.",
+    "draftQuestion": "What should I submit through IDOC, and is an alternative available if I cannot pay the CSS Profile fee?",
+    "sourceUrl": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+    "sourceType": "Harvard College",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "college-130794",
+    "topic": "college",
+    "schoolId": 130794,
+    "state": "CT",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Yale considers applicants without regard to ability to pay. Admitted students of any nationality may receive need-based aid.",
+    "draftQuestion": "Which forms do I need for Yale aid if I am not eligible for federal aid?",
+    "sourceUrl": "https://admissions.yale.edu/international",
+    "sourceType": "Yale",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "college-139755",
+    "topic": "college",
+    "schoolId": 139755,
+    "state": "GA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Georgia Tech says it typically has no aid or scholarships for international students. Ask about exceptions and tuition waivers separately before budgeting.",
+    "draftQuestion": "Which departmental awards or tuition waivers can I request while remaining in dependent status?",
+    "sourceUrl": "https://admission.gatech.edu/international/visa-process",
+    "sourceType": "Georgia Tech",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "college-204796",
+    "topic": "college",
+    "schoolId": 204796,
+    "state": "OH",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Columbus excludes international students from its listed first-year university merit awards. Ask how the scholarship office classifies you before ruling out other funding.",
+    "draftQuestion": "Does your international exclusion apply to my status, and are there departmental scholarships with different rules?",
+    "sourceUrl": "https://undergrad.osu.edu/cost-and-aid/merit-based-scholarships",
+    "sourceType": "Ohio State",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "college-221999",
+    "topic": "college",
+    "schoolId": 221999,
+    "state": "TN",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Vanderbilt uses international aid rules for students ineligible for federal aid. First-year need requests affect admission. Vanderbilt says it withdraws international transfer applications requesting aid. Confirm your category before applying.",
+    "draftQuestion": "How do you classify me for financial aid, and how would a request affect my first-year or transfer application?",
+    "sourceUrl": "https://admissions.vanderbilt.edu/affordability/international-costs-and-finances/",
+    "sourceType": "Vanderbilt",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "college-164988",
+    "topic": "college",
+    "schoolId": 164988,
+    "state": "MA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "International first-year students can compete for the Presidential Scholarship. BU lists half tuition and a December 1 deadline. Verify the entry year.",
+    "draftQuestion": "What is required by December 1 and what are the renewal conditions?",
+    "sourceUrl": "https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/first-year-merit/",
+    "sourceType": "Boston University",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "college-135726",
+    "topic": "college",
+    "schoolId": 135726,
+    "state": "FL",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Miami automatically considers first-year applicants for merit awards when they apply. Check individual award deadlines and additional requirements.",
+    "draftQuestion": "Which awards consider my application automatically, and which require additional materials?",
+    "sourceUrl": "https://admissions.miami.edu/undergraduate/financial-aid/scholarships/freshman/",
+    "sourceType": "University of Miami",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
+    "id": "college-100751",
+    "topic": "college",
+    "schoolId": 100751,
+    "state": "AL",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "For 2027, international and out-of-state freshmen can receive automatic merit consideration based on test scores and GPA. Late consideration depends on funding.",
+    "draftQuestion": "Is funding still available for my entry term and which official scores must you receive?",
+    "sourceUrl": "https://afford.ua.edu/scholarships/oos-international-freshman/",
+    "sourceType": "University of Alabama",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null
+  },
+  {
     "id": "r12",
     "claim": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",
     "plainText": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",
