@@ -1207,6 +1207,258 @@
     "reviewer": null
   },
   {
+    "id": "aid-ak",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "AK",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Alaska Education Grant · The grant requires US citizenship or permanent residence and at least 365 days of Alaska residence before filing FAFSA. Dependent status alone does not meet that citizenship test.",
+    "draftQuestion": "Can you check my eligibility for Alaska Education Grant as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "Alaska Education Grant",
+    "sourceUrl": "https://acpe.alaska.gov/Funding-Solutions/Alaska-Education-Grant",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-az",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "AZ",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Arizona Promise · The program requires a federal Pell Grant award. Ask the university about scholarships without a Pell requirement.",
+    "draftQuestion": "Can you check my eligibility for Arizona Promise as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "Arizona Promise",
+    "sourceUrl": "https://azregents.edu/arizona-promise-program/",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-ar",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "AR",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Academic Challenge Scholarship · The traditional and nontraditional routes require US citizenship or lawful permanent residence and at least 12 months of Arkansas residence before enrollment.",
+    "draftQuestion": "Can you check my eligibility for Academic Challenge Scholarship as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "Academic Challenge Scholarship",
+    "sourceUrl": "https://sams.adhe.edu/Scholarship/details/ACST",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-co",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "CO",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Colorado Application for State Financial Aid · Colorado allows noncitizens outside its state aid criteria to use CASFA for institutional aid at participating public schools. Ask private colleges for their own form.",
+    "draftQuestion": "Can you check my eligibility for Colorado Application for State Financial Aid as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "Colorado Application for State Financial Aid",
+    "sourceUrl": "https://highered.colorado.gov/colorado-application-for-state-financial-aid",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-dc",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "DC",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "DC Tuition Assistance Grant · DCTAG requires US citizenship or eligible noncitizen status. Ask OSSE to confirm your category and destination college before counting on this grant.",
+    "draftQuestion": "Can you check my eligibility for DC Tuition Assistance Grant as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "DC Tuition Assistance Grant",
+    "sourceUrl": "https://osse.dc.gov/dctag",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-ga",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "GA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "HOPE Scholarship · HOPE has a citizenship or eligible noncitizen requirement. Ask the state commission to check your immigration category separately from your Georgia residence.",
+    "draftQuestion": "Can you check my eligibility for HOPE Scholarship as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "HOPE Scholarship",
+    "sourceUrl": "https://www.gafutures.org/hope-state-aid-programs/hope-zell-miller-scholarships/hope-scholarship/basic-eligibility/",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-in",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "IN",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Frank O’Bannon Grant · Indiana requires US citizenship or eligible noncitizen status for this grant. Request a status review before relying on an award.",
+    "draftQuestion": "Can you check my eligibility for Frank O’Bannon Grant as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "Frank O’Bannon Grant",
+    "sourceUrl": "https://www.in.gov/che/state-financial-aid/state-financial-aid-by-program/frank-obannon-grant/",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-ma",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "MA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Massachusetts Application for State Financial Aid · The school verifies Massachusetts high school completer status and makes a final eligibility decision. Confirm whether MASFA applies to your status first.",
+    "draftQuestion": "Can you check my eligibility for Massachusetts Application for State Financial Aid as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "Massachusetts Application for State Financial Aid",
+    "sourceUrl": "https://www.mass.edu/osfa/students/masfa.asp",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-mi",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "MI",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Michigan Achievement Scholarship · The college and university route lists US citizens, permanent residents and approved refugees. H-4 or L-2 alone does not meet that condition.",
+    "draftQuestion": "Can you check my eligibility for Michigan Achievement Scholarship as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "Michigan Achievement Scholarship",
+    "sourceUrl": "https://www.michigan.gov/mistudentaid/programs/michigan-achievement-scholarship/college-and-university",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-mo",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "MO",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Access Missouri · The program requires Missouri residence and US citizenship or permanent residence. Dependent status alone does not meet the latter condition.",
+    "draftQuestion": "Can you check my eligibility for Access Missouri as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "Access Missouri",
+    "sourceUrl": "https://dhewd.mo.gov/ppc/grants-scholarships/access-mo",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-nh",
+    "topic": "aid",
+    "schoolId": 183044,
+    "state": "NH",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "University of New Hampshire Granite Guarantee · This UNH program depends on Pell eligibility. Ask about campus awards that do not require Pell.",
+    "draftQuestion": "Can you check my eligibility for University of New Hampshire Granite Guarantee as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "University of New Hampshire Granite Guarantee",
+    "sourceUrl": "https://www.unh.edu/financialaid/node/26",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-ny",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "NY",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Tuition Assistance Program · Check the citizenship and residency criteria. Ask HESC to verify whether the standard TAP application or a DREAM Act route applies to you.",
+    "draftQuestion": "Can you check my eligibility for Tuition Assistance Program as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "Tuition Assistance Program",
+    "sourceUrl": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/tuition-assistance-program-tap?os=a",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-nc",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "NC",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Next NC Scholarship · Next NC combines state and federal funding at public colleges. Ask how a lack of federal eligibility affects your award and whether the college has separate funds.",
+    "draftQuestion": "Can you check my eligibility for Next NC Scholarship as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "Next NC Scholarship",
+    "sourceUrl": "https://www.cfnc.org/pay-for-college/next-nc-scholarship",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-or",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "OR",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Oregon Opportunity and Oregon Promise · Oregon excludes international students attending on H or L visas from these two grants and directs international students with valid visas away from ORSAA. Confirm your classification with the state before filing.",
+    "draftQuestion": "Can you check my eligibility for Oregon Opportunity and Oregon Promise as a dependent child? If that program does not fit, which campus awards use a separate application?",
+    "sourceType": "Oregon Opportunity and Oregon Promise",
+    "sourceUrl": "https://oregonstudentaid.gov/fafsa-orsaa/fafsaorsaa-information/",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
     "id": "r12",
     "claim": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",
     "plainText": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",

@@ -350,7 +350,7 @@ function campusLinks(id) {
     .map(([url, label]) => link(url, label))
     .join(
       "",
-    )}${tuitionLink(id)}${link("https://www.nasfaa.org/state_financial_aid_programs", "State aid directory")}</div><small>${unit ? "IPEDS 2024 · Campus links can change." : "Custom entry · No verified campus record."}</small></div>`;
+    )}${tuitionLink(id)}<a href="#state-aid/${id}">State aid planner →</a></div><small>${unit ? "IPEDS 2024 · Campus links can change." : "Custom entry · No verified campus record."}</small></div>`;
 }
 function promptFor(id, i) {
   if (topics[i] === "federal")
@@ -665,7 +665,7 @@ function compare() {
     $("#matrix").innerHTML =
       `<p>${status === "Unsure" ? "Choose H-4 or L-2 to see guidance for that status. " : ""}Open a label for details and sources. “Not found” means we lack an answer. <a href="#method">How we check</a></p>
  <div class="sheet" tabindex=0 role=region aria-label="School comparison, scroll sideways for more schools"><table><thead><tr><th scope=col>College</th>${list.map((i) => `<th scope=col><a href="#check/${i}">${shortNames[i]} ↗</a></th>`).join("")}</tr></thead>
- <tbody>${row("Public tuition", (id) => tuitionLink(id) || "Check with campus")}${row("Campus", (id) => safe(directory[id][1]) + ", " + directory[id][2] + " · " + ["Custom", "Public", "Private", "Private"][directory[id][3]])}${row(
+ <tbody>${row("State funding", (id) => '<a href="#state-aid/' + id + '">Check state aid</a>')}${row("Public tuition", (id) => tuitionLink(id) || "Check with campus")}${row("Campus", (id) => safe(directory[id][1]) + ", " + directory[id][2] + " · " + ["Custom", "Public", "Private", "Private"][directory[id][3]])}${row(
    "Resources",
    (id) =>
      [
@@ -840,6 +840,94 @@ function dashboard() {
 function savedPrograms() {
   return opportunities.filter((o) => profile.bookmarks?.includes(o.id));
 }
+function stateAid(id) {
+  const campus =
+    /^\d+$/.test(id) && Object.hasOwn(directory, id) ? directory[id] : null;
+  const shortlist = [
+    ...new Set([
+      ...selected(),
+      profile.school,
+      ...(campus ? [Number(id)] : []),
+    ]),
+  ].filter((k) => directory[k]);
+  page(
+    "Can my aid <mark>travel?</mark>",
+    `
+ <p>Start with where you live and where you want to study. A tuition rate, a state grant and a college scholarship can each have different rules.</p>
+ <div class=locations><label>Home state<select id=grantHome>${stateOptions(profile.home, "Choose home")}</select></label>
+ <label>College state<select id=grantDest>${stateOptions(campus?.[2], "Choose destination")}</select></label></div>
+ <div class=locations><label>College<select id=grantSchool><option value="">Any college</option>${shortlist.map((k) => '<option value="' + k + '" ' + (campus === directory[k] ? "selected" : "") + ">" + schools[k] + "</option>").join("")}</select></label>
+ <label>Dependent child<select id=grantVisa>${options(statuses, Math.max(0, statuses.indexOf(profile.status || "Unsure")))}</select></label></div>
+ <small>Try a different pair without changing your saved plan.</small>
+ <div id=grantResults aria-live=polite></div>
+ <p>One starting point per state and DC. A program can cover only certain schools. Ask for a written answer for your entry year. No legal review.</p>
+ ${link("https://www.nasfaa.org/state_financial_aid_programs", "State aid directory")} · <a href="#funding">Find scholarships</a>`,
+  );
+  const home = $("#grantHome"),
+    dest = $("#grantDest"),
+    school = $("#grantSchool"),
+    visa = $("#grantVisa");
+  const late = today > "2027-03-31";
+  function refresh() {
+    const h = home.value,
+      d = dest.value,
+      s = school.value,
+      stat = statuses[visa.selectedIndex];
+    const away = h && d && h !== d;
+    const program = (k, label) => {
+      if (!k) return "";
+      const a = tuition[k]?.aid;
+      return `<section><small>${label} / ${regions[k]}</small>${a ? `<h2>${a.title}</h2><p>${late ? "Review overdue. Check current rules with the agency." : a.note}</p>${link(a.url, "Program source")}<p><small>${a.directoryOnly ? "Directory lead · Full page unverified" : "Source reviewed Dec 31, 2026"} · Review by Mar 31, 2027</small></p>` : "<p>Local aid guidance is unavailable here. Ask your school for its territory contact.</p>"}</section>`;
+    };
+    const target = s
+      ? directory[s][0]
+      : d
+        ? "a college in " + regions[d]
+        : "college";
+    const opening =
+      "Hello, " +
+      (stat === "Unsure"
+        ? "I’m confirming my dependent status"
+        : "I’m a dependent child in " + stat + " status") +
+      (h ? " living in " + regions[h] : "") +
+      ". I’m considering " +
+      target +
+      ". ";
+    const question = (title, txt, n) =>
+      `<label>${title}<textarea id=letter${n} rows=6 readonly>${safe(opening + txt + " Could you send the current requirements and deadlines in writing? Thank you.")}</textarea></label><button data-letter="${n}">Copy question</button> <span role=status id=copied${n}></span>`;
+    $("#grantResults").innerHTML =
+      !h && !d
+        ? "<section><h2>Choose a location above</h2><p>Use either state to start. Choose both to see what to ask about taking aid across state lines.</p></section>"
+        : `<p class=aidRoute>${regions[h] || "Home undecided"} → ${regions[d] || "College undecided"}</p>
+ ${program(h, h === d ? "Home and college" : "Home")}
+ ${away ? question("Ask your home aid office", "Which grants can I use in " + regions[d] + "? Does the college have to participate in an agreement, and can I renew the award out of state?", 1) : ""}
+ ${d !== h ? program(d, "College location") : ""}
+ ${d ? `<section><h2>Ask the college</h2>${s && directory[s][8] ? link(directory[s][8], "Financial aid office") : ""}${question("Message to financial aid", (away ? "As an out-of-state applicant, can I receive any local awards or use funding from " + regions[h] + "? " : "Can you confirm which state programs cover my status and school? ") + (s && stat !== "Unsure" && !(resolveRule({ school: +s, status: stat }, 4).result === "late") ? resolveRule({ school: +s, status: stat }, 4).r?.draftQuestion || promptFor(s, 4) : promptFor(s, 4)), 2)}</section>` : question("Ask your home aid office", "Which grants cover my status? What restrictions apply if I study elsewhere?", 1)}`;
+  }
+  home.onchange = visa.onchange = refresh;
+  dest.onchange = () => {
+    school.value = "";
+    refresh();
+  };
+  school.onchange = () => {
+    if (school.value) dest.value = directory[school.value][2];
+    refresh();
+  };
+  $("#grantResults").onclick = async (e) => {
+    const key = e.target.dataset.letter;
+    if (!key) return;
+    const box = $("#letter" + key),
+      notice = $("#copied" + key);
+    try {
+      await navigator.clipboard.writeText(box.value);
+      notice.textContent = "Copied.";
+    } catch {
+      box.select();
+      notice.textContent = "Select Copy on your device.";
+    }
+  };
+  refresh();
+}
 function aidOffices(shortlist) {
   const schoolsToAsk = [...shortlist].filter((id) => directory[id]);
   if (!schoolsToAsk.length)
@@ -886,7 +974,7 @@ function finder(funding = false) {
     );
   main.innerHTML = `<div class=line><div><small>STUDENT DIRECTORY / 01</small><h1>${funding ? "Scholarships & <mark>prizes</mark>" : "Find an <mark>opportunity</mark>"}</h1></div><a href="#plan">My plan →</a></div>
 <p>${funding ? "Find national programs or awards at your selected schools. A listing is a lead, not an eligibility decision. Confirm visa requirements and renewal terms before budgeting." : "Explore programs by school stage and interest."} The filters describe the audience. Confirm your eligibility with the organizer and check work or payment questions with qualified counsel.</p>
-${funding ? aidOffices(shortlist) : ""}<div class="filters ${funding ? "fundingFilters" : ""}">${[
+${funding ? '<p><a href="#state-aid">Check home and college state aid →</a></p>' : ""}${funding ? aidOffices(shortlist) : ""}<div class="filters ${funding ? "fundingFilters" : ""}">${[
     ["level", "School stage", "High school", "College"],
     ["field", "Interest", ...new Set(directory.map((o) => o.field))],
     ...(funding
@@ -996,6 +1084,9 @@ function render() {
     case "stories":
       stories();
       break;
+    case "state-aid":
+      stateAid(arg);
+      break;
     case "funding":
       finder(true);
       break;
@@ -1042,7 +1133,7 @@ function render() {
     case "method":
       page(
         "How we check facts",
-        '<p>Confirmed means a source expressly supports the narrow statement. Depends means conditions need checking. Not found means we lack a specific answer, not that you are ineligible. Needs recheck means our review date passed.</p><p>School guidance applies only to that school. Campus directory from <a href="https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip">NCES IPEDS 2024 (ZIP)</a>. Listing an institution does not verify its current policies or links. Tuition results distinguish individual college policies from system and state guidance mapped to selected campuses. A source about applying for residency cannot establish your personal rate. Other schools receive planning questions and directory links. The tuition guide includes one starting source per state and DC. Only some explicitly address dependent children. Campus examples do not establish statewide rules. State aid notes cover NJ TAG and application routes in Texas and Washington for public schools. College aid entries address specific programs or application steps. The federal note covers 2026–27 and does not determine eligibility for a particular award. Federal work guidance concerns dependent children. No individual eligibility decisions or legal review.</p><h2>Change log</h2><p>December 30, 2026 · Separated federal, state and college aid. Added admissions guidance and scholarship filters.</p><p>December 30, 2026 · Added tuition guidance for 52 more campuses and linked campus residency instructions where available.</p><p>December 30, 2026 · Added national campus search alongside eight NJ schools and six opportunities, six funding leads, separate work sources and a local question log.</p><a href="#report">Prepare a correction →</a>',
+        '<p>Confirmed means a source expressly supports the narrow statement. Depends means conditions need checking. Not found means we lack a specific answer, not that you are ineligible. Needs recheck means our review date passed.</p><p>School guidance applies only to that school. Campus directory from <a href="https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip">NCES IPEDS 2024 (ZIP)</a>. Listing an institution does not verify its current policies or links. Tuition results distinguish individual college policies from system and state guidance mapped to selected campuses. A source about applying for residency cannot establish your personal rate. Other schools receive planning questions and directory links. The tuition guide includes one starting source per state and DC. Only some explicitly address dependent children. Campus examples do not establish statewide rules. The aid planner lists a program or resource in every state and DC. Some are campus examples. Directory leads still need confirmation. State program notes on school checks are selected examples for public campuses; verify school participation. College aid entries address specific programs or application steps. The federal note covers 2026–27 and does not determine eligibility for a particular award. Federal work guidance concerns dependent children. No individual eligibility decisions or legal review.</p><h2>Change log</h2><p>December 31, 2026 · Added home and college state funding questions and program sources.</p><p>December 30, 2026 · Separated federal, state and college aid. Added admissions guidance and scholarship filters.</p><p>December 30, 2026 · Added tuition guidance for 52 more campuses and linked campus residency instructions where available.</p><p>December 30, 2026 · Added national campus search alongside eight NJ schools and six opportunities, six funding leads, separate work sources and a local question log.</p><a href="#report">Prepare a correction →</a>',
       );
       break;
     case "privacy":
