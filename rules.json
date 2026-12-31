@@ -1459,6 +1459,186 @@
     "reviewer": null
   },
   {
+    "id": "aid-la",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "LA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Louisiana TOPS · TOPS requires US citizenship or permanent residence, Louisiana residency and academic qualifications. H-4 or L-2 alone does not meet the citizenship condition.",
+    "draftQuestion": "If I cannot receive TOPS, which campus merit awards accept dependent students without permanent residence?",
+    "sourceType": "Louisiana Office of Student Financial Assistance",
+    "sourceUrl": "https://losfa.laregents.edu/tops/",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-md",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "MD",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Maryland Educational Assistance Grant · For 2026–27, Maryland lists FAFSA and describes One-App for qualifying undocumented residents. This does not establish a One-App route for H-4 or L-2 children. Verify the form for your entry year.",
+    "draftQuestion": "Does the Educational Assistance Grant have a filing route for my status? If neither FAFSA nor One-App fits, what alternatives can I use?",
+    "sourceType": "Maryland Higher Education Commission",
+    "sourceUrl": "https://mhec.maryland.gov/preparing/Pages/FinancialAid/ProgramDescriptions/prog_ea.aspx",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-nd",
+    "topic": "aid",
+    "schoolId": 200332,
+    "state": "ND",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "North Dakota State Grant · NDSU lists a valid FAFSA and federal Title IV aid eligibility among the requirements. H-4 or L-2 alone does not confer federal aid eligibility. Ask about separate institutional grants.",
+    "draftQuestion": "What alternatives to the North Dakota State Grant are available if I cannot meet the Title IV requirement?",
+    "sourceType": "North Dakota State University",
+    "sourceUrl": "https://www.ndsu.edu/onestop/finaid/awards/grants/state",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-oh",
+    "topic": "aid",
+    "schoolId": 204857,
+    "state": "OH",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Ohio College Opportunity Grant · Ohio University lists Ohio residency, FAFSA, family income and the FAFSA Student Aid Index as factors for OCOG. Its page does not settle dependent visa eligibility.",
+    "draftQuestion": "Can I be considered for OCOG in my status? If I cannot obtain a Student Aid Index, which campus grants use another measure of need?",
+    "sourceType": "Ohio University",
+    "sourceUrl": "https://www.ohio.edu/financial-aid/types/grants/state",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-pa",
+    "topic": "aid",
+    "schoolId": 216764,
+    "state": "PA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Pennsylvania State Grant · West Chester lists US citizenship or eligible noncitizen status and Pennsylvania residency as separate requirements. Ask PHEAA to verify your category and whether your chosen school participates.",
+    "draftQuestion": "Does PHEAA accept my status for the PA State Grant, and is my intended campus approved?",
+    "sourceType": "West Chester University",
+    "sourceUrl": "https://www.wcupa.edu/financialaid/grants.aspx",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-sd",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "SD",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "South Dakota Opportunity Scholarship · Both academic routes require South Dakota residency at high school graduation. One combines test scores with coursework and GPA. The higher-score route drops the coursework and GPA tests. Confirm how residency is determined for dependent children.",
+    "draftQuestion": "How do I document South Dakota residence at graduation for the Opportunity Scholarship, and which academic route fits my transcript?",
+    "sourceType": "South Dakota Board of Regents",
+    "sourceUrl": "https://tdx.sdbor.edu/TDClient/33/Portal/KB/PrintArticle?ID=356",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-tn",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "TN",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Tennessee Student Assistance Award · College for TN lists FAFSA, a qualifying Student Aid Index and at least half-time enrollment. Applicants must list an eligible Tennessee institution first on FAFSA. Confirm filing eligibility before relying on this award.",
+    "draftQuestion": "Can I qualify for the Tennessee Student Assistance Award with my status? Which alternatives are available without a FAFSA record?",
+    "sourceType": "College for TN",
+    "sourceUrl": "https://www.collegefortn.org/tennessee-financial-aid/tennessee-student-assistance-award/",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-ut",
+    "topic": "aid",
+    "schoolId": 230418,
+    "state": "UT",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Utah Opportunity Scholarship · Ensign lists Utah high school graduation, academic requirements and FAFSA. Students must enroll at a participating school the fall after graduation or secure an approved deferment. Ask about the FAFSA requirement before applying.",
+    "draftQuestion": "Is there an approved alternative to FAFSA for the Opportunity Scholarship in my situation? Which enrollment and deferment deadlines apply?",
+    "sourceType": "Ensign College",
+    "sourceUrl": "https://www.ensign.edu/financial-aid/opportunity-scholarship",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-va",
+    "topic": "aid",
+    "schoolId": 232946,
+    "state": "VA",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "Virginia Alternative State Aid · NOVA describes VASA for students unable to complete FAFSA. Students must meet a Virginia classification route, such as domicile, military dependency or tuition equity, plus financial need and program rules. Confirm how your status is classified.",
+    "draftQuestion": "Can I file VASA in my current status, and which Virginia classification route and documentation apply to me?",
+    "sourceType": "Northern Virginia Community College",
+    "sourceUrl": "https://www.nvcc.edu/admissions/financialaid/types-of-aid/loans/vasa.html",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
+    "id": "aid-wv",
+    "topic": "aid",
+    "schoolId": null,
+    "state": "WV",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "plainText": "West Virginia Higher Education Grant · The grant requires US citizenship and at least a year of West Virginia residency immediately before applying. Dependent students also face a parent residency test. H-4 or L-2 alone does not meet the citizenship requirement.",
+    "draftQuestion": "Which alternatives to the West Virginia Higher Education Grant accept dependent students without US citizenship?",
+    "sourceType": "West Virginia grant policy manual, page 3",
+    "sourceUrl": "https://www.cfwv.com/wp-content/uploads/2026/10/WVHEG-PP-Manual-08_26_2026.pdf#page=3",
+    "checkedOn": "2026-12-31",
+    "recheckBy": "2027-03-31",
+    "reviewer": null
+  },
+  {
     "id": "r12",
     "claim": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",
     "plainText": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",

@@ -226,9 +226,11 @@
     "ask": "Which family records belong with my residency application, and can I submit them before admission?",
     "aid": {
       "title": "Louisiana TOPS",
-      "note": "Ask LOSFA to check current citizenship, coursework and residency rules and whether a separate TOPS application fits your situation.",
-      "url": "https://mylosfa.la.gov/wp-content/uploads/TOPS-Guide-2.pdf#page=2",
-      "directoryOnly": true
+      "url": "https://losfa.laregents.edu/tops/",
+      "issuer": "Louisiana Office of Student Financial Assistance",
+      "note": "TOPS requires US citizenship or permanent residence, Louisiana residency and academic qualifications. H-4 or L-2 alone does not meet the citizenship condition.",
+      "ask": "If I cannot receive TOPS, which campus merit awards accept dependent students without permanent residence?",
+      "scope": "State program"
     }
   },
   "ME": {
@@ -248,10 +250,12 @@
     "url": "https://registrar.umd.edu/residency-reclassification/procedures",
     "ask": "Should I correct my admissions record or file a reclassification petition, and which term deadline applies?",
     "aid": {
-      "title": "Maryland Higher Education Commission",
-      "note": "Ask which state program accepts a dependent child and which application applies for your entry year.",
-      "url": "https://mhec.maryland.gov/preparing/Pages/FinancialAid/descriptions.aspx",
-      "directoryOnly": true
+      "title": "Maryland Educational Assistance Grant",
+      "url": "https://mhec.maryland.gov/preparing/Pages/FinancialAid/ProgramDescriptions/prog_ea.aspx",
+      "issuer": "Maryland Higher Education Commission",
+      "note": "For 2026–27, Maryland lists FAFSA and describes One-App for qualifying undocumented residents. This does not establish a One-App route for H-4 or L-2 children. Verify the form for your entry year.",
+      "ask": "Does the Educational Assistance Grant have a filing route for my status? If neither FAFSA nor One-App fits, what alternatives can I use?",
+      "scope": "State program"
     }
   },
   "MA": {
@@ -414,9 +418,11 @@
     "ask": "Has the 2019 procedure changed, and which dependent or reduced-rate category should I request?",
     "aid": {
       "title": "North Dakota State Grant",
-      "note": "Ask which campuses participate, whether FAFSA is required and how your immigration category is assessed.",
-      "url": "https://ndus.edu/paying-for-college/state-grant",
-      "directoryOnly": true
+      "url": "https://www.ndsu.edu/onestop/finaid/awards/grants/state",
+      "issuer": "North Dakota State University",
+      "note": "NDSU lists a valid FAFSA and federal Title IV aid eligibility among the requirements. H-4 or L-2 alone does not confer federal aid eligibility. Ask about separate institutional grants.",
+      "ask": "What alternatives to the North Dakota State Grant are available if I cannot meet the Title IV requirement?",
+      "scope": "College guidance"
     }
   },
   "OH": {
@@ -428,9 +434,11 @@
     "L-2": "Ohio State lists L-2 on the eligible side of its immigration chart. The residency test is separate.",
     "aid": {
       "title": "Ohio College Opportunity Grant",
-      "note": "Ask the campus how the state verifies financial need and which enrollment types and immigration categories it accepts.",
-      "url": "https://highered.ohio.gov/educators/financial-aid/sgs/ocog/",
-      "directoryOnly": true
+      "url": "https://www.ohio.edu/financial-aid/types/grants/state",
+      "issuer": "Ohio University",
+      "note": "Ohio University lists Ohio residency, FAFSA, family income and the FAFSA Student Aid Index as factors for OCOG. Its page does not settle dependent visa eligibility.",
+      "ask": "Can I be considered for OCOG in my status? If I cannot obtain a Student Aid Index, which campus grants use another measure of need?",
+      "scope": "College guidance"
     }
   },
   "OK": {
@@ -462,9 +470,11 @@
     "ask": "How do I show Pennsylvania domicile through my parent, and who hears a classification appeal?",
     "aid": {
       "title": "Pennsylvania State Grant",
-      "note": "Ask PHEAA whether your citizenship category and intended school qualify, especially if the school is outside Pennsylvania.",
-      "url": "https://www.pheaa.org/grants/state-grant-program/prepare",
-      "directoryOnly": true
+      "url": "https://www.wcupa.edu/financialaid/grants.aspx",
+      "issuer": "West Chester University",
+      "note": "West Chester lists US citizenship or eligible noncitizen status and Pennsylvania residency as separate requirements. Ask PHEAA to verify your category and whether your chosen school participates.",
+      "ask": "Does PHEAA accept my status for the PA State Grant, and is my intended campus approved?",
+      "scope": "College guidance"
     }
   },
   "RI": {
@@ -496,9 +506,11 @@
     "ask": "How do I request a registrar review, and is a regional tuition rate available if I am a nonresident?",
     "aid": {
       "title": "South Dakota Opportunity Scholarship",
-      "note": "Ask the Board of Regents which high school courses, residency records and entry dates apply to you.",
-      "url": "https://tdx.sdbor.edu/TDClient/33/Portal/Shared/FileOpen?AttachmentID=b5fcb468-e59a-4c03-b448-f20dfedb8d23&IsInline=0&ItemComponent=26&ItemID=399#page=1",
-      "directoryOnly": true
+      "url": "https://tdx.sdbor.edu/TDClient/33/Portal/KB/PrintArticle?ID=356",
+      "issuer": "South Dakota Board of Regents",
+      "note": "Both academic routes require South Dakota residency at high school graduation. One combines test scores with coursework and GPA. The higher-score route drops the coursework and GPA tests. Confirm how residency is determined for dependent children.",
+      "ask": "How do I document South Dakota residence at graduation for the Opportunity Scholarship, and which academic route fits my transcript?",
+      "scope": "State program"
     }
   },
   "TN": {
@@ -507,10 +519,12 @@
     "url": "https://onestop.utk.edu/registration-records/residency-classification/",
     "ask": "If my parent relocates for work during my degree, when can I request reclassification?",
     "aid": {
-      "title": "Tennessee Student Assistance Corporation",
-      "note": "Ask TSAC which need-based or merit programs cover your category and whether a separate application is available.",
-      "url": "https://www.tn.gov/thec/students-families/financial-aid/tsac/about-tsac.html",
-      "directoryOnly": true
+      "title": "Tennessee Student Assistance Award",
+      "url": "https://www.collegefortn.org/tennessee-financial-aid/tennessee-student-assistance-award/",
+      "issuer": "College for TN",
+      "note": "College for TN lists FAFSA, a qualifying Student Aid Index and at least half-time enrollment. Applicants must list an eligible Tennessee institution first on FAFSA. Confirm filing eligibility before relying on this award.",
+      "ask": "Can I qualify for the Tennessee Student Assistance Award with my status? Which alternatives are available without a FAFSA record?",
+      "scope": "State program"
     }
   },
   "TX": {
@@ -535,9 +549,11 @@
     "L-2": "The university excludes unlisted visas from reclassification. Its list does not include L-2.",
     "aid": {
       "title": "Utah Opportunity Scholarship",
-      "note": "Ask which high school courses and graduation records are required and how the state handles applicants without federal aid eligibility.",
-      "url": "https://ushe.edu/opportunity-scholarship/",
-      "directoryOnly": true
+      "url": "https://www.ensign.edu/financial-aid/opportunity-scholarship",
+      "issuer": "Ensign College",
+      "note": "Ensign lists Utah high school graduation, academic requirements and FAFSA. Students must enroll at a participating school the fall after graduation or secure an approved deferment. Ask about the FAFSA requirement before applying.",
+      "ask": "Is there an approved alternative to FAFSA for the Opportunity Scholarship in my situation? Which enrollment and deferment deadlines apply?",
+      "scope": "College guidance"
     }
   },
   "VT": {
@@ -557,10 +573,12 @@
     "url": "https://www.schev.edu/financial-aid/in-state-residency/",
     "ask": "How do I establish which parent supplies my presumed domicile if I live apart from them?",
     "aid": {
-      "title": "Virginia state financial aid",
-      "note": "Ask the campus to check whether VASA is appropriate for your status and which state grants use its results.",
-      "url": "https://www.schev.edu/financial-aid/financial-aid/federal-state-financial-aid",
-      "directoryOnly": true
+      "title": "Virginia Alternative State Aid",
+      "url": "https://www.nvcc.edu/admissions/financialaid/types-of-aid/loans/vasa.html",
+      "issuer": "Northern Virginia Community College",
+      "note": "NOVA describes VASA for students unable to complete FAFSA. Students must meet a Virginia classification route, such as domicile, military dependency or tuition equity, plus financial need and program rules. Confirm how your status is classified.",
+      "ask": "Can I file VASA in my current status, and which Virginia classification route and documentation apply to me?",
+      "scope": "College guidance"
     }
   },
   "WA": {
@@ -587,9 +605,11 @@
     "ask": "Under the current version of Series 25, when must I apply relative to the tuition payment deadline?",
     "aid": {
       "title": "West Virginia Higher Education Grant",
-      "note": "Ask the state commission about current income, status and participating school rules. The linked report describes the program.",
-      "url": "https://www.wvhepc.edu/wp-content/uploads/2026/01/Final-LOCEA-Report-Jan-2026.pdf#page=85",
-      "directoryOnly": true
+      "url": "https://www.cfwv.com/wp-content/uploads/2026/10/WVHEG-PP-Manual-08_26_2026.pdf#page=3",
+      "issuer": "West Virginia grant policy manual, page 3",
+      "note": "The grant requires US citizenship and at least a year of West Virginia residency immediately before applying. Dependent students also face a parent residency test. H-4 or L-2 alone does not meet the citizenship requirement.",
+      "ask": "Which alternatives to the West Virginia Higher Education Grant accept dependent students without US citizenship?",
+      "scope": "State program"
     }
   },
   "WI": {
