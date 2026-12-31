@@ -654,3 +654,48 @@ header nav {
     min-width: 0;
   }
 }
+
+.locations {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.locations label,
+form,
+.hero > div {
+  min-width: 0;
+}
+select {
+  min-width: 0;
+  text-overflow: ellipsis;
+}
+.custom {
+  margin-top: 8px;
+  font-size: 16px;
+}
+.campus {
+  border-block: 1px solid var(--rule);
+  padding: 12px 0;
+}
+.campus .actions {
+  gap: 0 18px;
+  font-size: 16px;
+}
+.schoolList button {
+  overflow-wrap: anywhere;
+}
+.sheet th[scope="col"] {
+  max-width: 260px;
+  overflow-wrap: anywhere;
+}
+#addSchool {
+  margin-left: 12px;
+}
+@media print {
+  .campus {
+    display: none;
+  }
+}
+[hidden] {display:none!important}
+#showAll {margin-left:8px;font-size:16px}
+@media (max-width: 480px) {body .locations {grid-template-columns:1fr;gap:0}}

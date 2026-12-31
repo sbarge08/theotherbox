@@ -18,7 +18,7 @@ function save() {
     ? "Storage unavailable. Changes last only this visit."
     : "Saved on this browser only. Clear your data on shared devices.";
 }
-const [schools, rules, guides, opportunities] = await Promise.all(
+const [directory, rules, guides, opportunities] = await Promise.all(
   ["schools", "rules", "guides", "opportunities"].map((x) =>
     fetch(x + ".json").then((r) => r.json()),
   ),
@@ -27,6 +27,205 @@ const [schools, rules, guides, opportunities] = await Promise.all(
     "Open this project through a web server so your browser can read the school files.";
   throw Error("School files unavailable");
 });
+const regions = Object.fromEntries(
+  "AL Alabama|AK Alaska|AS American Samoa|AZ Arizona|AR Arkansas|CA California|CO Colorado|CT Connecticut|DE Delaware|DC District of Columbia|FL Florida|GA Georgia|GU Guam|HI Hawaii|ID Idaho|IL Illinois|IN Indiana|IA Iowa|KS Kansas|KY Kentucky|LA Louisiana|ME Maine|MD Maryland|MA Massachusetts|MI Michigan|MN Minnesota|MS Mississippi|MO Missouri|MT Montana|NE Nebraska|NV Nevada|NH New Hampshire|NJ New Jersey|NM New Mexico|NY New York|NC North Carolina|ND North Dakota|MP Northern Mariana Islands|OH Ohio|OK Oklahoma|OR Oregon|PA Pennsylvania|PR Puerto Rico|RI Rhode Island|SC South Carolina|SD South Dakota|TN Tennessee|TX Texas|UT Utah|VT Vermont|VI US Virgin Islands|VA Virginia|WA Washington|WV West Virginia|WI Wisconsin|WY Wyoming"
+    .split("|")
+    .map((s) => [s.slice(0, 2), s.slice(3)]),
+);
+const safe = (s) =>
+  String(s)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+const count = Object.keys(directory).length.toLocaleString("en-US");
+function loadCustom() {
+  for (const [k, v] of Object.entries(profile.custom || {}))
+    if (/^[1-9]\d{12}$/.test(k) && Object.hasOwn(regions, v[2]))
+      directory[k] = [v[0], "", v[2], 0, "", null];
+}
+loadCustom();
+const schools = {},
+  shortNames = {},
+  searchIndex = {};
+const norm = (s) =>
+  s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+function indexCampus(k) {
+  const [name, city, state, , alias] = directory[k];
+  schools[k] = safe(name);
+  shortNames[k] =
+    [
+      "Rutgers–NB",
+      "NJIT",
+      "Montclair",
+      "Stockton",
+      "TCNJ",
+      "Kean",
+      "Ramapo",
+      "William Paterson",
+    ][k] || schools[k];
+  searchIndex[k] = norm(
+    [
+      name,
+      city,
+      state,
+      alias,
+      shortNames[k],
+      name
+        .split(/\W+/)
+        .map((v) => v[0])
+        .join(""),
+    ].join(" "),
+  );
+}
+Object.keys(directory).forEach(indexCampus);
+const stateOptions = (v, all) =>
+  '<option value="">' +
+  all +
+  "</option>" +
+  Object.entries(regions)
+    .map(
+      ([code, name]) =>
+        `<option value="${code}" ${v === code ? "selected" : ""}>${name}</option>`,
+    )
+    .join("");
+function picker(multi = false) {
+  return `<div class=locations><label>Home state<select id=homeState>${stateOptions(profile.home, "Prefer to skip")}</select></label><label>School location<select id=location>${stateOptions("", "All states & territories")}</select></label></div>
+ <label>Find a college<input id=lookup type=search placeholder="Name, city or abbreviation" autocomplete=off></label><label>Campus<select id=campus name=school ${multi ? "" : "required"}></select></label><small id=matches aria-live=polite></small>
+ <button id=showAll type=button>Show all matches</button>
+ ${multi ? "<button type=button id=addSchool>Add to comparison +</button>" : ""}
+ <details class=custom><summary>Can’t find your school?</summary><label>School name<input id=customName maxlength=100></label><p>Set the school location above, then add it to this browser. Custom schools get a general checklist.</p><button type=button id=customAdd>Add my school</button><p role=status id=customError></p></details>`;
+}
+function wirePicker(multi = false) {
+  const current = multi ? undefined : profile.school;
+  function refresh(id, expand = false) {
+    const q = norm($("#lookup").value),
+      state = $("#location").value;
+    const keys = Object.keys(directory).filter(
+      (k) =>
+        (!state || directory[k][2] === state) &&
+        (!q || q.split(" ").every((t) => searchIndex[k].includes(t))),
+    );
+    const rank = (k) =>
+      !q
+        ? 0
+        : norm(directory[k][0]) === q
+          ? 0
+          : searchIndex[k].startsWith(q)
+            ? 1
+            : searchIndex[k].includes(" " + q + " ")
+              ? 2
+              : 3;
+    keys.sort((a,b)=>rank(a)-rank(b)||schools[a].localeCompare(schools[b]));
+    const shown = expand ? keys : keys.slice(0, 100);
+    $("#showAll").hidden = expand || keys.length <= 100;
+    if (id != null && directory[id] && !shown.includes(String(id)))
+      shown.unshift(String(id));
+    $("#campus").innerHTML =
+      '<option value="">Choose a campus</option>' +
+      shown
+        .map(
+          (k) =>
+            `<option value="${k}">${schools[k]} · ${safe(directory[k][1])} ${directory[k][2]}</option>`,
+        )
+        .join("");
+    $("#campus").value = id ?? (keys.length === 1 ? keys[0] : "");
+    $("#matches").textContent =
+      !expand && keys.length > 100
+        ? "Showing the first 100 of " +
+          keys.length.toLocaleString() +
+          " matches. Type to narrow."
+        : keys.length + " matches";
+  }
+  $("#showAll").onclick = () => { refresh($("#campus").value || undefined,true); $("#campus").focus(); };
+  $("#lookup").oninput = () => refresh();
+  $("#location").onchange = () => refresh();
+  $("#homeState").onchange = () => {
+    profile.home = $("#homeState").value;
+    save();
+    if (multi)
+      $("#category").dispatchEvent(new Event("change", { bubbles: true }));
+  };
+  $("#customAdd").onclick = () => {
+    const name = $("#customName").value.trim(),
+      state = $("#location").value;
+    if (!state || !name) {
+      $("#customError").textContent =
+        "Choose a school location and enter a name.";
+      return;
+    }
+    const id = Date.now();
+    profile.custom ??= {};
+    profile.custom[id] = [name, "", state];
+    loadCustom();
+    indexCampus(id);
+    save();
+    $("#lookup").value = name;
+    refresh(id);
+    $(".custom").open = false;
+    $("#campus").focus();
+  };
+  refresh(current);
+}
+function campusLinks(id) {
+  const [name, city, state, control, , unit, website, admissions, aid, price] =
+    directory[id];
+  return `<div class=campus><b>${[safe(city), regions[state], ["Student added", "Public", "Private nonprofit", "Private for-profit"][control]].filter(Boolean).join(" · ")}</b><div class=actions>${[
+    [website, "Website"],
+    [admissions, "Admissions"],
+    [aid, "Financial aid"],
+    [price, "Net price"],
+    [
+      unit ? "https://nces.ed.gov/collegenavigator/?id=" + unit : null,
+      "College Navigator",
+    ],
+  ]
+    .filter(([url]) => url)
+    .map(([url, label]) => link(url, label))
+    .join(
+      "",
+    )}${link("https://www.nasfaa.org/state_financial_aid_programs", "State aid directory")}</div><small>${unit ? "IPEDS 2024 · Campus links can change." : "Custom entry · No verified campus record."}</small></div>`;
+}
+function promptFor(id, i) {
+  if (!directory[id]) return guides[i].ask;
+  const dest = regions[directory[id][2]],
+    home = regions[profile.home],
+    out = home && home !== dest,
+    priv = directory[id][3] > 1;
+  if (i === 0)
+    return (
+      "Which application category should I use at " +
+      directory[id][0] +
+      "? If I attended a US high school, what English testing, transcript or funding documents do you require?"
+    );
+  if (i === 1)
+    return priv
+      ? "Does your tuition vary by residency or status? Please send the full cost of attendance, required insurance and any international fees."
+      : (out
+          ? "I live in " +
+            home +
+            ". Are there nonresident waivers or reciprocity options for study in " +
+            dest +
+            "? "
+          : "How do you evaluate my family’s domicile and dependent status in " +
+            dest +
+            "? ") +
+          "What proof, deadlines and appeals apply? Could a status change affect my rate?";
+  if (i === 2)
+    return (
+      (out
+        ? "Can I use aid from " + home + " at your school in " + dest + "? "
+        : "Which " + dest + " grants should I check? ") +
+      "Which institutional scholarships consider dependent students? If I cannot use FAFSA, what alternative forms and deadlines apply?"
+    );
+  return guides[i].ask;
+}
+
 const statuses = ["H-4", "L-2", "Unsure"],
   stages = [
     "In high school",
@@ -56,12 +255,21 @@ const counsel = link(
   "Find qualified legal help",
 );
 function resolveRule(p, i) {
-  const r = rules.find(
-    (x) =>
-      x.topic === topics[i] &&
-      x.statuses.includes(p.status) &&
-      (x.schoolId === null || x.schoolId === p.school),
+  const [, , state, control] = directory[p.school];
+  const matching = rules.filter(
+    (x) => x.topic === topics[i] && x.statuses.includes(p.status),
   );
+  const r =
+    matching.find((x) => x.schoolId === p.school && x.state === state) ??
+    matching.find(
+      (x) =>
+        x.schoolId === null &&
+        (x.state === null ||
+          (x.state === state &&
+            control === 1 &&
+            directory[p.school][5] &&
+            (i !== 2 || !profile.home || profile.home === state))),
+    );
   let result = r && today > r.recheckBy ? "late" : r?.result || "not_found";
   let body =
     result === "late"
@@ -69,7 +277,7 @@ function resolveRule(p, i) {
       : r?.plainText ||
         (p.status === "Unsure"
           ? "Confirm your dependent category before relying on status-specific rules."
-          : "No verified answer in this guide yet. Ask for the written policy before making a decision.");
+          : "No reviewed policy yet. " + safe(promptFor(p.school, i)));
   const badge = {
     late: "! Needs recheck",
     not_found: "□ Not found",
@@ -80,16 +288,16 @@ function resolveRule(p, i) {
 }
 function answer(p, i, sample = false) {
   const { r, result, body, badge } = resolveRule(p, i);
-  return `<div class=row><h3>${names[i]}</h3><strong class="${result}">${badge[result]}</strong><p>${body}</p><details><summary>${r ? "Source & question" : "Get a question"}</summary>${r ? link(r.sourceUrl, r.sourceType + " guidance") + "<br><small>Checked " + r.checkedOn + " · Review by " + r.recheckBy + " · " + (r.reviewer || "Not legally reviewed") + "</small>" : ""}<p>${r?.draftQuestion || guides[i].ask}</p>${sample ? "" : '<a href="#ask/' + i + '">Draft a message →</a> · '}<a href="#report/'+(r?.id||'gap')+'">Report a problem</a></details></div>`;
+  return `<div class=row><h3>${names[i]}</h3><strong class="${result}">${badge[result]}</strong><p>${body}</p><details><summary>${r ? "Source & question" : "Get a question"}</summary>${r ? link(r.sourceUrl, r.sourceType + " guidance") + "<br><small>Checked " + r.checkedOn + " · Review by " + r.recheckBy + " · " + (r.reviewer || "Not legally reviewed") + "</small>" : ""}<p>${r?.draftQuestion || safe(promptFor(p.school, i))}</p>${sample ? "" : '<a href="#ask/' + i + '">Draft a message →</a> · '}<a href="#report/'+(r?.id||'gap')+'">Report a problem</a></details></div>`;
 }
 function home() {
-  main.innerHTML = `<div class=hero><div><small>01 / COLLEGE ON A DEPENDENT VISA</small><h1>Grew up here.<br><mark>Which box</mark><br>are you?</h1><p>One school can have different answers for admissions, tuition, aid and work. Check each one before you decide.</p></div>
+  main.innerHTML = `<div class=hero><div><small>01 / COLLEGE ON A DEPENDENT VISA</small><h1>Grew up here.<br><mark>Which box</mark><br>are you?</h1><p>Search ${count} US colleges and training schools. Compare costs, find campus offices and prepare questions about your status.</p></div>
 <form><fieldset><legend>My status as a dependent child</legend><div class=choices>${statuses.map((s) => `<label><input required type=radio name=status value="${s}" ${profile.status === s ? "checked" : ""}>${s}</label>`).join("")}</div></fieldset>
-<label>College in New Jersey<select name=school required><option value="">Choose one of 8 schools</option>${options(schools, profile.school)}</select></label>
-<label>Where I am now<select name=stage>${options(stages, profile.stage ?? 1)}</select></label>
+${picker()}<label>Where I am now<select name=stage>${options(stages, profile.stage ?? 1)}</select></label>
 <button class=primary>Check my situation <span>→</span></button><small>Saved in this browser · No account</small></form></div>
 <div class="quick"><a href="#compare">Compare colleges →</a><a href="#funding">Find scholarships →</a><a href="#stories">Student stories →</a></div><div class=line><h2>Turning 21 soon?</h2><a href="#timeline">Plan backwards from your birthday →</a></div>
-<section><small>SAMPLE CHECK / H-4 CHILD</small><h2>Rutgers University</h2><p>New Jersey pilot · General information · No legal review</p>${topics.map((_, i) => answer({ school: 0, status: "H-4" }, i, true)).join("")}</section>`;
+<section><small>SAMPLE CHECK / H-4 CHILD</small><h2>Rutgers University</h2><p>New Jersey example · General information · No legal review</p>${topics.map((_, i) => answer({ school: 0, status: "H-4" }, i, true)).join("")}</section>`;
+  wirePicker();
   $("form").onsubmit = (e) => {
     e.preventDefault();
     let f = new FormData(e.target);
@@ -105,15 +313,15 @@ function home() {
   };
 }
 function check() {
-  if (!profile.status) return home();
+  if (!profile.status || !directory[profile.school]) return home();
   const p = profile,
     idx = [3, 0, 3, 8][p.stage];
   main.innerHTML = `<div class=actions><a href="#home">← Change school or status</a><a href="#compare">Compare schools</a><button onclick="print()">Print my plan</button></div>
-<small>NEW JERSEY / ${p.status} / ${stages[p.stage]}</small><h1>${schools[p.school]}</h1>
-<p>General information. Confirm work and status decisions with qualified counsel. No legal review.</p>
+<small>${regions[directory[p.school][2]]} / ${p.status} / ${stages[p.stage]}</small><h1>${schools[p.school]}</h1>
+${campusLinks(p.school)}<p>${profile.home ? "Home · " + regions[profile.home] + " / School · " + regions[directory[p.school][2]] + ". " : ""}General information. Confirm work and status decisions with qualified counsel. No legal review.</p>
 ${topics.map((_, i) => answer(p, i)).join("")}
-<section><h2>Do this next</h2><p>${p.status === "Unsure" ? "Confirm your current status with family and counsel using your latest admission and approval records." : ["Ask a counselor which programs require work placements.", "Ask admissions to confirm your category before you submit.", "Get a written role description before accepting a placement.", "Review professional licensing and employment timing with your adviser."][p.stage]}</p><p>${guides[idx].ask}</p><a href="#ask/${idx}">Open message →</a></section>
-<details><summary>Compare annual tuition costs</summary><label>Resident net cost ($)<input type=number min=0 id=low></label><label>Nonresident net cost ($)<input type=number min=0 id=high></label><output>Use the same year and include only confirmed grants.</output></details>`;
+<section><h2>Do this next</h2><p>${p.status === "Unsure" ? "Confirm your current status with family and counsel using your latest admission and approval records." : ["Ask a counselor which programs require work placements.", "Ask admissions to confirm your category before you submit.", "Get a written role description before accepting a placement.", "Review professional licensing and employment timing with your adviser."][p.stage]}</p><p>${safe(promptFor(p.school, idx))}</p><a href="#ask/${idx}">Open message →</a></section>
+<details><summary>Compare annual tuition costs</summary><label>Annual net cost · estimate A ($)<input type=number min=0 id=low></label><label>Annual net cost · estimate B ($)<input type=number min=0 id=high></label><output>Use the same year and include only confirmed grants.</output></details>`;
   $("#low").value = profile["cost" + p.school + "-0"] ?? "";
   $("#high").value = profile["cost" + p.school + "-1"] ?? "";
   main.oninput = () => {
@@ -126,8 +334,7 @@ ${topics.map((_, i) => answer(p, i)).join("")}
       b = $("#high").valueAsNumber;
     $("output").textContent =
       a >= 0 && b >= 0
-        ? "Annual difference (nonresident minus resident) $" +
-          (b - a).toLocaleString()
+        ? "Annual difference (B minus A) $" + (b - a).toLocaleString()
         : "Enter both annual costs using only confirmed grants.";
   };
   main.oninput();
@@ -149,9 +356,9 @@ function ask(i) {
       ? "I’m a dependent child in " + profile.status + " status. "
       : "") +
     (schools[profile.school]
-      ? "My question concerns " + schools[profile.school] + ". "
+      ? "My question concerns " + directory[profile.school][0] + ". "
       : "") +
-    g.ask +
+    promptFor(profile.school, i) +
     "\n\nCould you share the current written guidance? Thank you!";
   $("#copy").onclick = async () => {
     try {
@@ -214,32 +421,46 @@ ${link(rules.find((r) => r.topic === "work" && r.statuses.includes("H-4")).sourc
             .join("");
   };
 }
-const shortNames = [
-  "Rutgers",
-  "NJIT",
-  "Montclair",
-  "Stockton",
-  "TCNJ",
-  "Kean",
-  "Ramapo",
-  "William Paterson",
-];
 function selected() {
-  return (
-    profile.list ?? (profile.school === undefined ? [0, 1] : [profile.school])
-  );
+  return profile.list ?? (profile.school === undefined ? [] : [profile.school]);
 }
 function compare() {
-  main.innerHTML = `<div class="line"><div><small>NEW JERSEY / EIGHT PUBLIC COLLEGES</small><h1>Compare <mark>schools</mark></h1></div><a href="#plan">My plan →</a></div>
+  main.innerHTML = `<div class="line"><div><small>UNITED STATES / ${count} INSTITUTIONS</small><h1>Compare <mark>schools</mark></h1></div><a href="#plan">My plan →</a></div>
  <div class="tools"><label>Dependent child status<select id="category">${options(statuses, statuses.indexOf(profile.status || "Unsure"))}</select></label>
- <fieldset><legend>Choose up to five schools · Uncheck one to swap</legend><div class="schoolList">${schools.map((s, i) => `<label title="${s}"><input type=checkbox value="${i}" ${selected().includes(i) ? "checked" : ""}> ${shortNames[i]}</label>`).join("")}</div></fieldset></div>
- <div id="matrix"></div>`;
+ </div>${picker(true)}<div class="schoolList"></div><p id=feedback role=status></p><div id="matrix"></div>`;
+  wirePicker(true);
+  $("#addSchool").onclick = () => {
+    const id = $("#campus").value,
+      list = selected();
+    if (!id || list.includes(+id) || list.length >= 5) {
+      $("#feedback").textContent = !id
+        ? "Choose a campus first."
+        : list.includes(+id)
+          ? "Already selected."
+          : "Remove a campus to compare another. Five is the maximum.";
+      return;
+    }
+    profile.list = [...list, +id];
+    save();
+    draw();
+  };
   function draw() {
     const list = selected(),
       status = profile.status || "Unsure";
-    document
-      .querySelectorAll(".schoolList input")
-      .forEach((c) => (c.disabled = !c.checked && list.length >= 5));
+    $("#feedback").textContent = list.length + " of 5 selected";
+    $(".schoolList").innerHTML = list
+      .map(
+        (k) =>
+          `<button data-remove="${k}" aria-label="Remove ${schools[k]}">${shortNames[k]} ×</button>`,
+      )
+      .join("");
+    $(".schoolList").onclick = (e) => {
+      if (e.target.dataset.remove !== undefined) {
+        profile.list = list.filter((k) => k !== +e.target.dataset.remove);
+        save();
+        draw();
+      }
+    };
     if (!list.length) {
       $("#matrix").innerHTML = "<p>Select a school to start comparing.</p>";
       return;
@@ -249,7 +470,19 @@ function compare() {
     $("#matrix").innerHTML =
       `<p>${status === "Unsure" ? "Choose H-4 or L-2 to see guidance for that status. " : ""}Open a label for details and sources. “Not found” means we lack an answer. <a href="#method">How we check</a></p>
  <div class="sheet" tabindex=0 role=region aria-label="School comparison, scroll sideways for more schools"><table><thead><tr><th scope=col>College</th>${list.map((i) => `<th scope=col><a href="#check/${i}">${shortNames[i]} ↗</a></th>`).join("")}</tr></thead>
- <tbody>${topics
+ <tbody>${row("Campus", (id) => safe(directory[id][1]) + ", " + directory[id][2] + " · " + ["Custom", "Public", "Private", "Private"][directory[id][3]])}${row(
+   "Resources",
+   (id) =>
+     [
+       [7, "Admissions"],
+       [8, "Aid"],
+       [9, "Price calculator"],
+     ]
+       .map(([j, name]) =>
+         directory[id][j] ? link(directory[id][j], name) : "",
+       )
+       .join(" "),
+ )}${topics
    .map((_, t) =>
      row(names[t], (school) => {
        const { result, body, r, badge } = resolveRule({ school, status }, t);
@@ -257,9 +490,9 @@ function compare() {
      }),
    )
    .join("")}
- ${["Resident", "Nonresident"].map((label, t) => row(label + " ($)", (s) => `<input type=number min=0 step=0.01 placeholder="—" aria-label="${schools[s]} ${label} annual net cost" data-price="${s}-${t}">`)).join("")}
+ ${["Estimate A", "Estimate B"].map((label, t) => row(label + " ($)", (s) => `<input type=number min=0 step=0.01 placeholder="—" aria-label="${schools[s]} ${label} annual net cost" data-price="${s}-${t}">`)).join("")}
  ${row("Yearly gap", (s) => `<output id="gap${s}">—</output>`)}
- </tbody></table></div><p>Enter your own annual net costs for the same year, including fees and only confirmed grants. Gap = nonresident minus resident. Estimates stay on this device.</p><small>General information · No legal review</small>`;
+ </tbody></table></div><p>Enter your own annual net costs for the same year, including fees and only confirmed grants. Compare resident vs nonresident costs or two funding scenarios. Gap = B minus A. Estimates stay on this device.</p><small>General information · No legal review</small>`;
     for (const input of document.querySelectorAll("[data-price]")) {
       const k = "cost" + input.dataset.price;
       input.value = profile[k] ?? "";
@@ -285,10 +518,6 @@ function compare() {
   }
   $(".tools").onchange = () => {
     profile.status = statuses[+$("#category").value];
-    profile.list = Array.from(
-      document.querySelectorAll(".schoolList input:checked"),
-      (x) => +x.value,
-    );
     profile.stage ??= 1;
     save();
     draw();
@@ -373,14 +602,19 @@ function dashboard() {
   const status = profile.status || "Unsure",
     stage = profile.stage ?? 1;
   const tasks = [];
-  for (const school of schools.keys())
+  for (const school of new Set(
+    Object.keys(profile)
+      .filter((k) => /^\d+-/.test(k))
+      .map((k) => Number(k.split("-")[0]))
+      .filter((k) => schools[k]),
+  ))
     guides.forEach((g, i) => {
       const tag = [school, status, i].join("-"),
         due = profile[tag + "date"];
       if (due || profile[tag + "textarea"]) tasks.push({ due, school, i, g });
     });
   tasks.sort((a, b) => (a.due || "z").localeCompare(b.due || "z"));
-  main.innerHTML = `<small>NEW JERSEY / ${status}</small><h1>My <mark>plan</mark></h1>
+  main.innerHTML = `<small>${regions[profile.home] || "UNITED STATES"} / ${status}</small><h1>My <mark>plan</mark></h1>
  ${overview(tasks, stage)}<label>My stage<select id="myStage">${options(stages, stage)}</select></label>
  <div class=line><h2>My schools</h2><a href="#compare">Edit comparison →</a></div>
  ${
@@ -420,7 +654,7 @@ function finder(funding = false) {
         Number(selected().includes(a.school)),
     );
   main.innerHTML = `<div class=line><div><small>STUDENT DIRECTORY / 01</small><h1>${funding ? "Scholarships & <mark>prizes</mark>" : "Find an <mark>opportunity</mark>"}</h1></div><a href="#plan">My plan →</a></div>
-<p>${funding ? "School awards for your shortlist appear first. Check eligibility, timing and renewal terms before budgeting." : "Explore programs by school stage and interest."} The filters describe the audience. Confirm your eligibility with the organizer and check work or payment questions with qualified counsel.</p>
+<p>${funding ? "School awards for your shortlist appear first. This starter list includes national opportunities and NJ campus awards. Check eligibility, timing and renewal terms before budgeting." : "Explore programs by school stage and interest."} The filters describe the audience. Confirm your eligibility with the organizer and check work or payment questions with qualified counsel.</p>
 <div class="filters">${[
     ["level", "School stage", "High school", "College"],
     ["field", "Interest", ...new Set(directory.map((o) => o.field))],
@@ -554,13 +788,13 @@ function render() {
     case "method":
       page(
         "How we check facts",
-        '<p>Confirmed means a source expressly supports the narrow statement. Depends means conditions need checking. Not found means we lack a specific answer, not that you are ineligible. Needs recheck means our review date passed.</p><p>School guidance applies only to that school. State grant information covers NJ TAG only. Federal work guidance concerns dependent children. No individual eligibility decisions or legal review.</p><h2>Change log</h2><p>December 30, 2026 · Expanded to eight NJ schools and six opportunities, six funding leads, separate work sources and a local question log.</p><a href="#report">Prepare a correction →</a>',
+        '<p>Confirmed means a source expressly supports the narrow statement. Depends means conditions need checking. Not found means we lack a specific answer, not that you are ineligible. Needs recheck means our review date passed.</p><p>School guidance applies only to that school. Campus directory from <a href="https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip">NCES IPEDS 2024 (ZIP)</a>. Listing an institution does not verify its current policies or links. Selected policies cover the original NJ campuses plus Princeton, MIT, Harvard, Yale, UC Berkeley and Michigan–Ann Arbor. Other schools receive planning questions and directory links. State grant information covers NJ TAG only. Federal work guidance concerns dependent children. No individual eligibility decisions or legal review.</p><h2>Change log</h2><p>December 30, 2026 · Added national campus search alongside eight NJ schools and six opportunities, six funding leads, separate work sources and a local question log.</p><a href="#report">Prepare a correction →</a>',
       );
       break;
     case "privacy":
       page(
         "Your data",
-        "<p>This prototype saves your saved programs, cost estimates, selections, follow-up dates and notes in this browser without encryption. Anyone using this browser profile may see them. Use Clear my data before leaving a shared computer. Printed copies and clipboard contents remain separate.</p><p>No accounts, analytics or document uploads. Birth month stays on the timeline screen. External links have their own privacy policies.</p>",
+        "<p>This prototype saves your home state, custom school names, saved programs, cost estimates, selections, follow-up dates and notes in this browser without encryption. Anyone using this browser profile may see them. Use Clear my data before leaving a shared computer. Printed copies and clipboard contents remain separate.</p><p>No accounts, analytics or document uploads. Birth month stays on the timeline screen. External links have their own privacy policies.</p>",
       );
       break;
     case "report":
@@ -584,6 +818,12 @@ $("#clear").onclick = () => {
     localStorage.removeItem(key);
   } catch {
     blocked = true;
+  }
+  for (const k of Object.keys(profile.custom || {})) {
+    delete directory[k];
+    delete schools[k];
+    delete shortNames[k];
+    delete searchIndex[k];
   }
   profile = {};
   $("#notice").textContent = blocked

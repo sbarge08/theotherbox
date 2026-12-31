@@ -273,6 +273,120 @@
     "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
   },
   {
+    "id": "campus-186131",
+    "claim": "Princeton classifies first-year applicants attending US secondary schools as domestic regardless of citizenship. It evaluates applications and financial need on the same basis across categories.",
+    "plainText": "Princeton classifies first-year applicants attending US secondary schools as domestic regardless of citizenship. It evaluates applications and financial need on the same basis across categories.",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "state": "NJ",
+    "schoolId": 186131,
+    "topic": "apply",
+    "result": "depends",
+    "sourceUrl": "https://admission.princeton.edu/faqs",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which application category should I use? Does my U.S. schooling affect English testing, transcript requirements or proof of funds? How should I handle a required SSN field if I have none?"
+  },
+  {
+    "id": "campus-166683",
+    "claim": "MIT generally classifies first-year applicants without US citizenship or permanent residency as international even after US schooling. MIT says the category does not change how or when to apply or the aid offered.",
+    "plainText": "MIT generally classifies first-year applicants without US citizenship or permanent residency as international even after US schooling. MIT says the category does not change how or when to apply or the aid offered.",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "state": "MA",
+    "schoolId": 166683,
+    "topic": "apply",
+    "result": "depends",
+    "sourceUrl": "https://mitadmissions.org/apply/firstyear/international/",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which application category should I use? Does my U.S. schooling affect English testing, transcript requirements or proof of funds? How should I handle a required SSN field if I have none?"
+  },
+  {
+    "id": "campus-166027",
+    "claim": "Harvard College uses a single applicant pool regardless of citizenship or secondary school. Its financial aid policies apply equally across nationalities.",
+    "plainText": "Harvard College uses a single applicant pool regardless of citizenship or secondary school. Its financial aid policies apply equally across nationalities.",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "state": "MA",
+    "schoolId": 166027,
+    "topic": "apply",
+    "result": "depends",
+    "sourceUrl": "https://college.harvard.edu/admissions/apply/international-applicants",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which application category should I use? Does my U.S. schooling affect English testing, transcript requirements or proof of funds? How should I handle a required SSN field if I have none?"
+  },
+  {
+    "id": "campus-130794",
+    "claim": "Yale uses the same undergraduate admissions review across citizenship categories. International students can qualify for the same need-based institutional aid.",
+    "plainText": "Yale uses the same undergraduate admissions review across citizenship categories. International students can qualify for the same need-based institutional aid.",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "state": "CT",
+    "schoolId": 130794,
+    "topic": "apply",
+    "result": "depends",
+    "sourceUrl": "https://admissions.yale.edu/international",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "Which application category should I use? Does my U.S. schooling affect English testing, transcript requirements or proof of funds? How should I handle a required SSN field if I have none?"
+  },
+  {
+    "id": "campus-110635",
+    "claim": "Berkeley lists L-2 and H-4 children of H-1 principals as potentially qualifying. The usual route requires 366 continuous days in qualifying status before the term and other residency tests. Dependent undergraduates under 24 should check parent requirements too.",
+    "plainText": "Berkeley lists L-2 and H-4 children of H-1 principals as potentially qualifying. The usual route requires 366 continuous days in qualifying status before the term and other residency tests. Dependent undergraduates under 24 should check parent requirements too.",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "state": "CA",
+    "schoolId": 110635,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://www.registrar.berkeley.edu/residency/immigration/",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
+    "id": "campus-170976",
+    "claim": "Michigan excludes temporary H and L statuses from its residency route. A separate attendance route considers Michigan middle or junior high and high school history. Check all timing and graduation conditions under Part II.",
+    "plainText": "Michigan excludes temporary H and L statuses from its residency route. A separate attendance route considers Michigan middle or junior high and high school history. Check all timing and graduation conditions under Part II.",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "state": "MI",
+    "schoolId": 170976,
+    "topic": "tuition",
+    "result": "depends",
+    "sourceUrl": "https://ro.umich.edu/tuition-residency/residency",
+    "sourceType": "School",
+    "checkedOn": "2026-12-30",
+    "recheckBy": "2027-03-30",
+    "reviewer": null,
+    "draftQuestion": "What residency rules apply to my family for my entry term? Which records and deadlines apply? Could a change to F-1 affect later semesters? Is there an appeal or exemption?"
+  },
+  {
     "id": "r12",
     "claim": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",
     "plainText": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",
