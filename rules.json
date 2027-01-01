@@ -2569,6 +2569,1710 @@
     "state": "NY"
   },
   {
+    "id": "jan-100751A",
+    "schoolId": 100751,
+    "state": "AL",
+    "topic": "apply",
+    "plainText": "Alabama’s international freshman instructions require an official high school transcript and English proficiency for academic admission.",
+    "draftQuestion": "Can a US transcript satisfy English proficiency, and which checklist applies if no I-20 is needed?",
+    "sourceUrl": "https://admissions.ua.edu/international/freshman/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-100751T",
+    "schoolId": 100751,
+    "state": "AL",
+    "topic": "tuition",
+    "plainText": "For fall 2026 and spring 2027, Alabama lists $5,959 resident and $17,962 nonresident per semester at 12–16 credits, excluding Gadsden and distance programs. Confirm your rate separately.",
+    "draftQuestion": "Which parental domicile records determine the rate for a dependent at the Tuscaloosa campus?",
+    "sourceUrl": "https://studentaccounts.ua.edu/tuition-rates/",
+    "sourceType": "Published budget",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-129020A",
+    "schoolIds": [
+      129020,
+      436818,
+      436827,
+      436836,
+      463056
+    ],
+    "state": "CT",
+    "topic": "apply",
+    "plainText": "UConn’s international first-year page identifies noncitizen applicants without permanent residence and directs students with at least 12 transferable credits from prior college enrollment to its transfer route.",
+    "draftQuestion": "Does US dual enrollment count toward the 12-credit threshold? Which application should a dependent graduating in Connecticut use?",
+    "sourceUrl": "https://admissions.uconn.edu/apply/international/first-year/",
+    "sourceType": "UConn",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-129020F",
+    "schoolIds": [
+      129020,
+      436818,
+      436827,
+      436836,
+      463056
+    ],
+    "state": "CT",
+    "topic": "college",
+    "plainText": "UConn lists the renewable Global Excellence Award for international applicants across all campuses. Ask whether a dependent receiving in-state tuition can qualify.",
+    "draftQuestion": "Can dependents with Connecticut tuition residency receive Global Excellence at this campus? What happens if they change campuses?",
+    "sourceUrl": "https://admissions.uconn.edu/cost-aid/scholarship/",
+    "sourceType": "UConn",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-130989T",
+    "schoolId": 130989,
+    "state": "DE",
+    "topic": "tuition",
+    "plainText": "Goldey-Beacom lists undergraduate tuition at $613 per credit for 2026–27. Additional fees and any status-specific costs need confirmation.",
+    "draftQuestion": "Are any international fees charged to non-F-1 students in addition to per-credit tuition?",
+    "sourceUrl": "https://www.gbc.edu/admissions-aid/tuition-fees/",
+    "sourceType": "Published budget",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-130989F",
+    "schoolId": 130989,
+    "state": "DE",
+    "topic": "college",
+    "plainText": "Goldey-Beacom says international undergraduates may qualify for merit scholarships when accepted. Check the eligibility rules for non-F-1 applicants.",
+    "draftQuestion": "Are H-4 and L-2 applicants considered at admission without completing FAFSA?",
+    "sourceUrl": "https://www.gbc.edu/admissions-aid/financial-aid/frequently-asked-questions/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-133702A",
+    "schoolId": 133702,
+    "state": "FL",
+    "topic": "apply",
+    "plainText": "FSCJ’s international services page directs students to an F-1 application. It does not establish that dependents keeping their status should use that form.",
+    "draftQuestion": "Should a dependent remaining in status use the regular application instead of the F-1 application?",
+    "sourceUrl": "https://www.fscj.edu/admissions/international-student-services",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-133702F",
+    "schoolId": 133702,
+    "state": "FL",
+    "topic": "college",
+    "plainText": "FSCJ directs entering students to a single scholarship application that matches applicants to available scholarships. Individual requirements still apply.",
+    "draftQuestion": "Which awards in the matching portal allow dependents without federal aid eligibility?",
+    "sourceUrl": "https://www.fscj.edu/admissions/first-time-in-college",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-135726A",
+    "schoolId": 135726,
+    "state": "FL",
+    "topic": "apply",
+    "plainText": "Miami treats students without US citizenship or permanent residence as international for both admission and financial aid. Confirm US school document requirements.",
+    "draftQuestion": "Which items in the international checklist can a US high school graduate skip if they do not need an I-20?",
+    "sourceUrl": "https://www.admissions.miami.edu/undergraduate/about/FAQs/international-applicants/index.html",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-135726T",
+    "schoolId": 135726,
+    "state": "FL",
+    "topic": "tuition",
+    "plainText": "Miami’s 2026–27 undergraduate estimate lists tuition of $66,312 across its three housing arrangements. Fees and program costs can differ.",
+    "draftQuestion": "Which insurance or international charges can be waived with US family coverage?",
+    "sourceUrl": "https://www.finaid.miami.edu/cost/index.html",
+    "sourceType": "Published budget",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-139940F",
+    "schoolId": 139940,
+    "state": "GA",
+    "topic": "college",
+    "plainText": "Georgia State describes a possible full or partial nonresident tuition waiver through the merit-based Campus Atlanta Scholarship for incoming international students.",
+    "draftQuestion": "Does Campus Atlanta cover students remaining on dependent visas, and can it be renewed after reclassification?",
+    "sourceUrl": "https://admissions.gsu.edu/bachelors-degree/knowledgebase/tuition-financial-aid/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-145600A",
+    "schoolId": 145600,
+    "state": "IL",
+    "topic": "apply",
+    "plainText": "UIC lists a $100 evaluation fee for credentials from institutions outside the US. The location of prior schooling matters for this charge.",
+    "draftQuestion": "Would a dependent with only US school records owe the international credential fee?",
+    "sourceUrl": "https://admissions.uic.edu/undergraduate/application-process/submitting-credentials",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-145600F",
+    "schoolId": 145600,
+    "state": "IL",
+    "topic": "college",
+    "plainText": "UIC lists possible fall 2027 awards for high-achieving international nonresidents entering as first-year or transfer students.",
+    "draftQuestion": "Can a dependent receive a nonresident scholarship if the registrar later approves Illinois residency?",
+    "sourceUrl": "https://admissions.uic.edu/non-resident-awards",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-145637A",
+    "schoolId": 145637,
+    "state": "IL",
+    "topic": "apply",
+    "plainText": "Illinois requires all students to demonstrate English proficiency. Its first-year test rule considers where students completed grades 10–12.",
+    "draftQuestion": "How do you evaluate someone who moved to the US midway through grade 10?",
+    "sourceUrl": "https://www.admissions.illinois.edu/international-requirements",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-145637F",
+    "schoolId": 145637,
+    "state": "IL",
+    "topic": "college",
+    "plainText": "Illinois describes automatic consideration for its listed merit scholarships with the admissions application. Each award can have additional restrictions.",
+    "draftQuestion": "Which automatic awards accept dependents without permanent residence, and is a separate aid form required?",
+    "sourceUrl": "https://www.admissions.illinois.edu/scholarships/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-147767A",
+    "schoolId": 147767,
+    "state": "IL",
+    "topic": "apply",
+    "plainText": "Northwestern requires English proof when the applicant’s primary language is not English or secondary instruction was not in English.",
+    "draftQuestion": "Does an English-medium US high school satisfy this if a different language was spoken at home?",
+    "sourceUrl": "https://admissions.northwestern.edu/faqs/international-applicants/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-147767T",
+    "schoolId": 147767,
+    "state": "IL",
+    "topic": "tuition",
+    "plainText": "Northwestern announced $71,802 in undergraduate tuition for 2026–27. Housing, food and fees are separate.",
+    "draftQuestion": "Does dependent status affect fees or eligibility to waive university insurance?",
+    "sourceUrl": "https://news.northwestern.edu/stories/2026/05/northwestern-sets-tuition-and-fees-for-2026-2027-academic-year",
+    "sourceType": "Published budget",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-148654A",
+    "schoolId": 148654,
+    "state": "IL",
+    "topic": "apply",
+    "plainText": "Illinois Springfield bases one route to an English proficiency waiver on citizenship in a listed country. Confirm any separate US schooling waiver.",
+    "draftQuestion": "What waiver is available for a US high school graduate whose citizenship is outside the listed countries?",
+    "sourceUrl": "https://www.uis.edu/international-applicants/english-proficiency-requirements",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-148654F",
+    "schoolId": 148654,
+    "state": "IL",
+    "topic": "college",
+    "plainText": "Illinois Springfield automatically reviews international, first-year and transfer applicants for merit scholarship requirements.",
+    "draftQuestion": "Can a dependent with a resident tuition classification keep the international merit award?",
+    "sourceUrl": "https://uis.edu/admission-aid/apply/first-year-applicants",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-149222A",
+    "schoolId": 149222,
+    "state": "IL",
+    "topic": "apply",
+    "plainText": "SIU Carbondale’s international admissions page includes noncitizens without permanent residence who are in the US on temporary visas. Its tuition classification is separate.",
+    "draftQuestion": "Does a domestic H-4 tuition classification change the international admissions checklist? How is L-2 treated?",
+    "sourceUrl": "https://siu.edu/international/admissions/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-149222F",
+    "schoolId": 149222,
+    "state": "IL",
+    "topic": "college",
+    "plainText": "SIU automatically reviews incoming freshmen for academic merit awards based on credentials at admission. Confirm award-specific status requirements.",
+    "draftQuestion": "Does scholarship review follow the admissions category or the tuition classification?",
+    "sourceUrl": "https://fao.siu.edu/scholarships/type/freshmen-students.php",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-163286A",
+    "schoolId": 163286,
+    "state": "MD",
+    "topic": "apply",
+    "plainText": "Maryland’s undergraduate office includes first-year and transfer applicants who lack US citizenship and permanent residence in its international process.",
+    "draftQuestion": "Which documents are required for Maryland high school graduates who will remain dependents?",
+    "sourceUrl": "https://admissions.umd.edu/apply/international-applicants",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-163286F",
+    "schoolId": 163286,
+    "state": "MD",
+    "topic": "college",
+    "plainText": "Maryland automatically reviews complete first-year applications submitted by its November 1 early action deadline for merit awards. Confirm the date for your cycle and award restrictions.",
+    "draftQuestion": "Which early action awards are open to dependents who cannot file for federal aid?",
+    "sourceUrl": "https://admissions.umd.edu/tuition/freshman-merit-scholarships",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-164988A",
+    "schoolId": 164988,
+    "state": "MA",
+    "topic": "apply",
+    "plainText": "Boston University’s international applicant definition covers students without US citizenship or permanent residence. Confirm whether financial certification applies when no student visa is needed.",
+    "draftQuestion": "Can a dependent skip the sponsorship documents if staying on the family’s status?",
+    "sourceUrl": "https://www.bu.edu/admissions/apply/international/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-164988T",
+    "schoolId": 164988,
+    "state": "MA",
+    "topic": "tuition",
+    "plainText": "BU lists $73,024 tuition for commuters and residents in its undergraduate budget. It directs first-year College of General Studies students to a separate budget. Verify your entry year.",
+    "draftQuestion": "Which budget applies to my program, and are insurance charges different for dependents?",
+    "sourceUrl": "https://www.bu.edu/finaid/undergraduate-students/undergraduate/",
+    "sourceType": "Published budget",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-170976A",
+    "schoolId": 170976,
+    "state": "MI",
+    "topic": "apply",
+    "plainText": "Michigan’s English exam exception considers both qualifying SAT or ACT scores and recent academic study in listed countries. Confirm all criteria before skipping a test.",
+    "draftQuestion": "Can four years at a US high school qualify for an exam exemption without SAT or ACT scores?",
+    "sourceUrl": "https://admissions.umich.edu/apply/international-applicants/exams-visas",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-170976F",
+    "schoolId": 170976,
+    "state": "MI",
+    "topic": "college",
+    "plainText": "Michigan’s College of Literature, Science, and the Arts identifies a limited group of merit scholarships that do not require a financial aid application. Confirm which accept dependent applicants.",
+    "draftQuestion": "Which renewable merit awards require neither FAFSA nor the CSS Profile for dependents?",
+    "sourceUrl": "https://lsa.umich.edu/scholarships/prospective-students/four-year-renewable.html",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-196097T",
+    "schoolId": 196097,
+    "state": "NY",
+    "topic": "tuition",
+    "plainText": "Stony Brook’s 2026–27 full-time undergraduate estimate lists $7,070 in New York resident tuition and $31,050 out of state, excluding fees.",
+    "draftQuestion": "How does Stony Brook evaluate a dependent’s New York high school history and parental domicile?",
+    "sourceUrl": "https://www.stonybrook.edu/undergraduate-admissions/cost-and-aid/tuition-and-costs.html",
+    "sourceType": "Published budget",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-196097F",
+    "schoolId": 196097,
+    "state": "NY",
+    "topic": "college",
+    "plainText": "Stony Brook’s international aid page directs students to scholarships and says international students do not qualify for federal or state aid. Confirm your separate campus funding options.",
+    "draftQuestion": "Which campus scholarships accept dependents who qualify for the New York tuition rate?",
+    "sourceUrl": "https://www.stonybrook.edu/commcms/finaid/students/International.php",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-139940T",
+    "schoolId": 139940,
+    "state": "GA",
+    "topic": "tuition",
+    "plainText": "Georgia State’s residency FAQ describes a “Green Card Needed” portal flag for permanent residence documentation. A dependent without a green card should ask for a record review if this appears.",
+    "draftQuestion": "How should a dependent correct this flag, and what proof of parental domicile is accepted for tuition?",
+    "sourceUrl": "https://admissions.gsu.edu/bachelors-degree/knowledgebase/residency/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199111A",
+    "schoolId": 199111,
+    "state": "NC",
+    "topic": "apply",
+    "plainText": "UNC Asheville lists a four-year English proficiency waiver route based on residence in an English-speaking country or attendance at an English-speaking high school.",
+    "draftQuestion": "Can students combine years in different US schools and what evidence is required?",
+    "sourceUrl": "https://www.unca.edu/admission/international-students/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199111F",
+    "schoolId": 199111,
+    "state": "NC",
+    "topic": "college",
+    "plainText": "Asheville considers academic standing, leadership and community involvement for merit funding. Its need-based process refers students to FAFSA.",
+    "draftQuestion": "Which leadership or academic awards can dependents receive without FAFSA?",
+    "sourceUrl": "https://www.unca.edu/admission/financial-aid/paying-for-college/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199120A",
+    "schoolId": 199120,
+    "state": "NC",
+    "topic": "apply",
+    "plainText": "UNC Chapel Hill classifies applicants without US citizenship or permanent residence as international. Its application checks for a four-year English waiver based on residence or schooling.",
+    "draftQuestion": "Can applicants correct a missing waiver after submitting four years of US school records?",
+    "sourceUrl": "https://admissions.unc.edu/apply/international-students/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199120F",
+    "schoolId": 199120,
+    "state": "NC",
+    "topic": "college",
+    "plainText": "Chapel Hill’s international page excludes applicants without US citizenship or permanent residence from need-based aid. Confirm merit opportunities separately.",
+    "draftQuestion": "Does a North Carolina residency decision affect this exclusion? Which merit awards remain open?",
+    "sourceUrl": "https://admissions.unc.edu/apply/international-students/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199139A",
+    "schoolId": 199139,
+    "state": "NC",
+    "topic": "apply",
+    "plainText": "Charlotte’s international first-year route covers current high school students and graduates who have not enrolled in college after graduation.",
+    "draftQuestion": "Does taking a summer college class after high school change the application category?",
+    "sourceUrl": "https://admissions.charlotte.edu/apply/international-students/first-year-admission/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199139F",
+    "schoolId": 199139,
+    "state": "NC",
+    "topic": "college",
+    "plainText": "Charlotte directs admitted students to use NinerNET to access NinerScholars.",
+    "draftQuestion": "Which awards can dependents apply for in NinerScholars without FAFSA?",
+    "sourceUrl": "https://admissions.charlotte.edu/resources/enroll/admitted-for-fall-summer/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199184A",
+    "schoolId": 199184,
+    "state": "NC",
+    "topic": "apply",
+    "plainText": "UNCSA describes the same application process with extra translation and credential evaluation steps for international records.",
+    "draftQuestion": "Can US graduates submit only domestic records if earlier coursework abroad appears on the US transcript?",
+    "sourceUrl": "https://www.uncsa.edu/admissions/international/faq-for-international-students.aspx",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199184F",
+    "schoolId": 199184,
+    "state": "NC",
+    "topic": "college",
+    "plainText": "UNCSA lists limited merit funding for international students.",
+    "draftQuestion": "Which conservatories consider dependent applicants at audition, and is a separate form needed?",
+    "sourceUrl": "https://www.uncsa.edu/news/pr-20260615-kenan-scholarship-recipients.aspx",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199193A",
+    "schoolId": 199193,
+    "state": "NC",
+    "topic": "apply",
+    "plainText": "NC State’s international first-year checklist includes English proficiency requirements. Check the exceptions before ordering scores.",
+    "draftQuestion": "Does a North Carolina diploma satisfy English proficiency for a dependent who transferred during high school?",
+    "sourceUrl": "https://admissions.ncsu.edu/apply/international/first-year/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199193F",
+    "schoolId": 199193,
+    "state": "NC",
+    "topic": "college",
+    "plainText": "NC State describes limited international merit funding and directs admitted students to PACK ASSIST.",
+    "draftQuestion": "Which PACK ASSIST awards allow dependents paying resident tuition?",
+    "sourceUrl": "https://admissions.ncsu.edu/apply/international/first-year/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199218A",
+    "schoolId": 199218,
+    "state": "NC",
+    "topic": "apply",
+    "plainText": "UNC Wilmington offers a possible English test waiver based on English as the primary language of instruction.",
+    "draftQuestion": "Is a US transcript enough or must a counselor certify the language of instruction?",
+    "sourceUrl": "https://uncw.edu/seahawk-life/support-success/international/students-scholars/prospective-students/international",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199218F",
+    "schoolId": 199218,
+    "state": "NC",
+    "topic": "college",
+    "plainText": "UNC Wilmington’s international office lists scholarships and financial support resources for international students.",
+    "draftQuestion": "Can dependents who do not receive an I-20 use the international office’s funding programs?",
+    "sourceUrl": "https://uncw.edu/seahawk-life/support-success/international/students-scholars/resources/financial-resources",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199281A",
+    "schoolId": 199281,
+    "state": "NC",
+    "topic": "apply",
+    "plainText": "UNC Pembroke requires English translations for secondary records in other languages.",
+    "draftQuestion": "Which translations must be certified if a US school already awarded transfer credits?",
+    "sourceUrl": "https://uncp.edu/admissions/how-to-apply/international-students.html",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-199281F",
+    "schoolId": 199281,
+    "state": "NC",
+    "topic": "college",
+    "plainText": "Pembroke’s international page lists October 1 early action for merit consideration. Verify the date for your entry year.",
+    "draftQuestion": "Do dependents need a complete application or an admission decision by October 1?",
+    "sourceUrl": "https://uncp.edu/admissions/how-to-apply/international-students.html",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-221999A",
+    "schoolId": 221999,
+    "state": "TN",
+    "topic": "apply",
+    "plainText": "Vanderbilt exempts applicants whose first language or language of instruction is English from English proficiency scores.",
+    "draftQuestion": "How many years of US schooling establish English as the language of instruction?",
+    "sourceUrl": "https://admissions.vanderbilt.edu/apply/first-year-process",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-221999T",
+    "schoolId": 221999,
+    "state": "TN",
+    "topic": "tuition",
+    "plainText": "Vanderbilt lists $69,822 in 2026–27 undergraduate tuition for a standard load of 12–18 hours each semester. Fees are separate.",
+    "draftQuestion": "Which charges beyond tuition apply to dependents with existing family health insurance?",
+    "sourceUrl": "https://www.vanderbilt.edu/stuaccts/fees/tuition_fees_2026-27_ugrd/",
+    "sourceType": "Published budget",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-230764A",
+    "schoolId": 230764,
+    "state": "UT",
+    "topic": "apply",
+    "plainText": "Utah lists English proficiency exceptions for native English speakers with citizenship in specified countries.",
+    "draftQuestion": "What alternative waiver is available for a Utah graduate with citizenship outside the list?",
+    "sourceUrl": "https://admissions.utah.edu/apply/international/english-proficiency/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-230764F",
+    "schoolId": 230764,
+    "state": "UT",
+    "topic": "college",
+    "plainText": "Starting fall 2027, Utah directs first-year applicants to Admissions for decisions on scholarships based entirely on merit.",
+    "draftQuestion": "Which fall 2027 merit awards allow dependents and how does tuition residency affect consideration?",
+    "sourceUrl": "https://www.scholarships.utah.edu/types-of-aid/scholarships/freshman/index.php",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-234076A",
+    "schoolId": 234076,
+    "state": "VA",
+    "topic": "apply",
+    "plainText": "UVA strongly encourages an English assessment for applicants whose first language is not English, even if they attended school in English.",
+    "draftQuestion": "How should US graduates document proficiency if they do not submit a test?",
+    "sourceUrl": "https://admission.virginia.edu/i-am/international",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-234076F",
+    "schoolId": 234076,
+    "state": "VA",
+    "topic": "college",
+    "plainText": "UVA says it lacks scholarships and loans for international foreign nationals and separately addresses United World College students.",
+    "draftQuestion": "Does this restriction apply to Virginia-domiciled dependents, and are there exceptions outside the United World College route?",
+    "sourceUrl": "https://admission.virginia.edu/i-am/international",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-234827A",
+    "schoolId": 234827,
+    "state": "WA",
+    "topic": "apply",
+    "plainText": "Central Washington waives English proficiency requirements after completion of PEAP Level 6 or higher.",
+    "draftQuestion": "What equivalent waiver applies to Washington high school graduates without PEAP?",
+    "sourceUrl": "https://www.cwu.edu/admissions-aid/apply/international",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-234827F",
+    "schoolId": 234827,
+    "state": "WA",
+    "topic": "college",
+    "plainText": "Central Washington lists automatic international merit consideration.",
+    "draftQuestion": "Can dependents qualify for automatic international merit review without requesting sponsorship?",
+    "sourceUrl": "https://www.cwu.edu/admissions-aid/apply/international",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-235097A",
+    "schoolId": 235097,
+    "state": "WA",
+    "topic": "apply",
+    "plainText": "Eastern Washington describes course-by-course evaluation of foreign academic credentials.",
+    "draftQuestion": "Is an evaluation needed for foreign coursework already converted to US high school credits?",
+    "sourceUrl": "https://www.ewu.edu/apply/international/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-235097F",
+    "schoolId": 235097,
+    "state": "WA",
+    "topic": "college",
+    "plainText": "Eastern Washington lists February 1 for completing both admission and general scholarship applications for international scholarship consideration. Verify your cycle.",
+    "draftQuestion": "Can dependents apply through the general form before receiving an admission decision?",
+    "sourceUrl": "https://www.ewu.edu/global/faq/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-236939A",
+    "schoolId": 236939,
+    "state": "WA",
+    "topic": "apply",
+    "plainText": "WSU’s international first-year requirements call for at least 12 years of school ending in an appropriate secondary credential or external exam.",
+    "draftQuestion": "Which checklist applies to a US diploma holder remaining on dependent status?",
+    "sourceUrl": "https://ip.wsu.edu/future-students/requirements/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-236939F",
+    "schoolId": 236939,
+    "state": "WA",
+    "topic": "college",
+    "plainText": "WSU lists international transfer awards for students pursuing a first bachelor’s degree with at least 27 transferable semester hours. Other criteria apply.",
+    "draftQuestion": "Do dual-enrollment credits count toward this threshold for dependents, or should they seek first-year awards?",
+    "sourceUrl": "https://ip.wsu.edu/future-students/tuition-fees/scholarships-funding/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-236948A",
+    "schoolId": 236948,
+    "state": "WA",
+    "topic": "apply",
+    "plainText": "UW Seattle lists a test exemption for students who completed both primary and secondary school in the US or other specified locations.",
+    "draftQuestion": "What evidence is accepted if only secondary school was completed in the US?",
+    "sourceUrl": "https://admit.washington.edu/apply/first-year/how-to-apply/english-proficiency/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-236948F",
+    "schoolId": 236948,
+    "state": "WA",
+    "topic": "college",
+    "plainText": "UW describes limited international aid. The visa examples in its financial aid guidance do not settle dependent-child eligibility for institutional awards.",
+    "draftQuestion": "Which Seattle scholarships accept H-4 and L-2 students without a federal aid application?",
+    "sourceUrl": "https://www.washington.edu/financialaid/eligibility/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-237011A",
+    "schoolId": 237011,
+    "state": "WA",
+    "topic": "apply",
+    "plainText": "Western Washington’s international application guidance addresses students who need a visa to study. Confirm the route if remaining a dependent.",
+    "draftQuestion": "Should a US high school graduate staying on a dependent visa use the international application?",
+    "sourceUrl": "https://admissions.wwu.edu/international/apply",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-237011F",
+    "schoolId": 237011,
+    "state": "WA",
+    "topic": "college",
+    "plainText": "Western Washington lists international merit opportunities for new and continuing students.",
+    "draftQuestion": "Can dependents apply again as continuing students if they receive no entrance award?",
+    "sourceUrl": "https://admissions.wwu.edu/international/tuition-scholarships",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240189A",
+    "schoolId": 240189,
+    "state": "WI",
+    "topic": "apply",
+    "plainText": "UW–Whitewater accepts a clear scan of the applicant’s IELTS Test Report Form.",
+    "draftQuestion": "Can a Wisconsin high school transcript replace IELTS for dependents?",
+    "sourceUrl": "https://www.uww.edu/global-education/international-students/international-admissions",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240189F",
+    "schoolId": 240189,
+    "state": "WI",
+    "topic": "college",
+    "plainText": "Whitewater lists freshman international scholarship GPA tiers starting at 2.5 and excludes fully sponsored students. Check all criteria before counting on an award.",
+    "draftQuestion": "Does family support count as sponsorship, and do dependents need F-1 status for these awards?",
+    "sourceUrl": "https://www.uww.edu/global-education/international-students/international-admissions",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240268A",
+    "schoolId": 240268,
+    "state": "WI",
+    "topic": "apply",
+    "plainText": "UW–Eau Claire requires three social science units including a unit of world or American history.",
+    "draftQuestion": "How is earlier coursework abroad evaluated for the history requirement?",
+    "sourceUrl": "https://www.uwec.edu/apply/first-year-student/first-year-admission-requirements",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240268F",
+    "schoolId": 240268,
+    "state": "WI",
+    "topic": "college",
+    "plainText": "Eau Claire ties out-of-state awards to tuition rates. A change to Wisconsin or Minnesota resident rates or Return to Wisconsin can reduce or remove the award.",
+    "draftQuestion": "Can you recalculate the award before a dependent accepts a change in tuition classification?",
+    "sourceUrl": "https://www.uwec.edu/tuition-aid/scholarships/incoming-student-scholarships",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240277A",
+    "schoolId": 240277,
+    "state": "WI",
+    "topic": "apply",
+    "plainText": "UW–Green Bay lists a possible English waiver for US college transfers with at least 15 transferable credits and a cumulative GPA of 2.5 or higher.",
+    "draftQuestion": "Can a first-year dependent use US dual-enrollment credits for this waiver?",
+    "sourceUrl": "https://www.uwgb.edu/apply/international/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240277F",
+    "schoolId": 240277,
+    "state": "WI",
+    "topic": "college",
+    "plainText": "Green Bay describes the Phoenix Scholar Award as a tuition discount for high-achieving students outside Wisconsin, based on grades or scores.",
+    "draftQuestion": "Does the discount depend on home address or tuition classification if the family lives in Wisconsin?",
+    "sourceUrl": "https://www.uwgb.edu/apply/cost/phoenix-scholar-award/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240329A",
+    "schoolId": 240329,
+    "state": "WI",
+    "topic": "apply",
+    "plainText": "UW–La Crosse asks for certified English translations of academic records issued in other languages.",
+    "draftQuestion": "Who can certify records from an earlier school abroad if the student graduates in Wisconsin?",
+    "sourceUrl": "https://www.uwlax.edu/admissions/apply/international/undergraduate/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240329F",
+    "schoolId": 240329,
+    "state": "WI",
+    "topic": "college",
+    "plainText": "La Crosse automatically considers admitted international students for selective merit funding without a separate application.",
+    "draftQuestion": "Which admission classification triggers this review for dependents attending US high schools?",
+    "sourceUrl": "https://www.uwlax.edu/admissions/apply/international/admitted-next-steps/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240365A",
+    "schoolId": 240365,
+    "state": "WI",
+    "topic": "apply",
+    "plainText": "UW–Oshkosh lists English testing exemptions based on countries where English is both official and the primary language of instruction.",
+    "draftQuestion": "Can a US graduate qualify by schooling rather than citizenship?",
+    "sourceUrl": "https://www.uwosh.edu/admissions/international/apply/first-year/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240365F",
+    "schoolId": 240365,
+    "state": "WI",
+    "topic": "college",
+    "plainText": "Oshkosh opens scholarship applications after admission and identifies Titan Global Scholars for international students.",
+    "draftQuestion": "Are dependents eligible for Titan Global Scholars and the general scholarship portal at the same time?",
+    "sourceUrl": "https://www.uwosh.edu/admissions/international/frequently-asked-questions/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240374A",
+    "schoolId": 240374,
+    "state": "WI",
+    "topic": "apply",
+    "plainText": "UW–Parkside’s international instructions ask noncitizens to select their US residency status in the citizenship section.",
+    "draftQuestion": "Which option should dependents choose if H-4 or L-2 is missing from the menu?",
+    "sourceUrl": "https://www.uwp.edu/international/admissions-procedures/international-academic-admissions/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240374F",
+    "schoolId": 240374,
+    "state": "WI",
+    "topic": "college",
+    "plainText": "Parkside requires F-1 status for its renewable international undergraduate award covering part of nonresident tuition. A student remaining on H-4 or L-2 does not meet that condition.",
+    "draftQuestion": "Which other awards cover nonresident tuition while the student remains a dependent?",
+    "sourceUrl": "https://www.uwp.edu/live/offices/financialaid/international-student-scholarships/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240417A",
+    "schoolId": 240417,
+    "state": "WI",
+    "topic": "apply",
+    "plainText": "UW–Stout Admissions decides after application whether to waive English proficiency for applicants from English-speaking countries.",
+    "draftQuestion": "Can US schooling qualify a dependent for this waiver, and when will the decision appear?",
+    "sourceUrl": "https://www.uwstout.edu/admissions-aid/how-apply/how-apply-undergraduate-international-esl-students",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240417F",
+    "schoolId": 240417,
+    "state": "WI",
+    "topic": "college",
+    "plainText": "Stout lists automatic international scholarship consideration. Undergraduate renewal conditions include global involvement, 15 credits per semester and a 3.0 cumulative GPA.",
+    "draftQuestion": "Are dependent students eligible, and can a final semester under 15 credits qualify for renewal?",
+    "sourceUrl": "https://www.uwstout.edu/academics/office-international-education/international-student-scholarships",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240426A",
+    "schoolId": 240426,
+    "state": "WI",
+    "topic": "apply",
+    "plainText": "UW–Superior asks international applicants educated mainly outside the US for English proficiency evidence, subject to exemptions.",
+    "draftQuestion": "How do you measure where a student with a split school history was primarily educated?",
+    "sourceUrl": "https://uwsuper.edu/admissions/undergraduate-admissions/international-student/how-to-apply/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240426F",
+    "schoolId": 240426,
+    "state": "WI",
+    "topic": "college",
+    "plainText": "Superior reviews on-campus international undergraduates for its nonresident tuition waiver at admission using GPA. No separate application is required.",
+    "draftQuestion": "Can dependents receive this waiver without F-1 sponsorship and keep it if their tuition rate changes?",
+    "sourceUrl": "https://uwsuper.edu/admissions/undergraduate-admissions/international-student/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240444A",
+    "schoolId": 240444,
+    "state": "WI",
+    "topic": "apply",
+    "plainText": "UW–Madison requires English scores from first-year students educated in non-English-speaking countries unless all four secondary years were taught primarily in English.",
+    "draftQuestion": "How should students document English instruction across a foreign school and a US school?",
+    "sourceUrl": "https://admissions.wisc.edu/international/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240444F",
+    "schoolId": 240444,
+    "state": "WI",
+    "topic": "college",
+    "plainText": "Madison directs incoming students to activate their NetID and password for automatic scholarship consideration. Individual awards have their own criteria.",
+    "draftQuestion": "Which awards available to dependents require extra applications after NetID activation?",
+    "sourceUrl": "https://financialaid.wisc.edu/types-of-aid/scholarships/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240453A",
+    "schoolId": 240453,
+    "state": "WI",
+    "topic": "apply",
+    "plainText": "UW–Milwaukee lists a two-year validity limit for English proficiency scores.",
+    "draftQuestion": "Is validity measured at application or enrollment, and can recent US schooling replace expired scores?",
+    "sourceUrl": "https://uwm.edu/cie/international-admissions/bachelors-application/english-proficiency-requirement/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240453F",
+    "schoolId": 240453,
+    "state": "WI",
+    "topic": "college",
+    "plainText": "Milwaukee automatically considers international degree-seeking undergraduates for merit funding at admission.",
+    "draftQuestion": "Does a dependent without an I-20 receive automatic consideration, and is the award renewable?",
+    "sourceUrl": "https://uwm.edu/cie/international-admissions/cost-scholarships/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240462A",
+    "schoolId": 240462,
+    "state": "WI",
+    "topic": "apply",
+    "plainText": "UW–Platteville lists possible English waivers for students enrolled in UW–Madison’s ESL program or the Wisconsin English Language Institute.",
+    "draftQuestion": "Which US high school courses qualify a dependent for a waiver outside those programs?",
+    "sourceUrl": "https://www.uwplatt.edu/international-students",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240462F",
+    "schoolId": 240462,
+    "state": "WI",
+    "topic": "college",
+    "plainText": "Platteville lists an award for incoming and continuing international degree students that prioritizes students seeking teacher certification.",
+    "draftQuestion": "Are dependents outside teacher education eligible and must they reapply each year?",
+    "sourceUrl": "https://www.uwplatt.edu/department/international-student-scholar-services/scholarships-international-students",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240471A",
+    "schoolId": 240471,
+    "state": "WI",
+    "topic": "apply",
+    "plainText": "UW–River Falls lists a free first-year application through Common App or the Universities of Wisconsin, with no essay required.",
+    "draftQuestion": "Does the same fee and essay policy apply to dependents classified as international?",
+    "sourceUrl": "https://www.uwrf.edu/admissions/incoming-first-year",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240471F",
+    "schoolId": 240471,
+    "state": "WI",
+    "topic": "college",
+    "plainText": "Admitted first-year students can apply to Falcon Scholars. River Falls lists renewable support of $1,000 a year for four years with a 2.75 GPA requirement.",
+    "draftQuestion": "Can dependents become Falcon Scholars without FAFSA, and does a later visa change affect renewal?",
+    "sourceUrl": "https://www.uwrf.edu/academics/falcon-scholars",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240480A",
+    "schoolId": 240480,
+    "state": "WI",
+    "topic": "apply",
+    "plainText": "UW–Stevens Point lists ACT English and Reading scores of at least 22 each as an English proficiency option.",
+    "draftQuestion": "Can a US graduate use school records instead of both ACT section scores?",
+    "sourceUrl": "https://www.uwsp.edu/admissions-aid/how-to-apply/international/",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-240480F",
+    "schoolId": 240480,
+    "state": "WI",
+    "topic": "college",
+    "plainText": "A Stevens Point campus blog lists a December 1 scholarship portal priority deadline for admitted fall 2027 students. Confirm current availability with the office.",
+    "draftQuestion": "Can dependents admitted after the priority deadline still apply for campus awards?",
+    "sourceUrl": "https://blog.uwsp.edu/blog/2026/10/06/scholarships-at-uwsp-3/",
+    "sourceType": "Campus blog",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-377555A",
+    "schoolId": 377555,
+    "state": "WA",
+    "topic": "apply",
+    "plainText": "UW Bothell routes international applications to specialized reviewers. Prior schooling abroad can also affect who reviews an application.",
+    "draftQuestion": "Which application should a dependent with a Washington diploma and earlier foreign schooling submit?",
+    "sourceUrl": "https://www.uwb.edu/admissions/apply/international/first-year",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-377555F",
+    "schoolId": 377555,
+    "state": "WA",
+    "topic": "college",
+    "plainText": "Bothell encourages prospective students to apply for merit scholarships. Check individual funding restrictions.",
+    "draftQuestion": "Which awards accept dependents before admission and which require an active student account?",
+    "sourceUrl": "https://www.uwb.edu/financial-aid/scholarships/faq",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-377564A",
+    "schoolId": 377564,
+    "state": "WA",
+    "topic": "apply",
+    "plainText": "UW Tacoma requires final official school documents and any required English proof in the quarter before classes begin.",
+    "draftQuestion": "What deadline applies to autumn entrants whose final US transcript is delayed?",
+    "sourceUrl": "https://www.tacoma.uw.edu/admissions/international-undergraduate-admissions",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-377564F",
+    "schoolId": 377564,
+    "state": "WA",
+    "topic": "college",
+    "plainText": "Tacoma lists many scholarship openings between February and May. Some require admission first.",
+    "draftQuestion": "Which scholarships accept dependent applicants while their admission decision is pending?",
+    "sourceUrl": "https://www.tacoma.uw.edu/finaid/scholarships",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-L2-139940A",
+    "schoolId": 139940,
+    "state": "GA",
+    "topic": "apply",
+    "plainText": "Georgia State places applicants in the US on nonimmigrant visas in the international category. Its Atlanta campus requires SAT or ACT scores for first-year admission starting fall 2026.",
+    "draftQuestion": "Which sponsorship steps should an L-2 child skip if remaining on dependent status?",
+    "sourceUrl": "https://admissions.gsu.edu/bachelors-degree/apply/int-first-years/",
+    "sourceType": "School",
+    "statuses": [
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-L2-196097A",
+    "schoolId": 196097,
+    "state": "NY",
+    "topic": "apply",
+    "plainText": "Stony Brook exempts international applicants attending an English-medium school from English proficiency test scores. The exemption does not settle which application route to use.",
+    "draftQuestion": "Which checklist applies to an L-2 graduate of a New York school, and how is English-medium instruction documented?",
+    "sourceUrl": "https://www.stonybrook.edu/undergraduate-admissions/first-year/international.html",
+    "sourceType": "School",
+    "statuses": [
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-L2-149222T",
+    "schoolId": 149222,
+    "state": "IL",
+    "topic": "tuition",
+    "plainText": "SIU Carbondale specifically lists H-4 for domestic undergraduate tuition. L-2 is not named in that list. Obtain a written rate decision before budgeting.",
+    "draftQuestion": "Can an L-2 child receive domestic tuition through a separate route, and what is the deadline for review?",
+    "sourceUrl": "https://tuition.siuc.edu/domesticUG.html",
+    "sourceType": "Unresolved",
+    "statuses": [
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-L2-145600T",
+    "state": "IL",
+    "topic": "tuition",
+    "plainText": "The Illinois system FAQ names specific H-4 dependents and refers other visa questions to a separate table. L-2 eligibility remains unconfirmed here.",
+    "draftQuestion": "Could you confirm the current visa table entry for L-2 children of L-1 parents, including any parent residency and documentation conditions?",
+    "sourceUrl": "https://www.uaps.uillinois.edu/student_programs/residency_information/faq_about_in-state_and_out-of-state_residency",
+    "sourceType": "Unresolved",
+    "statuses": [
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null,
+    "schoolIds": [
+      145600,
+      145637,
+      148654
+    ]
+  },
+  {
     "id": "r12",
     "claim": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",
     "plainText": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",

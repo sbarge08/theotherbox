@@ -510,6 +510,8 @@ function officeAnswers(p, i) {
 }
 function evidenceLabel(r) {
   if (!r) return "No published answer on file";
+  if (r.sourceType === "Unresolved") return "Ask the registrar";
+  if (r.sourceType === "Campus blog") return "Campus blog";
   if (r.schoolIds || r.sourceType === "UC system") return "Shared policy";
   if (r.schoolId === null) return "State source";
   return r.sourceType === "Published budget"
@@ -519,10 +521,10 @@ function evidenceLabel(r) {
 function policyIndex() {
   page(
     "College <mark>sources</mark>",
-    `<p>Browse colleges with published guidance on admissions, tuition or institutional aid. A source may cover only one requirement. Office replies appear separately when shared with permission.</p>
+    `<p>Browse colleges with published guidance on admissions, tuition or institutional aid. A source may cover only one requirement. Status labels show who the guidance is for. Some sources do not name the visa or confirm eligibility. Office replies appear separately when shared with permission.</p>
  <label>Search by college or city<input id=sourceQuery type=search></label>
  <div class=locations><label>State<select id=sourceLoc>${stateOptions("", "All locations")}</select></label>
- <label>Show<select id=sourceFilter><option value="">Any topic</option><option value="all">All three topics</option><option value="apply">Admissions</option><option value="tuition">Tuition</option><option value="college">College aid</option></select></label></div>
+ <label>Dependent child<select id=sourceVisa><option value="">Both statuses</option><option>H-4</option><option>L-2</option></select></label><label>Show<select id=sourceFilter><option value="">Any topic</option><option value="all">All three topics</option><option value="apply">Admissions</option><option value="tuition">Tuition</option><option value="college">College aid</option></select></label></div>
  <p id=sourceTotal role=status></p><div id=sourceList></div>`,
   );
   const categories = ["apply", "tuition", "college"];
@@ -541,10 +543,14 @@ function policyIndex() {
     const term = norm($("#sourceQuery").value),
       loc = $("#sourceLoc").value,
       f = $("#sourceFilter").value;
+    const visa = $("#sourceVisa").value;
+    const selectedRules = (id) =>
+      groups.get(id).filter((r) => !visa || r.statuses.includes(visa));
     const matches = list.filter((id) => {
       const [name, city, state, , alias] = directory[id],
-        items = groups.get(id);
+        items = selectedRules(id);
       return (
+        items.length &&
         (!loc || loc === state) &&
         norm([name, city, alias].join(" ")).includes(term) &&
         (!f ||
@@ -561,7 +567,7 @@ function policyIndex() {
     $("#sourceList").innerHTML =
       matches
         .map((id) => {
-          const entries = groups.get(id);
+          const entries = selectedRules(id);
           return `<details class=custom><summary>${schools[id]} · ${directory[id][2]}</summary>${categories
             .map((t) => {
               const rs = entries.filter((r) => r.topic === t);
@@ -571,7 +577,7 @@ function policyIndex() {
                   ? rs
                       .map(
                         (r) =>
-                          `<p><b>${r.statuses.join(" / ")} · ${evidenceLabel(r)}</b><br>${today > r.recheckBy ? "Review overdue. Check the current source." : safe(r.plainText)}<br>${link(r.sourceUrl, "Read source")} · Checked ${r.checkedOn}</p>`,
+                          `<p><b>${r.statuses.join(" / ")} · ${evidenceLabel(r)}</b><br>${today > r.recheckBy ? "Review overdue. Check the current source." : safe(r.plainText)}<br>${link(r.sourceUrl, "Read source")} · Checked ${r.checkedOn}</p>${r.draftQuestion ? "<p><b>Ask the office</b><br>" + safe(r.draftQuestion) + "</p>" : ""}`,
                       )
                       .join("")
                   : "<p>No campus source on file yet.</p>")
@@ -579,12 +585,13 @@ function policyIndex() {
             })
             .join(
               "",
-            )}<a href="#check/${id}">Use this school in my plan →</a></details>`;
+            )}<a href="#check/${id}${visa ? "/" + visa : ""}">Use this school${visa ? " and " + visa : ""} in my plan →</a></details>`;
         })
         .join("") ||
       '<p>No published match here. <a href="#home">Search the full directory</a> for college links and questions.</p>';
   }
-  $("#sourceQuery").oninput =
+  $("#sourceVisa").onchange =
+    $("#sourceQuery").oninput =
     $("#sourceLoc").onchange =
     $("#sourceFilter").onchange =
       show;
@@ -1176,6 +1183,8 @@ function render() {
   const school = route === "check" ? arg : route === "ask" ? target : undefined;
   if (school && schools[Number(school)]) {
     profile.school = Number(school);
+    if (route === "check" && ["H-4", "L-2"].includes(target))
+      profile.status = target;
     profile.status ??= "Unsure";
     profile.stage ??= 1;
     save();
