@@ -2198,5 +2198,17 @@
   "482680/college": [
     "finaid@ung.edu",
     "https://ung.edu/cost-aid/contact.php"
+  ],
+  "100706/apply": [
+    "admissions@uah.edu",
+    "https://www.uah.edu/admissions/undergraduate/contact"
+  ],
+  "100706/tuition": [
+    "residency@uah.edu",
+    "https://www.uah.edu/admissions/undergraduate/contact"
+  ],
+  "100858/apply": [
+    "admissions@auburn.edu",
+    "https://www.auburn.edu/admissions/connect.php"
   ]
 }

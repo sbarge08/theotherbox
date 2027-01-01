@@ -7387,6 +7387,168 @@
     "reviewer": null
   },
   {
+    "id": "jan-next-100663-apply",
+    "schoolId": 100663,
+    "state": "AL",
+    "topic": "apply",
+    "sourceUrl": "https://www.uab.edu/admissions/apply/freshman/admission-requirements",
+    "plainText": "UAB permits test-optional freshman applications with a weighted GPA of at least 3.5. Confirm whether separate English proficiency requirements apply.",
+    "draftQuestion": "Does a dependent graduating from an Alabama high school need English scores or international financial certification?",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-next-100663-tuition",
+    "schoolId": 100663,
+    "state": "AL",
+    "topic": "tuition",
+    "sourceUrl": "https://www.uab.edu/cost-aid/resources/policies/in-state-residency",
+    "plainText": "UAB requires a residency reclassification application and supporting documents. Approval can change a nonresident freshman scholarship to an in-state award.",
+    "draftQuestion": "Which parental domicile and immigration records support dependent eligibility, and how would approval change my scholarship?",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-next-100663-college",
+    "schoolId": 100663,
+    "state": "AL",
+    "topic": "college",
+    "sourceUrl": "https://www.uab.edu/global/students/international-students/newly-admitted-students/financing-your-education",
+    "plainText": "UAB automatically considers incoming international freshmen for its GPA-based International Scholarship. Other awards are administered through BSMART.",
+    "draftQuestion": "Are H-4 and L-2 students included in automatic international review, and which BSMART awards accept students without FAFSA?",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-next-100706-apply",
+    "schoolId": 100706,
+    "state": "AL",
+    "topic": "apply",
+    "sourceUrl": "https://www.uah.edu/admissions/undergraduate/apply-for-admission/international",
+    "plainText": "UAH exempts graduates of accredited US high schools or universities from English proficiency scores. Confirm the remaining international application documents.",
+    "draftQuestion": "Can I use this exemption before graduation, and which documents can I omit if remaining on dependent status?",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-next-100706-tuition",
+    "schoolId": 100706,
+    "state": "AL",
+    "topic": "tuition",
+    "sourceUrl": "https://www.uah.edu/bursar/tuition/tuition-rates-3",
+    "plainText": "UAH publishes tuition and separate fees, including an international services fee. The fee schedule does not determine a dependent student’s residency classification.",
+    "draftQuestion": "Does the international services fee apply without F-1 sponsorship, and which parent records establish tuition residency?",
+    "sourceType": "Published budget",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-next-100706-college",
+    "schoolId": 100706,
+    "state": "AL",
+    "topic": "college",
+    "sourceUrl": "https://www.uah.edu/admissions/undergraduate/financial-aid/scholarships/international",
+    "plainText": "UAH’s 2027–28 international scholarship table applies to students seeking F-1 visas. Its page directs international students already living in the US to freshman out-of-state academic scholarships.",
+    "draftQuestion": "Which scholarship review applies to H-4 and L-2 students, and what happens to the award after a resident tuition decision?",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-next-100858-apply",
+    "schoolId": 100858,
+    "state": "AL",
+    "topic": "apply",
+    "sourceUrl": "https://www.auburn.edu/admissions/prospective-students/international/index.php",
+    "plainText": "Auburn directs noncitizens who hold or are obtaining a visa to its international application route. Confirm the checklist for students keeping dependent status.",
+    "draftQuestion": "Which sponsorship or financial documents can a US high school graduate skip when no I-20 is requested?",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-next-100858-tuition",
+    "schoolId": 100858,
+    "state": "AL",
+    "topic": "tuition",
+    "sourceUrl": "https://residency.auburn.edu/",
+    "plainText": "Auburn generally presumes a nonresident undergraduate taking at least 10 credits is in Alabama primarily for education. Parental domicile and status require separate review.",
+    "draftQuestion": "How do you evaluate a dependent whose family established Alabama domicile before college, and when should the review be requested?",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
+    "id": "jan-next-100858-college",
+    "schoolId": 100858,
+    "state": "AL",
+    "topic": "college",
+    "sourceUrl": "https://auburn.edu/administration/finaid/apply/first-year-students.php",
+    "plainText": "Auburn uses AUSOM in the admitted student portal for institutional scholarships, with one application each academic year. Individual award eligibility varies.",
+    "draftQuestion": "Which AUSOM awards accept dependent students without FAFSA and what materials are needed by the priority deadline?",
+    "sourceType": "School",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "reviewer": null
+  },
+  {
     "id": "r12",
     "claim": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",
     "plainText": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",
