@@ -591,11 +591,11 @@ function policyIndex() {
       return (
         items.length &&
         (!$("#sourceEmail").checked ||
-          items.some(
-            (r) =>
-              (!f || f === "all" || f === r.topic) &&
-              contacts[id + "/" + r.topic],
-          )) &&
+          (f === "all"
+            ? categories.every((t) => contacts[id + "/" + t])
+            : items.some(
+                (r) => (!f || f === r.topic) && contacts[id + "/" + r.topic],
+              ))) &&
         (!loc || loc === state) &&
         norm([name, city, alias].join(" ")).includes(term) &&
         (!f ||

@@ -1612,7 +1612,8 @@
   ],
   "129020/apply": [
     "onestop@uconn.edu",
-    "https://admissions.uconn.edu/contact/"
+    "https://admissions.uconn.edu/contact/staff/",
+    "UConn One Stop"
   ],
   "138558/apply": [
     "admissions@abac.edu",
@@ -1908,5 +1909,294 @@
   "486840/apply": [
     "KSUAdmit@kennesaw.edu",
     "https://www.kennesaw.edu/admissions/undergraduate/contact-us.php"
+  ],
+  "120421/apply": [
+    "OCAdmissions@vcccd.edu",
+    "https://www.oxnardcollege.edu/departments/student-services/matriculation"
+  ],
+  "121901/apply": [
+    "admissionsriverside@rcc.edu",
+    "https://rcc.edu/become-a-student/index.html"
+  ],
+  "122205/apply": [
+    "scadmissions@saddleback.edu",
+    "https://www.saddleback.edu/apply-pay/admissions-records"
+  ],
+  "122658/apply": [
+    "admissions-followup@deltacollege.edu",
+    "https://www.deltacollege.edu/about/offices/admission-records-office"
+  ],
+  "123217/apply": [
+    "admissions@cos.edu",
+    "https://www.cos.edu/en-us/admissions"
+  ],
+  "123299/apply": [
+    "admissions@shastacollege.edu",
+    "https://www.shastacollege.edu/directory/office/admissions-registration/"
+  ],
+  "125028/apply": [
+    "vcadmissions@vcccd.edu",
+    "https://www.venturacollege.edu/departments/administrative/vice-president-student-affairs"
+  ],
+  "125091/apply": [
+    "admissions@vvc.edu",
+    "https://www.vvc.edu/contact-information-admissions-records"
+  ],
+  "399212/apply": [
+    "admissions@sccollege.edu",
+    "https://sccollege.edu/students/studentservices/admissions/"
+  ],
+  "460394/apply": [
+    "admissions@mvc.edu",
+    "https://www.mvc.edu/contact-us/index.php"
+  ],
+  "460464/apply": [
+    "admissions@norcocollege.edu",
+    "https://norcocollege.edu/services/enrollment/admissions/index.html"
+  ],
+  "123217/tuition": [
+    "residency@cos.edu",
+    "https://www.cos.edu/en-us/admissions"
+  ],
+  "112826/college": [
+    "financialaid@contracosta.edu",
+    "https://www.contracosta.edu/pay-for-college/"
+  ],
+  "113333/college": [
+    "financialaid@deanza.edu",
+    "https://daweb2.deanza.edu/financialaid/"
+  ],
+  "113573/college": [
+    "FAO@Collegeofthedesert.edu",
+    "https://collegeofthedesert.edu/students/fin-aid/fin-aid-contact-us.php"
+  ],
+  "115126/college": [
+    "FinAid@gwc.cccd.edu",
+    "https://www.goldenwestcollege.edu/gwcfao/index.html"
+  ],
+  "119331/college": [
+    "financialaid@napavalley.edu",
+    "https://napavalley.edu/admissions-and-aid/financial-aid/index.html"
+  ],
+  "120421/college": [
+    "ocfinaid@vcccd.edu",
+    "https://www.oxnardcollege.edu/departments/student-services/financial-aid-office/phone"
+  ],
+  "121619/college": [
+    "financial_aid@sac.edu",
+    "https://sac.edu/StudentServices/FinancialAid/"
+  ],
+  "121901/college": [
+    "studentfinancialservices@rcc.edu",
+    "https://www.rcc.edu/become-a-student/how-to-pay-for-school/financial-aid.html"
+  ],
+  "122180/college": [
+    "financialaid@scc.losrios.edu",
+    "https://scc.losrios.edu/2025-2026-official-catalog/while-you-are-here/financial-aid#benefit"
+  ],
+  "122205/college": [
+    "scfinaid@saddleback.edu",
+    "https://www.saddleback.edu/apply-pay/financial-aid"
+  ],
+  "122658/college": [
+    "financialaid@deltacollege.edu",
+    "https://www.deltacollege.edu/about/offices/financial-aid-scholarships-office"
+  ],
+  "123013/college": [
+    "financialaid@santarosa.edu",
+    "https://financialaid.santarosa.edu/contact-us"
+  ],
+  "123217/college": [
+    "financialaid@cos.edu",
+    "https://www.cos.edu/en-us/Financial-Aid"
+  ],
+  "123299/college": [
+    "financialaid@shastacollege.edu",
+    "https://www.shastacollege.edu/cost-financial-aid/contact-us/"
+  ],
+  "125028/college": [
+    "vcfinancialaid@vcccd.edu",
+    "https://www.venturacollege.edu/departments/student-services/financial-aid/about-us"
+  ],
+  "125091/college": [
+    "financialaid@vvc.edu",
+    "https://www.vvc.edu/student-parents-vvc/paying-college"
+  ],
+  "171128/college": [
+    "finaid@mtu.edu",
+    "https://www.mtu.edu/finaid/office/contact/"
+  ],
+  "198039/college": [
+    "finaid@blueridge.edu",
+    "https://www.blueridge.edu/paying-for-college/financial-aid/"
+  ],
+  "198260/college": [
+    "financial.aid@cpcc.edu",
+    "https://www.cpcc.edu/admissions-financial-aid/financial-aid"
+  ],
+  "198552/college": [
+    "financialaid@forsythtech.edu",
+    "https://www.forsythtech.edu/students/how-to-pay-for-college/financial-aid-101/"
+  ],
+  "198729/college": [
+    "jsccfinaid@jamessprunt.edu",
+    "https://jamessprunt.edu/admissions-aid/financial-aid/"
+  ],
+  "231536/college": [
+    "brccfinancials@brcc.edu",
+    "https://www.brcc.edu/financial-aid/"
+  ],
+  "233037/college": [
+    "finaid@pdc.edu",
+    "https://www.pdc.edu/get-started"
+  ],
+  "366401/college": [
+    "lpcfinaid@laspositascollege.edu",
+    "https://www.laspositascollege.edu/catalog/2025-2026/04/financialaid.php"
+  ],
+  "399212/college": [
+    "finaid@sccollege.edu",
+    "https://sccollege.edu/students/studentservices/finaid/"
+  ],
+  "444219/college": [
+    "financialaid@flc.losrios.edu",
+    "https://flc.losrios.edu/2025-2026-official-catalog/while-you-are-here/financial-aid#benefit"
+  ],
+  "460394/college": [
+    "StudentFinancialServices@mvc.edu",
+    "https://mvc.edu/admissions-aid/financial-aid/index.php"
+  ],
+  "460464/college": [
+    "studentfinancialservices@norcocollege.edu",
+    "https://www.norcocollege.edu/services/enrollment/sfs/index.html"
+  ],
+  "170976/college": [
+    "financial.aid@umich.edu",
+    "https://ecrt.umich.edu/wp-content/uploads/our-community-matters.pdf#page=11"
+  ],
+  "211440/apply": [
+    "admission@andrew.cmu.edu",
+    "https://www.cmu.edu/em-office/contact/index.html"
+  ],
+  "234076/apply": [
+    "undergradadmission@virginia.edu",
+    "https://ira.virginia.edu/cds-2025-26"
+  ],
+  "174066/apply": [
+    "admissions@umn.edu",
+    "https://www.cehd.umn.edu/admissions/undergraduate"
+  ],
+  "171128/apply": [
+    "mtu4u@mtu.edu",
+    "https://www.mtu.edu/admissions/apply/faqs/index.html"
+  ],
+  "129020/college": [
+    "onestop@uconn.edu",
+    "https://admissions.uconn.edu/contact/staff/",
+    "UConn One Stop"
+  ],
+  "436818/apply": [
+    "onestop@uconn.edu",
+    "https://admissions.uconn.edu/contact/staff/",
+    "UConn One Stop"
+  ],
+  "436818/college": [
+    "onestop@uconn.edu",
+    "https://admissions.uconn.edu/contact/staff/",
+    "UConn One Stop"
+  ],
+  "436827/apply": [
+    "onestop@uconn.edu",
+    "https://admissions.uconn.edu/contact/staff/",
+    "UConn One Stop"
+  ],
+  "436827/college": [
+    "onestop@uconn.edu",
+    "https://admissions.uconn.edu/contact/staff/",
+    "UConn One Stop"
+  ],
+  "436836/apply": [
+    "onestop@uconn.edu",
+    "https://admissions.uconn.edu/contact/staff/",
+    "UConn One Stop"
+  ],
+  "436836/college": [
+    "onestop@uconn.edu",
+    "https://admissions.uconn.edu/contact/staff/",
+    "UConn One Stop"
+  ],
+  "463056/apply": [
+    "onestop@uconn.edu",
+    "https://admissions.uconn.edu/contact/staff/",
+    "UConn One Stop"
+  ],
+  "463056/college": [
+    "onestop@uconn.edu",
+    "https://admissions.uconn.edu/contact/staff/",
+    "UConn One Stop"
+  ],
+  "223427/apply": [
+    "admissions@blinn.edu",
+    "https://www.blinn.edu/admissions/steps-to-apply.html"
+  ],
+  "223427/tuition": [
+    "residency@blinn.edu",
+    "https://www.blinn.edu/admissions/residency-information.html"
+  ],
+  "120971/apply": [
+    "admissions@palomar.edu",
+    "https://www.palomar.edu/how-to-apply/"
+  ],
+  "120971/college": [
+    "finaid@palomar.edu",
+    "https://www.palomar.edu/fa/scholarships/"
+  ],
+  "229814/apply": [
+    "internationaladmissions@wtamu.edu",
+    "https://www.wtamu.edu/admissions/residency.html"
+  ],
+  "151379/apply": [
+    "ius.admissions@iu.edu",
+    "https://southeast.iu.edu/admissions/undergraduate-admissions/submission-guidelines.html"
+  ],
+  "150136/apply": [
+    "intadmit@bsu.edu",
+    "https://www.bsu.edu/admissions/undergraduate-admissions/"
+  ],
+  "182670/college": [
+    "Financial.Aid@Dartmouth.EDU",
+    "https://financialaid.dartmouth.edu/how-aid-works/contact-us"
+  ],
+  "199449/college": [
+    "financialaid@richmondcc.edu",
+    "https://richmondcc.edu/Admissions/Financial-Aid"
+  ],
+  "199485/college": [
+    "RCCFinancial_Aid@rockinghamcc.edu",
+    "https://rockinghamcc.edu/admissions-aid/financial-aid/"
+  ],
+  "234845/college": [
+    "ccfinancialaid@centralia.edu",
+    "https://www.centralia.edu/about/locations/directory.aspx"
+  ],
+  "234845/apply": [
+    "admissionsCC@centralia.edu",
+    "https://www.centralia.edu/about/locations/directory.aspx"
+  ],
+  "235671/college": [
+    "FinancialAid@BatesTech.edu",
+    "https://www.batestech.edu/student-resources/financial-aid/"
+  ],
+  "235699/college": [
+    "FinancialAid@lwtech.edu",
+    "https://www.lwtech.edu/admissions/pay-for-college/financial-aid/financial-aid-contact-us.aspx"
+  ],
+  "236610/college": [
+    "financialaid@shoreline.edu",
+    "https://www.shoreline.edu/apply-and-aid/funding-and-aid/financial-aid/"
+  ],
+  "482680/college": [
+    "finaid@ung.edu",
+    "https://ung.edu/cost-aid/contact.php"
   ]
 }

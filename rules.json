@@ -7117,6 +7117,276 @@
     "reviewer": null
   },
   {
+    "id": "camp27-223427-apply",
+    "schoolId": 223427,
+    "topic": "apply",
+    "state": "TX",
+    "sourceUrl": "https://www.blinn.edu/international/other-visa-types-checklist.html",
+    "plainText": "Blinn names H-4 and L-2 in its checklist for visa holders outside F-1. Submit initial documents through myBLINN before the term so processing can finish in time for enrollment.",
+    "draftQuestion": "Which items on the other-visa checklist apply to US high school graduates who do not need an I-20?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-223427-tuition",
+    "schoolId": 223427,
+    "topic": "tuition",
+    "state": "TX",
+    "sourceUrl": "https://www.blinn.edu/admissions/residency-information.html",
+    "plainText": "Blinn distinguishes Texas residency from residence within its taxing district. Qualifying for Texas tuition does not by itself establish an in-district rate.",
+    "draftQuestion": "What records establish dependent eligibility for Texas tuition and what separate evidence is needed for the district rate?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-223427-college",
+    "schoolId": 223427,
+    "topic": "college",
+    "state": "TX",
+    "sourceUrl": "https://www.blinn.edu/international/estimated-expenses.html",
+    "plainText": "Blinn lists no scholarships reserved specifically for international students. It directs them to the online endowed scholarship application.",
+    "draftQuestion": "Which endowed scholarships accept dependents without FAFSA and do they require a separate financial statement?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-120971-apply",
+    "schoolId": 120971,
+    "topic": "apply",
+    "state": "CA",
+    "sourceUrl": "https://www.palomar.edu/how-to-apply/",
+    "plainText": "Palomar’s standard application starts with OpenCCC. Activate student email in MyPalomar after receiving the college ID.",
+    "draftQuestion": "Can a dependent use this application without F-1 sponsorship, and how can I complete identity verification without an SSN?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-120971-tuition",
+    "schoolId": 120971,
+    "topic": "tuition",
+    "state": "CA",
+    "sourceUrl": "https://www.palomar.edu/enrollmentservices/residency/valid-immigration-statuses-2/",
+    "plainText": "Palomar lists H-4 dependents of H-1B or H-1C holders and L-2 holders among statuses that can establish residence. It specifies one year and one day before the term starts. Other domicile requirements apply.",
+    "draftQuestion": "If my parent changed status, how do you calculate the one-year-and-one-day period and which records count?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-120971-college",
+    "schoolId": 120971,
+    "topic": "college",
+    "state": "CA",
+    "sourceUrl": "https://www.palomar.edu/fa/scholarships/",
+    "plainText": "Palomar says its 2027–28 scholarship application period begins in May 2027. Verify the closing date and individual award criteria.",
+    "draftQuestion": "Can a dependent submit the scholarship application in May without a federal aid application?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-229814-apply",
+    "schoolId": 229814,
+    "topic": "apply",
+    "state": "TX",
+    "sourceUrl": "https://www.wtamu.edu/admissions/apply/freshman-admission-requirements.html",
+    "plainText": "West Texas A&M requests an official high school transcript sent by the high school to Admissions. It distinguishes that from an applicant-provided copy.",
+    "draftQuestion": "Can my Texas counselor send a combined transcript or must my previous school abroad also send records?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-229814-tuition",
+    "schoolId": 229814,
+    "topic": "tuition",
+    "state": "TX",
+    "sourceUrl": "https://www.wtamu.edu/admissions/residency.html",
+    "plainText": "West Texas A&M’s domicile table includes H-4 children of H-1B holders only and L-2 children of L-1 holders. It permits consideration for Texas tuition residence. All other conditions still apply.",
+    "draftQuestion": "Which parent employment and residence records establish eligibility, and when must they be submitted?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-229814-college",
+    "schoolId": 229814,
+    "topic": "college",
+    "state": "TX",
+    "sourceUrl": "https://www.wtamu.edu/admissions/apply/deadlines.html",
+    "plainText": "West Texas A&M lists February 1 as its scholarship priority date and directs students to a scholarship application. Confirm your entry year.",
+    "draftQuestion": "Which campus scholarships can I apply for by February 1 without FAFSA and can any change the tuition rate?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-150136-apply",
+    "schoolId": 150136,
+    "topic": "apply",
+    "state": "IN",
+    "sourceUrl": "https://www.bsu.edu/admissions/undergraduate-admissions/apply-now/high-school-students",
+    "plainText": "Ball State requests an official transcript directly from the high school. Its general first-year process makes SAT, ACT and CLT scores optional.",
+    "draftQuestion": "Is there a separate English requirement for dependents graduating from an Indiana high school?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-150136-tuition",
+    "schoolId": 150136,
+    "topic": "tuition",
+    "state": "IN",
+    "sourceUrl": "https://www.bsu.edu/about/administrativeoffices/registrar/students/residency/residency-faqs",
+    "plainText": "Ball State explicitly lists H-4 and L-2 as potentially eligible for resident fees if all other resident status requirements are met.",
+    "draftQuestion": "Which evidence establishes an Indiana parent’s domicile and when should I submit it for the first semester?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-150136-college",
+    "schoolId": 150136,
+    "topic": "college",
+    "state": "IN",
+    "sourceUrl": "https://www.bsu.edu/admissions/financial-aid-and-scholarships/types/scholarships",
+    "plainText": "Ball State lists scholarship options for international high school and transfer applicants. Individual programs can restrict eligibility.",
+    "draftQuestion": "Will dependents be considered for international or resident merit awards, and does a tuition reclassification change renewal?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-151379-apply",
+    "schoolId": 151379,
+    "topic": "apply",
+    "state": "IN",
+    "sourceUrl": "https://southeast.iu.edu/admissions/undergraduate-admissions/submission-guidelines.html",
+    "plainText": "IU Southeast accepts high school transcripts through participating schools using Parchment and also describes mail, email and fax options.",
+    "draftQuestion": "Does IU Southeast need separate records from foreign schools if a US school accepted those credits?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-151379-tuition",
+    "schoolId": 151379,
+    "topic": "tuition",
+    "state": "IN",
+    "sourceUrl": "https://bulletin.iu.edu/ius/2026-2027/admissions/financial-information/rules-determining-resident-status.shtml",
+    "plainText": "IU Southeast’s 2026–27 bulletin lists H-4 and L-2 as categories that may establish residence for tuition if the other requirements are met. Confirm the rule for your entry year.",
+    "draftQuestion": "Does the 2027–28 rule keep both statuses, and which forms show parental domicile?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
+    "id": "camp27-151379-college",
+    "schoolId": 151379,
+    "topic": "college",
+    "state": "IN",
+    "sourceUrl": "https://southeast.iu.edu/student-central/cost-aid/scholarships.html",
+    "plainText": "For 2027–28, IU Southeast distinguishes the application-based Chancellor’s Merit Scholarship from automatic Indiana Merit review for qualifying first-year students.",
+    "draftQuestion": "Can a dependent qualify for both reviews, and does the Indiana award depend on residency classification?",
+    "sourceType": "School",
+    "checkedOn": "2027-01-01",
+    "recheckBy": "2027-04-01",
+    "statuses": [
+      "H-4",
+      "L-2"
+    ],
+    "result": "depends",
+    "reviewer": null
+  },
+  {
     "id": "r12",
     "claim": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",
     "plainText": "At NJ public colleges, dependents of an H-1B, O-1 or O-2 parent or guardian can qualify for an out-of-state tuition exemption. H-4 alone does not establish the parent’s category. You need at least three years of NJ high school, NJ graduation or an NJ equivalent, and entry registration or enrollment from fall 2013 onward. An affidavit applies to students without lawful immigration status. Ask the college how to apply.",
