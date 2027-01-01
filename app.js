@@ -18,15 +18,22 @@ function save() {
     ? "Storage unavailable. Changes last only this visit."
     : "Saved on this browser only. Clear your data on shared devices.";
 }
-const [directory, rules, guides, opportunities, tuition] = await Promise.all(
-  ["schools", "rules", "guides", "opportunities", "tuition"].map((x) =>
-    fetch(x + ".json").then((r) => r.json()),
-  ),
-).catch(() => {
-  main.textContent =
-    "Open this project through a web server so your browser can read the school files.";
-  throw Error("School files unavailable");
-});
+const [directory, rules, guides, opportunities, tuition, contacts] =
+  await Promise.all(
+    ["schools", "rules", "guides", "opportunities", "tuition", "contacts"].map(
+      (x) =>
+        fetch(x + ".json")
+          .then((r) => r.json())
+          .catch((e) => {
+            if (x === "contacts") return {};
+            throw e;
+          }),
+    ),
+  ).catch(() => {
+    main.textContent =
+      "Open this project through a web server so your browser can read the school files.";
+    throw Error("School files unavailable");
+  });
 const regions = Object.fromEntries(
   "AL Alabama|AK Alaska|AS American Samoa|AZ Arizona|AR Arkansas|CA California|CO Colorado|CT Connecticut|DE Delaware|DC District of Columbia|FL Florida|GA Georgia|GU Guam|HI Hawaii|ID Idaho|IL Illinois|IN Indiana|IA Iowa|KS Kansas|KY Kentucky|LA Louisiana|ME Maine|MD Maryland|MA Massachusetts|MI Michigan|MN Minnesota|MS Mississippi|MO Missouri|MT Montana|NE Nebraska|NV Nevada|NH New Hampshire|NJ New Jersey|NM New Mexico|NY New York|NC North Carolina|ND North Dakota|MP Northern Mariana Islands|OH Ohio|OK Oklahoma|OR Oregon|PA Pennsylvania|PR Puerto Rico|RI Rhode Island|SC South Carolina|SD South Dakota|TN Tennessee|TX Texas|UT Utah|VT Vermont|VI US Virgin Islands|VA Virginia|WA Washington|WV West Virginia|WI Wisconsin|WY Wyoming"
     .split("|")
@@ -216,7 +223,7 @@ function tuitionGuide(code, id, selection) {
  <details><summary>What does domicile mean?</summary><p>Your permanent home. Ask whose home counts, how long it must be established and which documents show intent to stay. A waiver can reduce a bill without changing residency.</p></details></section>
  <div id=tuCampus></div><section><h2>Ask before you commit</h2>
  <p>Send this to ${campus ? schools[campus] + "’s" : "your college’s"} residency office or registrar. Leave out document numbers and scans.</p>
- <label>Your draft<textarea id=tuDraft rows=9 readonly></textarea></label>
+ <label>Your draft<textarea id=tuDraft rows=9></textarea></label>
  <button id=tuCopy>Copy question</button> <span id=tuNotice role=status></span>
  <p>Before budgeting, request a written rate for your entry term. Ask whether turning 21 or changing status triggers another review.</p>
  <div class=actions>${campus ? `<a href="#check/${campus}">Back to campus →</a>` : ""}<a href="#compare">Compare costs →</a><a href="#report">Report a change →</a></div></section>`
@@ -322,6 +329,7 @@ function tuitionGuide(code, id, selection) {
   }
   visa.onchange = refresh;
   refresh();
+  composeControls($("#tuDraft"), campus, "tuition", "Residency review inquiry");
   $("#tuCopy").onclick = async () => {
     try {
       await navigator.clipboard.writeText($("#tuDraft").value);
@@ -432,6 +440,23 @@ function currentTuitionQuestion(school, status) {
 }
 function messageQuestion(i) {
   if (i > 2 || !directory[profile.school]) return guides[i].ask;
+  if (!profile.status || profile.status === "Unsure") {
+    const index = [0, 1, 4][i],
+      qs = [
+        ...new Set(
+          ["H-4", "L-2"]
+            .map((status) => resolveRule({ ...profile, status }, index))
+            .filter((x) => x.r && x.result !== "late")
+            .map((x) => x.r.draftQuestion)
+            .filter(Boolean),
+        ),
+      ];
+    if (qs.length)
+      return (
+        "Could you explain how your policy works for H-4 and L-2 dependent children separately? " +
+        qs.join(" ")
+      );
+  }
   if (i === 1) return currentTuitionQuestion(profile.school, profile.status);
   const specific = (t) => {
     const { r, result } = resolveRule(profile, t);
@@ -454,7 +479,12 @@ function resolveRule(p, i) {
     matching.find(
       (x) =>
         (x.schoolId === p.school || x.schoolIds?.includes(p.school)) &&
-        x.state === state,
+        x.state === state &&
+        !(
+          x.sourceType === "Published budget" &&
+          control === 1 &&
+          matching.some((y) => y.schoolId === null && y.state === state)
+        ),
     ) ??
     matching.find(
       (x) =>
@@ -510,6 +540,8 @@ function officeAnswers(p, i) {
 }
 function evidenceLabel(r) {
   if (!r) return "No published answer on file";
+  if (["State law", "System announcement"].includes(r.sourceType))
+    return r.sourceType;
   if (r.sourceType === "Unresolved") return "Ask the registrar";
   if (r.sourceType === "Campus blog") return "Campus blog";
   if (r.schoolIds || r.sourceType === "UC system") return "Shared policy";
@@ -525,7 +557,7 @@ function policyIndex() {
  <label>Search by college or city<input id=sourceQuery type=search></label>
  <div class=locations><label>State<select id=sourceLoc>${stateOptions("", "All locations")}</select></label>
  <label>Dependent child<select id=sourceVisa><option value="">Both statuses</option><option>H-4</option><option>L-2</option></select></label><label>Show<select id=sourceFilter><option value="">Any topic</option><option value="all">All three topics</option><option value="apply">Admissions</option><option value="tuition">Tuition</option><option value="college">College aid</option></select></label></div>
- <p id=sourceTotal role=status></p><div id=sourceList></div>`,
+ <label>Source type<select id=sourceScope><option value="">All sources</option><option value="campus">Campus sources only</option><option value="shared">Shared guidance only</option></select></label><label><input type=checkbox id=sourceEmail> Only show colleges with a published email for the selected topic</label><p id=sourceTotal role=status></p><div id=sourceList></div>`,
   );
   const categories = ["apply", "tuition", "college"];
   const groups = new Map();
@@ -544,13 +576,26 @@ function policyIndex() {
       loc = $("#sourceLoc").value,
       f = $("#sourceFilter").value;
     const visa = $("#sourceVisa").value;
+    const scope = $("#sourceScope").value;
     const selectedRules = (id) =>
-      groups.get(id).filter((r) => !visa || r.statuses.includes(visa));
+      groups
+        .get(id)
+        .filter(
+          (r) =>
+            (!scope || (scope === "shared") === !!r.schoolIds) &&
+            (!visa || r.statuses.includes(visa)),
+        );
     const matches = list.filter((id) => {
       const [name, city, state, , alias] = directory[id],
         items = selectedRules(id);
       return (
         items.length &&
+        (!$("#sourceEmail").checked ||
+          items.some(
+            (r) =>
+              (!f || f === "all" || f === r.topic) &&
+              contacts[id + "/" + r.topic],
+          )) &&
         (!loc || loc === state) &&
         norm([name, city, alias].join(" ")).includes(term) &&
         (!f ||
@@ -580,7 +625,10 @@ function policyIndex() {
                           `<p><b>${r.statuses.join(" / ")} · ${evidenceLabel(r)}</b><br>${today > r.recheckBy ? "Review overdue. Check the current source." : safe(r.plainText)}<br>${link(r.sourceUrl, "Read source")} · Checked ${r.checkedOn}</p>${r.draftQuestion ? "<p><b>Ask the office</b><br>" + safe(r.draftQuestion) + "</p>" : ""}`,
                       )
                       .join("")
-                  : "<p>No campus source on file yet.</p>")
+                  : "<p>No source matches these filters for this topic.</p>") +
+                (rs.length
+                  ? `<p>${contacts[id + "/" + t] ? safe(contacts[id + "/" + t][0]) + " · " : ""}<a href="#ask/${categories.indexOf(t)}/${id}${visa ? "/" + visa : ""}">Draft a question →</a></p>`
+                  : "")
               );
             })
             .join(
@@ -590,7 +638,9 @@ function policyIndex() {
         .join("") ||
       '<p>No published match here. <a href="#home">Search the full directory</a> for college links and questions.</p>';
   }
-  $("#sourceVisa").onchange =
+  $("#sourceEmail").onchange =
+    $("#sourceScope").onchange =
+    $("#sourceVisa").onchange =
     $("#sourceQuery").oninput =
     $("#sourceLoc").onchange =
     $("#sourceFilter").onchange =
@@ -650,6 +700,50 @@ ${topics.map((_, i) => answer(p, i)).join("")}
   };
   main.oninput();
 }
+function composeControls(box, school, topic, subject) {
+  const contact = contacts[school + "/" + topic],
+    row = directory[school];
+  const fallback =
+    row && (topic === "college" ? row[8] : topic === "apply" ? row[7] : row[6]);
+  const area = document.createElement("div");
+  area.className = "compose";
+  area.innerHTML =
+    "<p>" +
+    (contact
+      ? "<b>" +
+        safe(contact[2] || "Published office email") +
+        "</b><br>" +
+        safe(contact[0]) +
+        " · " +
+        link(contact[1], "Check address")
+      : "No email on file. Add the recipient in Gmail." +
+        (fallback ? " " + link(fallback, "Find the office") : "")) +
+    '</p><small>Opening Gmail puts this message in a Google link that may stay in browser history. Leave out IDs, documents and private details. Check your sending account before you send.</small><div class="actions"><button type="button">Open Gmail draft ↗</button></div><small role="status"></small>';
+  box.after(area);
+  const notice = area.querySelector("[role=status]");
+  area.querySelector("button").onclick = () => {
+    const body = box.value.trim();
+    if (!body) {
+      notice.textContent = "Enter your question first.";
+      return;
+    }
+    const url = new URL("https://mail.google.com/mail/");
+    url.search = new URLSearchParams({
+      view: "cm",
+      fs: "1",
+      to: contact?.[0] || "",
+      su: subject,
+      body,
+    }).toString();
+    if (url.href.length > 7500) {
+      notice.textContent = "This message is long. Copy it into Gmail instead.";
+      return;
+    }
+    window.open(url.href, "_blank", "noopener,noreferrer");
+    notice.textContent =
+      "Send from Gmail after review. If the draft didn’t open, copy the message instead.";
+  };
+}
 function ask(i) {
   if (!guides[i]) i = 0;
   const g = guides[i],
@@ -658,7 +752,7 @@ function ask(i) {
 <label>Topic<select>${options(
     guides.map((x) => x.title),
     i,
-  )}</select></label><h3>${g.office}</h3><p>Keep names, case numbers and scans out of these notes. Copy the draft into your own email.</p><label>Message<textarea rows=8 id=msg></textarea></label><button id=copy>Copy message</button>
+  )}</select></label><h3>${g.office}</h3><p>Edit your question here. Your notes below stay separate from the message.</p><label>Message<textarea rows=8 id=msg></textarea></label><button id=copy>Copy message</button>
 <label>What I learned<textarea id=note></textarea></label><label>Follow-up date<input type=date></label><p>Notes stay on this browser, grouped by school, status and topic.</p><a href="#check">Back to plan →</a></article>`;
   $("select").onchange = (e) => (location.hash = "ask/" + e.target.value);
   $("#msg").value =
@@ -671,6 +765,12 @@ function ask(i) {
       : "") +
     messageQuestion(i) +
     "\n\nCould you share the current written guidance? Thank you!";
+  composeControls(
+    $("#msg"),
+    profile.school,
+    ["apply", "tuition", "college"][i],
+    i === 1 ? "Residency review inquiry" : g.title,
+  );
   $("#copy").onclick = async () => {
     try {
       await navigator.clipboard.writeText($("#msg").value);
@@ -1012,7 +1112,7 @@ function stateAid(id) {
       target +
       ". ";
     const question = (title, txt, n) =>
-      `<label>${title}<textarea id=letter${n} rows=6 readonly>${safe(opening + txt + " Could you send the current requirements and deadlines in writing? Thank you.")}</textarea></label><button data-letter="${n}">Copy question</button> <span role=status id=copied${n}></span>`;
+      `<label>${title}<textarea id=letter${n} rows=6>${safe(opening + txt + " Could you send the current requirements and deadlines in writing? Thank you.")}</textarea></label><button data-letter="${n}">Copy question</button> <span role=status id=copied${n}></span>`;
     $("#grantResults").innerHTML =
       !h && !d
         ? "<section><h2>Choose a location above</h2><p>Use either state to start. Choose both to see what to ask about taking aid across state lines.</p></section>"
@@ -1021,6 +1121,13 @@ function stateAid(id) {
  ${away ? question("Ask your home aid office", askAbout(h) + "Which grants can I use in " + regions[d] + "? Does the college have to participate in an agreement, and can I renew the award out of state?", 1) : ""}
  ${d !== h ? program(d, "College location") : ""}
  ${d ? `<section><h2>Ask the college</h2>${s && directory[s][8] ? link(directory[s][8], "Financial aid office") : ""}${question("Message to financial aid", (away ? "I live outside the college’s state. Can I use funding from " + regions[h] + "? " : "") + (askAbout(d) || "Can you confirm which state programs cover my status and school? ") + (s && stat !== "Unsure" && !(resolveRule({ school: +s, status: stat }, 4).result === "late") ? resolveRule({ school: +s, status: stat }, 4).r?.draftQuestion || promptFor(s, 4) : promptFor(s, 4)), 2)}</section>` : question("Ask your home aid office", askAbout(h) + "Which grants cover my status? What restrictions apply if I study elsewhere?", 1)}`;
+    for (const b of document.querySelectorAll("#grantResults textarea"))
+      composeControls(
+        b,
+        b.id === "letter2" ? s : null,
+        "college",
+        "Financial aid eligibility inquiry",
+      );
   }
   home.onchange = visa.onchange = refresh;
   dest.onchange = () => {
@@ -1180,6 +1287,14 @@ function render() {
   menu(false);
   main.oninput = null;
   let [route, arg, target] = location.hash.slice(1).split("/");
+  const requestedStatus = location.hash.split("/")[3];
+  if (
+    route === "ask" &&
+    target &&
+    schools[+target] &&
+    ["H-4", "L-2"].includes(requestedStatus)
+  )
+    profile.status = requestedStatus;
   const school = route === "check" ? arg : route === "ask" ? target : undefined;
   if (school && schools[Number(school)]) {
     profile.school = Number(school);

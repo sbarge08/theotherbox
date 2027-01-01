@@ -731,3 +731,29 @@ select {
 #grantResults h2 {
   overflow-wrap: anywhere;
 }
+
+#sourceList,
+#tuCampus {
+  overflow-wrap: anywhere;
+}
+#sourceEmail {
+  width: auto;
+  margin-right: 0.5em;
+}
+.compose {
+  overflow-wrap: anywhere;
+  border-left: 3px solid currentColor;
+  padding: 0 0 0 1rem;
+  margin: 1rem 0;
+}
+.compose p {
+  margin: 0 0 0.45rem;
+}
+.compose small {
+  letter-spacing: normal;
+  text-transform: none;
+  line-height: 1.5;
+}
+.compose button {
+  white-space: normal;
+}
